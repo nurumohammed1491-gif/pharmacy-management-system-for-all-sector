@@ -1,69 +1,70 @@
 <!DOCTYPE html>
 <html>
+
 <head>
-  <title>Pharmacy Report</title>
-  <link rel="stylesheet" href="style.css">
+<title>Pharmacy Report</title>
+<button onclick="generatePDF()">Export PDF</button>
+<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
 <h1>Pharmacy Report</h1>
 
-<h2>Total Medicines</h2>
+
+<h3>Total Medicines</h3>
 <p id="reportMedicines">0</p>
 
-<h2>Total Patients</h2>
+
+<h3>Total Patients</h3>
 <p id="reportPatients">0</p>
 
-<h2>Total Dispensing</h2>
+<h3>Dispensing History</h3>
+
+<table border="1">
+
+<thead>
+<tr>
+<th>Patient Name</th>
+<th>Medicine Name</th>
+<th>Batch Number</th>
+<th>Quantity</th>
+<th>Date</th>
+</tr>
+</thead>
+
+<tbody id="reportDispensingList">
+
+</tbody>
+
+</table>
+
+<h3>Total Dispensing</h3>
 <p id="reportDispensing">0</p>
-<h2>Medicine Stock Report</h2><h2>Expired Medicines</h2>
+
+
+<h3>Expired Medicines</h3>
+<p id="reportExpired">0</p>
+
+
+<h3>Stock Summary</h3>
 
 <table border="1">
-  <thead>
-    <tr>
-      <th>Medicine</th>
-      <th>Expiry Date</th>
-    </tr>
-  </thead>
 
-  <tbody id="expiredTable"></tbody>
+<tr>
+<th>Medicine</th>
+<th>Quantity</th>
+</tr>
+
+<tbody id="reportStock">
+
+</tbody>
+
 </table>
 
-<table border="1">
-  <thead>
-    <tr>
-      <th>Medicine</th>
-      <th>Quantity</th>
-      <th>Expiry Date</th>
-    </tr>
-  </thead>
 
-  <tbody id="stockReportTable">
-  </tbody>
-</table>
-<a href="index.html"<button onclick="window.print()">Print Report</button>
-
-<br><br>>Back to Home</a>
-
-<script src="script.js"></script>
+<script type="module" src="report.js"></script>
 
 </body>
+
 </html>
-let expiredTable = document.getElementById("expiredTable");
-
-if (expiredTable) {
-  let medicines = JSON.parse(localStorage.getItem("medicines")) || [];
-  let today = new Date();
-
-  medicines.forEach(function(medicine) {
-    if (new Date(medicine.expiry) < today) {
-      expiredTable.innerHTML += `
-        <tr>
-          <td>${medicine.name}</td>
-          <td>${medicine.expiry}</td>
-        </tr>
-      `;
-    }
-  });
-}

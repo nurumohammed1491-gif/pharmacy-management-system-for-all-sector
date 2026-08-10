@@ -1,30 +1,34 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Medicine Dispensing</title>
-  <link rel="stylesheet" href="style.css">
+<title>Dispensing List</title>
+<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<h1>Medicine Dispensing</h1>
+<h2>Medicine Dispensing List</h2>
 
-<form id="dispensingForm">
+<table border="1">
 
-<label>Patient Name</label>
-<input type="text" id="dispensePatient" required>
+<thead>
+<tr>
+<th>Patient Name</th>
+<th>Medicine Name</th>
+<th>Batch Number</th>
+<th>Quantity</th>
+<th>Date</th>
+</tr>
+</thead>
 
-<label>Medicine Name</label>
-<input type="text" id="dispenseMedicine" required>
+<tbody id="dispensingTable">
 
-<label>Quantity</label>
-<input type="number" id="dispenseQuantity" required>
+</tbody>
 
-<button type="submit">Save Dispensing</button>
+</table>
 
-</form>
 
-<script src="script.js"></script>
+<script type="module" src="dispensing-list.js"></script>
 
 </body>
 </html>

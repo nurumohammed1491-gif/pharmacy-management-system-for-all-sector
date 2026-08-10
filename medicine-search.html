@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Medicine Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Medicine Search</h2>
+
+<input type="text" id="searchInput" placeholder="Enter medicine name or batch number">
+
+<button onclick="searchMedicine()">Search</button>
+
+<table border="1">
+<thead>
+<tr>
+<th>Name</th>
+<th>Batch Number</th>
+<th>Quantity</th>
+<th>Expiry Date</th>
+<th>Status</th>
+</tr>
+</thead>
+
+<tbody id="resultTable">
+
+</tbody>
+
+</table>
+
+
+<script type="module" src="medicine-search.js"></script>
+
+</body>
+</html>

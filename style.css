@@ -115,3 +115,18 @@ th {
 tr:hover {
     background-color: #f1f1f1;
 }
+.expiry-status {
+    font-weight: bold;
+}
+
+.expiry-status:has(🔴) {
+    color: red;
+}
+
+.expiry-status:has(🟠) {
+    color: orange;
+}
+
+.expiry-status:has(🟢) {
+    color: green;
+}

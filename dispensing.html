@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+  <meta charset="UTF-8">
+  <title>Medicine Dispensing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Medicine Dispensing</h1>
+
+<form id="dispenseForm">
+
+<label>Patient Name</label>
+<input type="text" id="patientName" required>
+
+<label>Medicine Name</label>
+<input type="text" id="medicineName" required><label>Batch Number</label>
+<input type="text" id="medicineBatch">
+
+<label>Service Date</label>
+<input type="date" id="serviceDate">
+
+<label>Quantity</label>
+<input type="number" id="dispenseQuantity" required>
+
+<button type="submit">Save Dispensing</button>
+
+</form>
+
+<script type="module" src="dispensing.js"></script>
+</body>
+</html>

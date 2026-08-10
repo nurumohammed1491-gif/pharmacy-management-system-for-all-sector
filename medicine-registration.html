@@ -2,7 +2,7 @@
 <html lang="am">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+w    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Medicine Registration</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -18,7 +18,14 @@
         <input type="text" id="batchNumber" placeholder="Enter batch number" required>
 
         <label for="quantity">Quantity:</label>
-        <input type="number" id="quantity" placeholder="Enter quantity" min="1" required>
+        <input type="number" id="quantity" placeholder="Enter quantity" min="1" required><label>Batch Number</label>
+<input type="text" id="batchNumber" required>
+
+<label>Expiry Date</label>
+<input type="date" id="expiryDate" required>
+
+<label for="unit">Unit:</label>
+<input type="text" id="unit" placeholder="Tab, Cap, 10x10, 60x4" required>
 
         <label for="expiryDate">Expiry Date:</label>
         <input type="date" id="expiryDate" required>
@@ -30,8 +37,7 @@
         <a href="medicine-list.html" style="display: inline-block; width: auto; padding: 10px 20px; margin-right: 10px;">View Medicine List</a>
         <a href="dashboard.html" style="display: inline-block; width: auto; padding: 10px 20px;">Dashboard</a>
     </div>
-
-    <script src="script.js"></script>
+ <script type="module" src="medicine.js"></script> 
+  <script src="script.js"></script>
 </body>
 </html>
-

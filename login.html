@@ -1,32 +1,31 @@
 <!DOCTYPE html>
-<html>
+<html lang="am">
 <head>
-  <title>Pharmacy Login</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
 </head>
 
 <body>
 
-<h1>Pharmacy System Login</h1>
+<h2>Login</h2>
 
 <form id="loginForm">
 
-<label>Username</label>
-<input type="text" id="username" required>
+  <label for="email">Email</label><br>
+  <input type="email" id="email" required><br><br>
 
-<label>Password</label>
-<input type="password" id="password" required><label>User Role</label>
+  <label for="password">Password</label><br>
+  <input type="password" id="password" required><br><br>
 
-<select id="role">
-  <option value="admin">Admin</option>
-  <option value="pharmacist">Pharmacist</option>
-</select>
-
-<button type="submit">Login</button>
+  <button type="submit">Login</button>
 
 </form>
 
-<script src="script.js"></script>
+<p id="message"></p>
+
+<script type="module" src="login.js"></script>
 
 </body>
 </html>
+

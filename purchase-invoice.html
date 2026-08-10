@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Purchase Invoice</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+
+<h1>Purchase Invoice</h1>
+
+<table border="1">
+
+<thead>
+<tr>
+<th>Supplier</th>
+<th>Medicine</th>
+<th>Quantity</th>
+<th>Date</th>
+</tr>
+</thead>
+
+<tbody id="invoiceTable">
+</tbody>
+
+</table>
+
+<br>
+
+<button onclick="window.print()">Print Invoice</button>
+
+<button onclick="downloadPDF()">Download PDF</button>
+<script type="module" src="purchase-invoice.js"></script>
+
+</body>
+</html>

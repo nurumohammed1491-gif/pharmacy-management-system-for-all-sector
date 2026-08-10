@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Purchase / Stock In</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Purchase / Stock In</h1>
+
+<form id="purchaseForm">
+
+<label>Supplier Name</label>
+<select id="supplierName" required>
+<option value="">Select Supplier</option>
+</select>
+
+<label>Medicine Name</label>
+<select id="medicineName" required>
+<option value="">Select Medicine</option>
+</select>
+
+<label>Quantity</label>
+<input type="number" id="quantity" required>
+
+<label>Date</label>
+<input type="date" id="purchaseDate" required>
+
+<button type="submit">Save Purchase</button>
+
+</form>
+
+<script type="module" src="purchase.js"></script>
+
+</body>
+</html>
