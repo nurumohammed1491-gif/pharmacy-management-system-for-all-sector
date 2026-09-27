@@ -1,13 +1,630 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Inventory</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <h1>Inventory</h1>
-  <p>Medicine stock information will appear here.</p>
 
-  <a href="index.html">Back to Home</a>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Medicine Inventory</title>
+
+<link rel="stylesheet" href="style.css?v=inventory2">
+
+<!-- Excel export library -->
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+
+<style>
+
+.inventory-page{
+  max-width:1400px;
+  margin:0 auto;
+  padding:20px;
+}
+
+.inventory-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+  flex-wrap:wrap;
+  margin-bottom:20px;
+}
+
+.inventory-header h1{
+  margin:0;
+}
+
+.inventory-header p{
+  margin:5px 0 0;
+  color:#666;
+}
+
+.inventory-actions{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+}
+
+.inventory-btn{
+  border:0;
+  border-radius:8px;
+  padding:11px 16px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+.inventory-btn:disabled{
+  opacity:.6;
+  cursor:not-allowed;
+}
+
+.btn-primary{
+  background:#1976d2;
+  color:white;
+}
+
+.btn-success{
+  background:#2e7d32;
+  color:white;
+}
+
+.btn-warning{
+  background:#f57c00;
+  color:white;
+}
+
+.btn-secondary{
+  background:#607d8b;
+  color:white;
+}
+
+.btn-danger{
+  background:#c62828;
+  color:white;
+}
+
+.inventory-summary{
+  display:grid;
+  grid-template-columns:repeat(6,1fr);
+  gap:12px;
+  margin-bottom:20px;
+}
+
+.summary-card{
+  background:white;
+  border-radius:10px;
+  padding:16px;
+  box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.summary-card small{
+  color:#666;
+}
+
+.summary-card strong{
+  display:block;
+  font-size:22px;
+  margin-top:6px;
+}
+
+.inventory-form{
+  background:white;
+  padding:18px;
+  border-radius:10px;
+  box-shadow:0 2px 8px rgba(0,0,0,.08);
+  margin-bottom:20px;
+}
+
+.inventory-form h2{
+  margin-top:0;
+}
+
+.form-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:12px;
+}
+
+.form-group{
+  display:flex;
+  flex-direction:column;
+  gap:5px;
+}
+
+.form-group label{
+  font-weight:600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+  width:100%;
+  box-sizing:border-box;
+  padding:10px;
+  border:1px solid #ccc;
+  border-radius:6px;
+  font-size:15px;
+}
+
+.form-group textarea{
+  min-height:42px;
+  resize:vertical;
+}
+
+.full-width{
+  grid-column:1/-1;
+}
+
+.total-price-box{
+  background:#f1f8e9;
+  border:1px solid #a5d6a7;
+  padding:10px;
+  border-radius:6px;
+  font-weight:bold;
+  min-height:20px;
+}
+
+.inventory-table-wrap{
+  background:white;
+  border-radius:10px;
+  padding:10px;
+  box-shadow:0 2px 8px rgba(0,0,0,.08);
+  overflow-x:auto;
+}
+
+.inventory-table{
+  width:100%;
+  border-collapse:collapse;
+  min-width:1050px;
+}
+
+.inventory-table th,
+.inventory-table td{
+  border:1px solid #ddd;
+  padding:9px;
+  text-align:left;
+}
+
+.inventory-table th{
+  background:#eceff1;
+  white-space:nowrap;
+}
+
+.inventory-table tr:nth-child(even){
+  background:#fafafa;
+}
+
+.expired{
+  color:#c62828;
+  font-weight:bold;
+}
+
+.expiring{
+  color:#ef6c00;
+  font-weight:bold;
+}
+
+.low-stock{
+  color:#8e24aa;
+  font-weight:bold;
+}
+
+.good{
+  color:#2e7d32;
+  font-weight:bold;
+}
+
+.action-cell{
+  white-space:nowrap;
+}
+
+.action-small{
+  padding:6px 9px;
+  border:0;
+  border-radius:5px;
+  cursor:pointer;
+  margin:2px;
+}
+
+.status-note{
+  margin-top:15px;
+  padding:10px;
+  border-radius:7px;
+  background:#f5f5f5;
+}
+
+@media(max-width:1200px){
+
+  .inventory-summary{
+    grid-template-columns:repeat(3,1fr);
+  }
+
+}
+
+@media(max-width:900px){
+
+  .inventory-summary{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .form-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+}
+
+@media(max-width:600px){
+
+  .inventory-page{
+    padding:10px;
+  }
+
+  .inventory-summary{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .form-grid{
+    grid-template-columns:1fr;
+  }
+
+  .inventory-header{
+    align-items:flex-start;
+  }
+
+}
+
+@media print{
+
+  .inventory-actions,
+  .inventory-form,
+  #inventorySearch,
+  .action-cell{
+    display:none !important;
+  }
+
+  .inventory-page{
+    max-width:none;
+    padding:0;
+  }
+
+  .inventory-table-wrap{
+    box-shadow:none;
+  }
+
+  .inventory-table{
+    min-width:0;
+    font-size:11px;
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="inventory-page">
+
+  <div class="inventory-header">
+
+    <div>
+
+      <h1>💊 Medicine Inventory</h1>
+
+      <p>
+        Stock Count & Inventory Management
+      </p>
+
+    </div>
+
+    <div class="inventory-actions">
+
+      <button
+        class="inventory-btn btn-primary"
+        id="newInventoryBtn"
+        type="button">
+        ➕ New Entry
+      </button>
+
+      <button
+        class="inventory-btn btn-success"
+        id="exportExcelBtn"
+        type="button">
+        📊 Export Excel
+      </button>
+
+      <button
+        class="inventory-btn btn-warning"
+        id="printBtn"
+        type="button">
+        🖨️ Print / Report
+      </button>
+
+      <a
+        href="index.html"
+        class="inventory-btn btn-secondary"
+        style="text-decoration:none;">
+        🏠 Home
+      </a>
+
+    </div>
+
+  </div>
+
+
+  <div class="inventory-summary">
+
+    <div class="summary-card">
+      <small>Total Medicines</small>
+      <strong id="totalMedicines">0</strong>
+    </div>
+
+    <div class="summary-card">
+      <small>Total Quantity</small>
+      <strong id="totalQuantity">0</strong>
+    </div>
+
+    <div class="summary-card">
+      <small>Total Inventory Value</small>
+      <strong id="totalValue">0.00 ETB</strong>
+    </div>
+
+    <div class="summary-card">
+      <small>Expired</small>
+      <strong id="expiredCount">0</strong>
+    </div>
+
+    <div class="summary-card">
+      <small>Near Expiry</small>
+      <strong id="nearExpiryCount">0</strong>
+    </div>
+
+    <div class="summary-card">
+      <small>Low Stock</small>
+      <strong id="lowStockCount">0</strong>
+    </div>
+
+  </div>
+
+
+  <section
+    class="inventory-form"
+    id="inventoryFormSection">
+
+    <h2>➕ Add Inventory</h2>
+
+    <form id="inventoryForm">
+
+      <div class="form-grid">
+
+        <div class="form-group">
+
+          <label for="invMedicineName">
+            Medicine Name *
+          </label>
+
+          <input
+            id="invMedicineName"
+            list="inventoryMedicineNames"
+            required
+            autocomplete="off"
+            placeholder="Medicine name">
+
+          <datalist
+            id="inventoryMedicineNames">
+          </datalist>
+
+        </div>
+
+
+        <div class="form-group">
+
+          <label for="invBatch">
+            Batch No. *
+          </label>
+
+          <input
+            id="invBatch"
+            required
+            autocomplete="off"
+            placeholder="Batch number">
+
+        </div>
+
+
+        <div class="form-group">
+
+          <label for="invExpiry">
+            Expiry Date *
+          </label>
+
+          <input
+            id="invExpiry"
+            type="date"
+            required>
+
+        </div>
+
+
+        <div class="form-group">
+
+          <label for="invQuantity">
+            Quantity *
+          </label>
+
+          <input
+            id="invQuantity"
+            type="number"
+            min="0"
+            step="1"
+            required
+            placeholder="0">
+
+        </div>
+
+
+        <div class="form-group">
+
+          <label for="invUnit">
+            Unit *
+          </label>
+
+          <input
+            id="invUnit"
+            required
+            placeholder="tablet, capsule, vial...">
+
+        </div>
+
+
+        <div class="form-group">
+
+          <label for="invUnitPrice">
+            Unit Price
+          </label>
+
+          <input
+            id="invUnitPrice"
+            type="number"
+            min="0"
+            step="0.01"
+            value="0"
+            placeholder="0.00">
+
+        </div>
+
+
+        <div class="form-group">
+
+          <label>
+            Total Price
+          </label>
+
+          <div class="total-price-box">
+            <span id="invTotalPrice">
+              0.00 ETB
+            </span>
+          </div>
+
+        </div>
+
+
+        <div class="form-group">
+
+          <label for="invRemark">
+            Remark
+          </label>
+
+          <input
+            id="invRemark"
+            placeholder="Optional remark">
+    
+    <div class="form-group">
+
+    </div>
+
+
+        </div>
+
+
+        <div class="full-width">
+
+          <button
+            type="submit"
+            class="inventory-btn btn-success"
+            id="saveInventoryBtn">
+            💾 Save Inventory
+          </button>
+
+          <button
+            type="button"
+            class="inventory-btn btn-secondary"
+            id="clearInventoryBtn">
+            Clear
+          </button>
+
+        </div>
+
+      </div>
+
+    </form>
+
+    <div
+      id="importMessage"
+      class="status-note">
+    </div>
+
+  </section>
+
+
+  <section class="inventory-table-wrap">
+
+    <h2>📦 Inventory List</h2>
+
+    <div style="margin-bottom:12px;">
+
+      <input
+        id="inventorySearch"
+        type="search"
+        placeholder="🔎 Search medicine, batch, unit or remark..."
+        style="
+          width:100%;
+          box-sizing:border-box;
+          padding:12px;
+          border:1px solid #ccc;
+          border-radius:7px;
+        ">
+
+    </div>
+
+
+    <table class="inventory-table">
+
+      <thead>
+
+        <tr>
+
+            <th>Medicine</th>
+          <th>Batch No.</th>
+          <th>Expiry Date</th>
+          <th>Quantity</th>
+          <th>Unit</th>
+          <th>Unit Price</th>
+          <th>Total Price</th>
+          <th>Remark</th>
+          <th>Status</th>
+          <th>Action</th>
+
+        </tr>
+
+      </thead>
+
+
+      <tbody id="inventoryTableBody">
+
+        <tr>
+
+          <td
+            colspan="12"
+            style="text-align:center;padding:20px;">
+            Loading inventory...
+          </td>
+
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </section>
+
+</div>
+
+
+<script
+  type="module"
+  src="inventory.js?v=20260926-permanent-sync1">
+</script>
+
 </body>
 </html>

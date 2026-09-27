@@ -1,42 +1,249 @@
-<ul>
-<li><a href="dashboard.html">Dashboard</a></li>
-  <li><a href="medicine-registration.html">Add Medicine</a></li>
-  <li><a href="medicine-list.html">Medicine List</a></li>
-  <li><a href="medicine-search.html">Medicine Search</a></li>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pharmacy Management System</title>
 
-  <li><a href="patient-registration.html">Patient Registration</a></li>
-  <li><a href="patient-list.html">Patient List</a></li>
-  <li><a href="patient-card.html">Patient Card</a></li>
-  <li><a href="patient-history.html">Patient History</a></li>
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#007bff">
+  <link rel="stylesheet" href="style.css">
 
-  <li><a href="dispensing.html">Medicine Dispensing</a></li>
-  <li><a href="dispensing-list.html">Dispensing List</a></li>
+  <style>
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
 
-  <li><a href="purchase-registration.html">Purchase Registration</a></li>
-  <li><a href="purchase-list.html">Purchase List</a></li>
-  <li><a href="purchase-history.html">Purchase History</a></li>
-  <li><a href="purchase-invoice.html">Purchase Invoice</a></li>
+    nav > ul {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+    }
 
-  <li><a href="supplier-registration.html">Supplier Registration</a></li>
-  <li><a href="supplier-list.html">Supplier List</a></li>
-  <li><a href="supplier-management.html">Supplier Management</a></li>
+    nav li {
+      position: relative;
+    }
 
-  <li><a href="stock-status.html">Stock Status</a></li>
-  <li><a href="stock-report.html">Stock Report</a></li>
-<li><a href="expiry-alert.html">Expiry Alert</a></li>
-  <li><a href="stock-list.html">Stock List</a></li>
-  <li><a href="inventory.html">Inventory</a></li>
+    nav a {
+      display: block;
+      text-decoration: none;
+      padding: 10px 14px;
+    }
 
-  <li><a href="report.html">Report</a></li>
-  <li><a href="advanced-report.html">Advanced Report</a></li>
+    .menu-title {
+      cursor: pointer;
+    }
 
-  <li><a href="setting.html">Settings</a></li>
-  <li><a href="contact.html">Contact</a></li>
-</ul>
+    .submenu {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      min-width: 220px;
+      z-index: 1000;
+      padding: 5px 0;
+      margin: 0;
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
 
-<ul>
-  <li><a href="login.html">Login</a></li>
-  <li><a href="#" onclick="logout()">Logout</a></li>
-</ul>
+    .submenu li {
+      width: 100%;
+    }
 
-<script src="script.js"></script>
+    .submenu a {
+      padding: 10px 14px;
+      white-space: nowrap;
+    }
+
+    .menu-item:hover > .submenu {
+      display: block;
+    }
+
+    .menu-item:focus-within > .submenu {
+      display: block;
+    }
+
+    .menu-title::after {
+      content: " ▾";
+      font-size: 12px;
+    }
+
+    .auth-menu {
+      margin-top: 12px;
+    }
+
+    @media (max-width: 700px) {
+      nav > ul {
+        display: block;
+      }
+
+      nav > ul > li {
+        width: 100%;
+      }
+
+      nav > ul > li > a,
+      nav > ul > li > .menu-title {
+        text-align: left;
+      }
+
+      .submenu {
+        position: static;
+        width: 100%;
+        min-width: 0;
+        box-shadow: none;
+        border-left: 3px solid #007bff;
+        border-radius: 0;
+      }
+
+      .menu-item:hover > .submenu,
+      .menu-item:focus-within > .submenu {
+        display: block;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Pharmacy Management System</h1>
+    <p>Health Center Pharmacy Management</p>
+  </header>
+
+  <nav>
+
+    <!-- MAIN MENU -->
+    <ul>
+
+      <li>
+        <a href="dashboard.html">🏠 Dashboard</a>
+      </li>
+
+      <!-- MEDICINE -->
+      <li class="menu-item">
+        <a href="#" class="menu-title">💊 Medicine</a>
+        <ul class="submenu">
+          <li><a href="medicine-registration.html">Add Medicine</a></li>
+          <li><a href="medicine-list.html">Medicine List</a></li>
+          <li><a href="medicine-search.html">Medicine Search</a></li>
+        </ul>
+      </li>
+
+      <!-- PATIENTS -->
+      <li class="menu-item">
+        <a href="#" class="menu-title">👥 Patients</a>
+        <ul class="submenu">
+          <li><a href="patient-registration.html">Patient Registration</a></li>
+          <li><a href="patient-list.html">Patient List</a></li>
+          <li><a href="patient-card.html">Patient Card</a></li>
+          <li><a href="patient-history.html">Patient History</a></li>
+        </ul>
+      </li>
+
+      <!-- DISPENSING -->
+      <li class="menu-item">
+        <a href="#" class="menu-title">💉 Dispensing</a>
+        <ul class="submenu">
+          <li><a href="dispensing.html">Medicine Dispensing</a></li>
+          <li><a href="dispensing-list.html">Dispensing List</a></li>
+        </ul>
+      </li>
+
+      <!-- PURCHASE & SUPPLIER -->
+      <li class="menu-item">
+        <a href="#" class="menu-title">🛒 Purchase & Supplier</a>
+        <ul class="submenu">
+          <li><a href="purchase-registration.html">Purchase Registration</a></li>
+          <li><a href="purchase-list.html">Purchase List</a></li>
+          <li><a href="purchase-history.html">Purchase History</a></li>
+          <li><a href="purchase-invoice.html">Purchase Invoice</a></li>
+          <li><a href="supplier-registration.html">Supplier Registration</a></li>
+          <li><a href="supplier-list.html">Supplier List</a></li>
+          <li><a href="supplier-management.html">Supplier Management</a></li>
+        </ul>
+      </li>
+
+      <!-- STOCK & INVENTORY -->
+      <li class="menu-item">
+        <a href="#" class="menu-title">📦 Stock & Inventory</a>
+        <ul class="submenu">
+          <li><a href="stock-status.html">Stock Status</a></li>
+          <li><a href="stock-report.html">Stock Report</a></li>
+          <li><a href="expiry-alert.html">Expiry Alert</a></li>
+          <li><a href="stock-list.html">Stock List</a></li>
+          <li><a href="inventory.html">Inventory</a></li>
+          <li><a href="expired-medicines.html">Expired Medicines</a></li>
+          <li><a href="issue.html">Issue / Outflow</a></li>
+          <li><a href="bin-card.html">Bin Card</a></li>
+          <li><a href="stock-adjustment.html">Loss / Adjustment</a></li>
+        </ul>
+      </li>
+
+      <!-- REPORTS -->
+      <li class="menu-item">
+        <a href="#" class="menu-title">📊 Reports</a>
+        <ul class="submenu">
+          <li><a href="report.html">Report</a></li>
+          <li><a href="advanced-report.html">Advanced Report</a></li>
+        </ul>
+      </li>
+
+      <!-- SYSTEM -->
+      <li class="menu-item">
+        <a href="#" class="menu-title">⚙️ System</a>
+        <ul class="submenu">
+          <li><a href="setting.html">Settings</a></li>
+          <li><a href="data-sync.html">🔄 Data & Sync</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </li>
+
+    </ul>
+
+    <!-- LOGIN / LOGOUT -->
+    <ul class="auth-menu">
+      <li>
+        <a href="login.html">🔐 Login</a>
+      </li>
+      <li>
+        <a href="#" onclick="logout()">🚪 Logout</a>
+      </li>
+    </ul>
+
+  </nav>
+
+  <main>
+    <section class="welcome">
+      <h2>Welcome</h2>
+      <p>
+        Welcome to the Pharmacy Management System.
+        Select a service from the menu above.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Pharmacy Management System</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+  <!-- Service Worker Registration -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js')
+          .then((reg) => console.log('Service Worker Registered!', reg))
+          .catch((err) => console.log('Service Worker Error:', err));
+      });
+    }
+  </script>
+
+</body>
+</html>

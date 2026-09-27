@@ -1,34 +1,240 @@
 <!DOCTYPE html>
-<html>
+<html lang="am">
+
 <head>
-<title>Dispensing List</title>
-<link rel="stylesheet" href="style.css">
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+  <title>Dispensing List</title>
+
+  <link rel="stylesheet" href="style.css?v=18">
+
+  <style>
+
+    .dispensing-summary {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin: 20px 0;
+    }
+
+    .summary-card {
+      min-width: 160px;
+      padding: 15px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      text-align: center;
+      background: #f5f5f5;
+    }
+
+    .summary-card strong {
+      display: block;
+      font-size: 25px;
+      margin-top: 5px;
+    }
+
+    .section-title {
+      margin-top: 30px;
+      padding: 12px;
+      background: #f1f1f1;
+      border-radius: 8px;
+    }
+
+    .table-wrapper {
+      overflow-x: auto;
+    }
+
+    .antibiotic-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .antibiotic-table th,
+    .antibiotic-table td {
+      border: 1px solid #ddd;
+      padding: 8px;
+    }
+
+    .antibiotic-badge {
+      display: inline-block;
+      padding: 4px 8px;
+      border-radius: 5px;
+      background: #eee;
+      font-weight: bold;
+    }
+
+  </style>
+
 </head>
 
 <body>
 
-<h2>Medicine Dispensing List</h2>
+  <h1>Dispensing List</h1>
 
-<table border="1">
+  <div style="text-align:center; margin-bottom:20px;">
 
-<thead>
-<tr>
-<th>Patient Name</th>
-<th>Medicine Name</th>
-<th>Batch Number</th>
-<th>Quantity</th>
-<th>Date</th>
-</tr>
-</thead>
+    <a href="dashboard.html">Dashboard</a>
+    &nbsp; | &nbsp;
+    <a href="medicine-registration.html">Medicines</a>
+    &nbsp; | &nbsp;
+    <a href="patient-list.html">Patients</a>
+    &nbsp; | &nbsp;
+    <a href="dispensing.html">Dispensing</a>
 
-<tbody id="dispensingTable">
+  </div>
 
-</tbody>
+  <!-- SUMMARY -->
 
-</table>
+  <div class="dispensing-summary">
 
+    <div class="summary-card">
+      Total Dispensing Records
+      <strong id="totalDispensingRecords">0</strong>
+    </div>
 
-<script type="module" src="dispensing-list.js"></script>
+    <div class="summary-card">
+      Antibiotic Patients
+      <strong id="antibioticPatientCount">0</strong>
+    </div>
+
+    <div class="summary-card">
+      Antibiotic Dispensing
+      <strong id="antibioticDispensingCount">0</strong>
+    </div>
+
+  </div>
+
+  <!-- FILTER -->
+
+  <div style="text-align:center; margin-bottom:20px;">
+
+    <input
+      type="date"
+      id="startDate">
+
+    <input
+      type="date"
+      id="endDate">
+
+    <select id="serviceFilter">
+
+      <option value="">All Services</option>
+      <option value="OPD">OPD</option>
+      <option value="TB">TB</option>
+      <option value="ART">ART</option>
+      <option value="Chronic">Chronic</option>
+      <option value="MCH">MCH</option>
+      <option value="Other">Other</option>
+      <option value="Pharmacy">Pharmacy</option>
+
+    </select>
+
+    <input
+      type="text"
+      id="dispensingSearch"
+      placeholder="Search patient, ID, card or medicine..."
+      style="padding:8px; width:260px;">
+
+    <button id="filterBtn">
+      Filter
+    </button>
+
+    <button id="clearBtn">
+      Clear
+    </button>
+
+  </div>
+
+  <!-- ALL DISPENSING -->
+
+  <h2 class="section-title">
+    All Dispensing Records
+  </h2>
+
+  <div class="table-wrapper">
+
+    <table>
+
+      <thead>
+
+        <tr>
+
+          <th>Patient ID</th>
+          <th>Card Number</th>
+          <th>Patient Name</th>
+          <th>Service</th>
+          <th>Medicine Name</th>
+          <th>Batch Number</th>
+          <th>Quantity</th>
+          <th>Antibiotic</th>
+          <th>Date</th>
+          <th>Action</th>
+
+        </tr>
+
+      </thead>
+
+      <tbody id="dispensingTable">
+
+        <tr>
+          <td colspan="10">
+            መረጃ እየተጫነ ነው...
+          </td>
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+  <!-- ANTIBIOTIC PATIENTS -->
+
+  <h2 class="section-title">
+    Antibiotic Patients
+  </h2>
+
+  <div class="table-wrapper">
+
+    <table class="antibiotic-table">
+
+      <thead>
+
+        <tr>
+          <th>Patient ID</th>
+          <th>Card Number</th>
+          <th>Patient Name</th>
+          <th>Antibiotic</th>
+          <th>Quantity</th>
+          <th>Date</th>
+        </tr>
+
+      </thead>
+
+      <tbody id="antibioticPatientTable">
+
+        <tr>
+          <td colspan="6">
+            No Antibiotic Patients
+          </td>
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+  <script
+    type="module"
+    src="dispensing-list.js?v=20260913">
+  </script>
 
 </body>
+
 </html>

@@ -1,43 +1,641 @@
 <!DOCTYPE html>
 <html lang="am">
 <head>
-    <meta charset="UTF-8">
-w    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Medicine Registration</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Medicine Registration</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .ocr-box {
+      margin: 25px 0;
+      padding: 18px;
+      border: 2px solid #ddd;
+      border-radius: 12px;
+      background: #f8f9fa;
+    }
+
+    .ocr-box h2 {
+      margin-top: 0;
+    }
+
+    .ocr-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 12px 0;
+    }
+
+    .ocr-buttons button {
+      width: auto;
+      padding: 10px 16px;
+      border: 0;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    #readMedicinePhotoBtn {
+      background: #198754;
+      color: white;
+    }
+
+    #saveOcrMedicinesBtn {
+      background: #0d6efd;
+      color: white;
+    }
+
+    #clearOcrBtn {
+      background: #6c757d;
+      color: white;
+    }
+
+    #ocrProgress {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    #ocrPreview {
+      display: none;
+      margin-top: 12px;
+    }
+
+    #ocrPreview img {
+      max-width: 100%;
+      max-height: 350px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      object-fit: contain;
+    }
+
+    .ocr-table-wrapper {
+      overflow-x: auto;
+      margin-top: 15px;
+    }
+
+    #ocrMedicineTable {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 850px;
+      background: white;
+    }
+
+    #ocrMedicineTable th,
+    #ocrMedicineTable td {
+      border: 1px solid #ddd;
+      padding: 7px;
+      text-align: left;
+    }
+
+    #ocrMedicineTable th {
+      background: #eee;
+    }
+
+    #ocrMedicineTable input {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 7px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .ocr-remove-btn {
+      background: #dc3545;
+      color: white;
+      border: 0;
+      padding: 7px 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    #ocrRawText {
+      width: 100%;
+      min-height: 120px;
+      margin-top: 12px;
+      box-sizing: border-box;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-family: monospace;
+    }
+
+    .ocr-note {
+      color: #555;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+  </style>
 </head>
+
 <body>
 
-    <h1>Medicine Registration</h1>
+  <h1>Medicine Registration</h1>
 
-    <form id="medicineForm">
-        <label for="medicineName">Medicine Name:</label>
-        <input type="text" id="medicineName" placeholder="Enter medicine name" required>
+  <!-- =========================
+       PHOTO / OCR SECTION
+       ========================= -->
+  <section class="ocr-box">
 
-        <label for="batchNumber">Batch Number:</label>
-        <input type="text" id="batchNumber" placeholder="Enter batch number" required>
+    <h2>📷 Read Medicines From Photo</h2>
 
-        <label for="quantity">Quantity:</label>
-        <input type="number" id="quantity" placeholder="Enter quantity" min="1" required><label>Batch Number</label>
-<input type="text" id="batchNumber" required>
+    <p class="ocr-note">
+      አንድ ገጽ ላይ ከ1–20 የመድኃኒት ዝርዝሮች ካሉ
+      ፎቶ አንስተው ወይም Screenshot መርጠው
+      እንዲነበቡ ይችላሉ።
+      ከመስቀል በኋላ የተነበበውን መረጃ ከመስቀል በፊት
+      ማስተካከል ይችላሉ።
+    </p>
 
-<label>Expiry Date</label>
-<input type="date" id="expiryDate" required>
+    <label for="medicineImage">
+      📸 Take Photo / Choose Screenshot
+    </label>
 
-<label for="unit">Unit:</label>
-<input type="text" id="unit" placeholder="Tab, Cap, 10x10, 60x4" required>
+    <input
+      type="file"
+      id="medicineImage"
+      accept="image/*"
+      capture="environment"
+    >
 
-        <label for="expiryDate">Expiry Date:</label>
-        <input type="date" id="expiryDate" required>
-
-        <button type="submit">Save Medicine</button>
-    </form>
-
-    <div style="text-align: center; margin-top: 15px;">
-        <a href="medicine-list.html" style="display: inline-block; width: auto; padding: 10px 20px; margin-right: 10px;">View Medicine List</a>
-        <a href="dashboard.html" style="display: inline-block; width: auto; padding: 10px 20px;">Dashboard</a>
+    <div id="ocrPreview">
+      <img id="medicinePreviewImg" alt="Medicine photo preview">
     </div>
- <script type="module" src="medicine.js"></script> 
-  <script src="script.js"></script>
+
+    <div class="ocr-buttons">
+      <button
+        type="button"
+        id="readMedicinePhotoBtn">
+        📖 Read Photo
+      </button>
+
+      <button
+        type="button"
+        id="saveOcrMedicinesBtn"
+        style="display:none;">
+        💾 Save All Medicines
+      </button>
+
+      <button
+        type="button"
+        id="clearOcrBtn">
+        🗑️ Clear
+      </button>
+    </div>
+
+    <div id="ocrProgress"></div>
+
+    <div class="ocr-table-wrapper">
+      <table id="ocrMedicineTable" style="display:none;">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Medicine Name</th>
+            <th>Batch</th>
+            <th>Quantity</th>
+            <th>Dosage Form</th>
+            <th>Strength</th>
+            <th>Unit</th>
+            <th>Expiry Date</th>
+            <th>Remove</th>
+          </tr>
+        </thead>
+
+        <tbody id="ocrMedicineTableBody"></tbody>
+      </table>
+    </div>
+
+    <label for="ocrRawText">
+      OCR Raw Text
+    </label>
+
+    <textarea
+      id="ocrRawText"
+      placeholder="የፎቶው የተነበበ ጽሑፍ እዚህ ይታያል..."
+      readonly></textarea>
+
+  </section>
+
+
+  <!-- =========================
+       NORMAL MANUAL REGISTRATION
+       ========================= -->
+
+  <form id="medicineForm">
+
+    <label for="medicineName">
+      Medicine Name:
+    </label>
+
+    <input
+      type="text"
+      id="medicineName"
+      list="healthCenterMedicines"
+      placeholder="Search / Select medicine"
+      autocomplete="off"
+      required
+    >
+
+    <datalist id="healthCenterMedicines"></datalist>
+
+
+    <label for="batchNumber">
+      Batch Number:
+    </label>
+
+    <input
+      type="text"
+      id="batchNumber"
+      placeholder="Enter batch number"
+      required
+    >
+
+
+    <label for="quantity">
+      Quantity:
+    </label>
+
+    <input
+      type="number"
+      id="quantity"
+      placeholder="Enter quantity"
+      min="1"
+      required
+    >
+
+
+    <label for="dosageForm">
+      Dosage Form:
+    </label>
+
+    <select id="dosageForm" required>
+      <option value="">
+        -- Select Dosage Form --
+      </option>
+    </select>
+
+
+    <label for="strength">
+      Strength:
+    </label>
+
+    <select id="strength" required>
+      <option value="">
+        -- Select Strength --
+      </option>
+    </select>
+
+
+    <label for="unit">
+      Unit:
+    </label>
+
+    <input
+      type="text"
+      id="unit"
+      placeholder="e.g. Tab, Cap, Vial, Amp"
+      required
+    >
+
+
+    <label for="expiryDate">
+      Expiry Date:
+    </label>
+
+    <input
+      type="date"
+      id="expiryDate"
+      required
+    >
+
+
+    <button type="submit">
+      Save Medicine
+    </button>
+
+  </form>
+
+
+  <div style="text-align:center;margin-top:15px;">
+
+    <a
+      href="medicine-list.html"
+      style="display:inline-block;width:auto;padding:10px 20px;margin-right:10px;">
+      View Medicine List
+    </a>
+
+    <a
+      href="dashboard.html"
+      style="display:inline-block;width:auto;padding:10px 20px;">
+      Dashboard
+    </a>
+
+  </div>
+
+
+  <!-- Tesseract OCR -->
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+
+
+  <script>
+
+    let dosageData = {};
+
+    const medicineInput =
+      document.getElementById("medicineName");
+
+    const dosageForm =
+      document.getElementById("dosageForm");
+
+    const strength =
+      document.getElementById("strength");
+
+    const unit =
+      document.getElementById("unit");
+
+
+    async function loadMedicineData() {
+
+      try {
+
+        const response =
+          await fetch(
+            "./health-center-medicine-data.json?v=1"
+          );
+
+        if (!response.ok) {
+          throw new Error(
+            "HTTP " + response.status
+          );
+        }
+
+        dosageData =
+          await response.json();
+
+        const datalist =
+          document.getElementById(
+            "healthCenterMedicines"
+          );
+
+        datalist.innerHTML = "";
+
+        Object.keys(dosageData).forEach(
+          name => {
+
+            const option =
+              document.createElement(
+                "option"
+              );
+
+            option.value = name;
+
+            datalist.appendChild(
+              option
+            );
+
+          }
+        );
+
+        console.log(
+          "Medicine data loaded:",
+          Object.keys(dosageData).length
+        );
+
+      } catch (error) {
+
+        console.error(
+          "Medicine data loading failed:",
+          error
+        );
+
+      }
+
+    }
+
+
+    function normalizeName(value) {
+
+      return String(value || "")
+        .trim()
+        .replace(/\s+/g, " ")
+        .toLowerCase();
+
+    }
+
+
+    function findMedicineName(value) {
+
+      const target =
+        normalizeName(value);
+
+      return Object.keys(dosageData)
+        .find(
+          name =>
+            normalizeName(name) ===
+            target
+        ) || "";
+
+    }
+
+
+    function updateDosageForms() {
+
+      const selectedName =
+        findMedicineName(
+          medicineInput.value
+        );
+
+      dosageForm.innerHTML =
+        '<option value="">-- Select Dosage Form --</option>';
+
+      strength.innerHTML =
+        '<option value="">-- Select Strength --</option>';
+
+      if (!selectedName) return;
+
+      medicineInput.value =
+        selectedName;
+
+      const forms =
+        dosageData[selectedName] || {};
+
+      const formNames =
+        Object.keys(forms);
+
+      formNames.forEach(form => {
+
+        const option =
+          document.createElement(
+            "option"
+          );
+
+        option.value = form;
+        option.textContent = form;
+
+        dosageForm.appendChild(
+          option
+        );
+
+      });
+
+      if (formNames.length === 1) {
+
+        dosageForm.value =
+          formNames[0];
+
+        updateStrengths();
+
+      }
+
+    }
+
+
+    function updateStrengths() {
+
+      const name =
+        findMedicineName(
+          medicineInput.value
+        );
+
+      const form =
+        dosageForm.value;
+
+      strength.innerHTML =
+        '<option value="">-- Select Strength --</option>';
+
+      if (!name || !form) return;
+
+      const strengths =
+        dosageData[name][form] || [];
+
+      strengths.forEach(value => {
+
+        const option =
+          document.createElement(
+            "option"
+          );
+
+        option.value = value;
+        option.textContent = value;
+
+        strength.appendChild(
+          option
+        );
+
+      });
+
+      if (strengths.length === 1) {
+        strength.value =
+          strengths[0];
+      }
+
+      if (unit) {
+        unit.value = form;
+      }
+
+    }
+
+
+    medicineInput.addEventListener(
+      "input",
+      updateDosageForms
+    );
+
+    medicineInput.addEventListener(
+      "change",
+      updateDosageForms
+    );
+
+    medicineInput.addEventListener(
+      "blur",
+      updateDosageForms
+    );
+
+    dosageForm.addEventListener(
+      "change",
+      updateStrengths
+    );
+
+
+    loadMedicineData();
+
+  </script>
+  
+<!-- =========================
+     EXCEL MEDICINE IMPORT
+     ========================= -->
+<section class="ocr-box" style="margin-top:20px;">
+  <h2>📊 Import Medicines From Excel</h2>
+
+  <p>
+    Upload an Excel file (.xlsx or .xls), review the medicines,
+    then save them to the Medicine List.
+  </p>
+
+  <div style="margin:12px 0;">
+    <input
+      type="file"
+      id="medicineExcel"
+      accept=".xlsx,.xls,.csv"
+      style="display:block;width:100%;padding:10px;border:2px solid #ccc;border-radius:8px;background:#fff;"
+    >
+  </div>
+
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;">
+    <button type="button" id="readMedicineExcelBtn">
+      📖 Read Excel
+    </button>
+
+    <button type="button" id="saveExcelMedicinesBtn">
+      💾 Save All Medicines
+    </button>
+
+    <button type="button" id="clearExcelBtn">
+      🗑️ Clear
+    </button>
+  </div>
+
+  <div
+    id="excelProgress"
+    style="margin:10px 0;font-weight:600;"
+  ></div>
+
+  <div style="overflow-x:auto;">
+    <table
+      id="excelMedicineTable"
+      style="width:100%;border-collapse:collapse;display:none;"
+    >
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Medicine Name</th>
+          <th>Batch Number</th>
+          <th>Quantity</th>
+          <th>Dosage Form</th>
+          <th>Strength</th>
+          <th>Unit</th>
+          <th>Expiry Date</th>
+          <th>Unit Price</th>
+          <th>Total Price</th>
+          <th>Remark</th>
+          <th>Remove</th>
+        </tr>
+      </thead>
+
+      <tbody id="excelMedicineTableBody"></tbody>
+    </table>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+
+
+
+  <script
+    type="module"
+    src="medicine.js?v=20260925-excel-final1">
+  </script>
+
 </body>
 </html>

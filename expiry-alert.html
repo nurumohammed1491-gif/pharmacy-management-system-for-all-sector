@@ -1,33 +1,182 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Expiry Alert</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expiry Alert</title>
+  <link rel="stylesheet" href="style.css?v=expiry-alert1">
+
+  <style>
+    .expiry-page {
+      max-width: 1200px;
+      margin: 20px auto;
+      padding: 0 15px;
+    }
+
+    .expiry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .expiry-summary {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .expiry-card {
+      padding: 16px;
+      border-radius: 10px;
+      background: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,.08);
+    }
+
+    .expiry-card strong {
+      display: block;
+      font-size: 24px;
+      margin-top: 5px;
+    }
+
+    .expiry-controls {
+      margin-bottom: 15px;
+    }
+
+    .expiry-controls input,
+    .expiry-controls select {
+      width: 100%;
+      max-width: 500px;
+      padding: 10px;
+      box-sizing: border-box;
+    }
+
+    .expiry-table-wrap {
+      overflow-x: auto;
+      background: #fff;
+      border-radius: 10px;
+    }
+
+    .expiry-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 700px;
+    }
+
+    .expiry-table th,
+    .expiry-table td {
+      padding: 10px;
+      border: 1px solid #ddd;
+      text-align: left;
+    }
+
+    .expiry-table th {
+      background: #f3f3f3;
+    }
+
+    .status-expired {
+      color: #b00020;
+      font-weight: bold;
+    }
+
+    .status-near {
+      color: #a66a00;
+      font-weight: bold;
+    }
+
+    .status-good {
+      color: #167a2e;
+      font-weight: bold;
+    }
+
+    .empty-message {
+      text-align: center !important;
+      padding: 25px !important;
+    }
+
+    @media print {
+      .expiry-controls,
+      .page-actions,
+      button {
+        display: none !important;
+      }
+
+      .expiry-page {
+        max-width: 100%;
+      }
+
+      .expiry-table {
+        min-width: 0;
+      }
+    }
+  </style>
 </head>
 
 <body>
+  <div class="expiry-page">
 
-<h2>Medicine Expiry Alert</h2>
+    <div class="page-actions">
+      <a href="index.html">Home</a>
+      <a href="inventory.html">Inventory</a>
+    </div>
 
-<table border="1">
+    <div class="expiry-header">
+      <h2>Medicine Expiry Alert</h2>
+      <button id="printExpiryBtn" type="button">Print / Save PDF</button>
+    </div>
 
-<thead>
-<tr>
-<th>Medicine Name</th>
-<th>Batch Number</th>
-<th>Expiry Date</th>
-<th>Status</th>
-</tr>
-</thead>
+    <div class="expiry-summary">
+      <div class="expiry-card">
+        <span>Total Expired</span>
+        <strong id="expiredCount">0</strong>
+      </div>
 
-<tbody id="expiryTable">
+      <div class="expiry-card">
+        <span>Near Expiry</span>
+        <strong id="nearExpiryCount">0</strong>
+      </div>
 
-</tbody>
+      <div class="expiry-card">
+        <span>Total Alerts</span>
+        <strong id="totalAlertCount">0</strong>
+      </div>
+    </div>
 
-</table>
+    <div class="expiry-controls">
+      <input
+        type="search"
+        id="expirySearch"
+        placeholder="Search medicine or batch..."
+        autocomplete="off"
+      >
+    </div>
 
+    <div class="expiry-table-wrap">
+      <table class="expiry-table">
+        <thead>
+          <tr>
+            <th>Medicine Name</th>
+            <th>Batch Number</th>
+            <th>Expiry Date</th>
+            <th>Quantity</th>
+            <th>Unit</th>
+            <th>Status</th>
+          </tr>
+        </thead>
 
-<script type="module" src="expiry-alert.js"></script>
+        <tbody id="expiryTable">
+          <tr>
+            <td colspan="6" class="empty-message">Loading...</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
+  </div>
+
+  <script type="module" src="expiry-alert.js?v=20260913"></script>
 </body>
 </html>

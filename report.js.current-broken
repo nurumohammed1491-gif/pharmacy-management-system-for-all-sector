@@ -1,0 +1,565 @@
+import { db } from "./firebase.js";
+
+import {
+  collection,
+  getDocs
+} from "https://www.gstatic.com/firebasejs/12.1.0/firebase-firestore.js";
+
+
+// =========================
+// ELEMENTS
+// =========================
+
+const startDateInput =
+  document.getElementById("startDate");
+
+const endDateInput =
+  document.getElementById("endDate");
+
+const filterBtn =
+  document.getElementById("filterBtn");
+
+const reportMedicines =
+  document.getElementById("reportMedicines");
+
+const reportPatients =
+  document.getElementById("reportPatients");
+
+const reportStockTotal =
+  document.getElementById("reportStockTotal");
+
+const reportDispensing =
+  document.getElementById("reportDispensing");
+
+const reportExpired =
+  document.getElementById("reportExpired");
+
+const stockTable =
+  document.getElementById("reportStock");
+
+const dispensingTable =
+  document.getElementById("reportDispensingList");
+
+
+
+let medicines = [];
+let patients = [];
+let dispensingRecords = [];
+
+
+// =========================
+// LOAD DATA
+// =========================
+
+async function loadData() {
+
+  try {
+
+    const medicinesSnapshot =
+      await getDocs(
+        collection(db, "medicines")
+      );
+
+    const patientsSnapshot =
+      await getDocs(
+        collection(db, "patients")
+      );
+
+    const dispensingSnapshot =
+      await getDocs(
+        collection(db, "dispensing")
+      );
+
+
+    console.log("REPORT FIRESTORE COUNTS:", {
+      medicines: medicinesSnapshot.size,
+      patients: patientsSnapshot.size,
+      dispensing: dispensingSnapshot.size
+    });
+
+    medicines = [];
+    patients = [];
+    dispensingRecords = [];
+
+
+    medicinesSnapshot.forEach((doc) => {
+
+      medicines.push({
+        id: doc.id,
+        ...doc.data()
+      });
+
+    });
+
+
+    patientsSnapshot.forEach((doc) => {
+
+      patients.push({
+        id: doc.id,
+        ...doc.data()
+      });
+
+    });
+
+
+    dispensingSnapshot.forEach((doc) => {
+
+      dispensingRecords.push({
+        id: doc.id,
+        ...doc.data()
+      });
+
+    });
+
+
+    generateReport();
+
+
+  } catch (error) {
+
+    console.error(
+      "Report Error:",
+      error
+    );
+
+    alert(
+      "Report loading error:\n" +
+      error.message
+    );
+
+  }
+
+}
+
+
+// =========================
+// GET RECORD DATE
+// =========================
+
+function getRecordDate(record) {
+
+  if (!record.date) {
+    return "";
+  }
+
+  return String(
+    record.date
+  ).substring(0, 10);
+
+}
+
+
+// =========================
+// GENERATE REPORT
+// =========================
+
+function generateReport() {
+
+  // =========================
+  // MEDICINES
+  // =========================
+
+  const totalMedicines =
+    medicines.length;
+
+  let totalStock = 0;
+  let expired = 0;
+
+
+  if (stockTable) {
+
+    stockTable.innerHTML = "";
+
+  }
+
+
+  const today =
+    new Date();
+
+  today.setHours(
+    0,
+    0,
+    0,
+    0
+  );
+
+
+  medicines.forEach((medicine) => {
+
+    const quantity =
+      Number(
+        medicine.quantity
+      ) || 0;
+
+
+    totalStock +=
+      quantity;
+
+
+    const expiry =
+      medicine.expiry ||
+      medicine.expiryDate ||
+      "";
+
+
+    if (expiry) {
+
+      const expiryDate =
+        new Date(expiry);
+
+      expiryDate.setHours(
+        0,
+        0,
+        0,
+        0
+      );
+
+
+      if (
+        expiryDate < today
+      ) {
+
+        expired++;
+
+      }
+
+    }
+
+
+    if (!medicine.name || quantity <= 0) {
+      return;
+    }
+
+    if (stockTable) {
+
+      const row =
+        document.createElement(
+          "tr"
+        );
+
+
+      row.innerHTML = `
+
+        <td>
+          ${medicine.name || "-"}
+        </td>
+
+        <td>
+          ${
+            medicine.batch ||
+            medicine.batchNumber ||
+            "-"
+          }
+        </td>
+
+        <td>
+          ${quantity}
+        </td>
+
+        <td>
+          ${medicine.unit || "-"}
+        </td>
+
+        <td>
+          ${expiry || "-"}
+        </td>
+
+      `;
+
+
+      stockTable.appendChild(
+        row
+      );
+
+    }
+
+  });
+
+
+  if (reportMedicines) {
+
+    reportMedicines.textContent =
+      totalMedicines;
+
+  }
+
+
+  if (reportPatients) {
+
+    reportPatients.textContent =
+      patients.length;
+
+  }
+
+
+  if (reportStockTotal) {
+
+    reportStockTotal.textContent =
+      totalStock;
+
+  }
+
+
+  if (reportExpired) {
+
+    reportExpired.textContent =
+      expired;
+
+  }
+
+
+  // =========================
+  // DATE FILTER
+  // =========================
+
+  const startDate =
+    startDateInput?.value || "";
+
+  const endDate =
+    endDateInput?.value || "";
+
+
+  if (
+    startDate &&
+    endDate &&
+    startDate > endDate
+  ) {
+
+    alert(
+      "Start Date cannot be after End Date."
+    );
+
+    return;
+
+  }
+
+
+  const filteredRecords =
+    dispensingRecords.filter(
+      (record) => {
+
+        const recordDate =
+          getRecordDate(record);
+
+
+        if (!recordDate) {
+          return false;
+        }
+
+
+        if (
+          startDate &&
+          recordDate < startDate
+        ) {
+
+          return false;
+
+        }
+
+
+        if (
+          endDate &&
+          recordDate > endDate
+        ) {
+
+          return false;
+
+        }
+
+
+        return true;
+
+      }
+    );
+
+
+  // =========================
+  // DISPENSING TABLE
+  // =========================
+
+  if (dispensingTable) {
+
+    dispensingTable.innerHTML =
+      "";
+
+  }
+
+
+  let totalDispensing =
+    0;
+
+
+  if (
+    filteredRecords.length === 0
+  ) {
+
+    if (dispensingTable) {
+
+      dispensingTable.innerHTML = `
+
+        <tr>
+
+          <td colspan="8">
+            No dispensing records found.
+          </td>
+
+        </tr>
+
+      `;
+
+    }
+
+  }
+
+
+  filteredRecords.forEach(
+    (record) => {
+
+      const quantity =
+        Number(
+          record.quantity
+        ) || 0;
+
+
+      totalDispensing +=
+        quantity;
+
+      if (dispensingTable) {
+
+        const row =
+          document.createElement("tr");
+
+        row.innerHTML = `
+
+          <td>
+            ${record.patientId || "-"}
+          </td>
+
+          <td>
+            ${record.patientCardNumber || "-"}
+          </td>
+
+          <td>
+            ${record.patientName || "-"}
+          </td>
+
+          <td>
+            ${record.service || record.serviceType || "-"}
+          </td>
+
+          <td>
+            ${record.medicineName || "-"}
+          </td>
+
+          <td>
+            ${record.batchNumber || "-"}
+          </td>
+
+          <td>
+            ${quantity}
+          </td>
+
+          <td>
+            ${record.date || "-"}
+          </td>
+
+        `;
+
+        dispensingTable.appendChild(row);
+
+      }
+    reportDispensing.textContent =
+      totalDispensing;
+
+  }
+
+}
+
+
+// =========================
+// FILTER BUTTON
+// =========================
+
+if (filterBtn) {
+
+  filterBtn.addEventListener(
+    "click",
+    generateReport
+  );
+
+}
+
+
+// =========================
+// START
+// =========================
+
+loadData();
+
+
+/* =========================
+   EXPORT REPORT TO EXCEL
+   ========================= */
+
+const exportExcelBtn =
+  document.getElementById("exportExcelBtn");
+
+if (exportExcelBtn) {
+
+  exportExcelBtn.addEventListener("click", () => {
+
+    if (typeof XLSX === "undefined") {
+      alert("Excel library is not loaded.");
+      return;
+    }
+
+    const workbook =
+      XLSX.utils.book_new();
+
+    const stockTableElement =
+      document.getElementById("reportStock");
+
+    const dispensingTableElement =
+      document.getElementById("reportDispensingList");
+
+    if (stockTableElement) {
+
+      const stockData =
+        XLSX.utils.table_to_sheet(
+          stockTableElement.closest("table")
+        );
+
+      XLSX.utils.book_append_sheet(
+        workbook,
+        stockData,
+        "Stock Summary"
+      );
+    }
+
+    if (dispensingTableElement) {
+
+      const dispensingData =
+        XLSX.utils.table_to_sheet(
+          dispensingTableElement.closest("table")
+        );
+
+      XLSX.utils.book_append_sheet(
+        workbook,
+        dispensingData,
+        "Dispensing History"
+      );
+    }
+
+    const today =
+      new Date()
+        .toISOString()
+        .split("T")[0];
+
+    XLSX.writeFile(
+      workbook,
+      `Pharmacy_Report_${today}.xlsx`
+    );
+
+  });
+
+}

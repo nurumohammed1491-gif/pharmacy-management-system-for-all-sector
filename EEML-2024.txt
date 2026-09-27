@@ -1,0 +1,3426 @@
+Ethiopian Essential Medicines List
+Ethiopian Food and Drug Authority / Ministry of Health
+
+
+
+
+Seventh Edition
+October 2024
+              Ethiopian Food and Drug Authority / Ministry of Health
+
+Ethiopian Essential Medicines List
+Document No.: EFDA/GDL/067                                                    Version No: 007
+Date of approval: 16/10/2024                                         Date of issue: 24/10/2024
+
+
+
+
+Version No.     Reason for amendment                                           Effective Date
+007             –   Addition of new therapeutic categories, medicines,          October, 2024
+                    strengths, and dosage forms
+                –   Obsolete, unsafe or have more cost-effective
+                    alternatives were deleted
+                                                         Ethiopian Essential Medicines List
+
+
+
+
+Contents
+
+
+
+
+Abbreviations and Acronyms                                                             iii
+Acknowledgmentsv
+Foreword - Message from the EFDA                                                        vi
+Synopsisviii
+
+
+Introductionix
+1.1.   Criteria for selection of medicines                                             ix
+1.2. Main use of the EML                                                                x
+1.3. EML Review and Revision Process                                                    x
+
+
+AWaRe Classification of Antibiotics                                                    xii
+Summary of Main Changes                                                               xiii
+
+
+Pharmacotherapeutic Classification of Medicines                                         1
+GI.000. Gastrointestinal Medicines                                                      1
+CV.000.Cardiovascular Medicines                                                         4
+RE.000. Respiratory Medicines                                                           7
+AI.000.Anti-infectives                                                                  8
+PM.000 Medicines for Pain and Palliative Care                                          18
+ND.000. Medicines for Neurological Disorders                                           19
+MB.000. Medicines for Mental and Behavioral Disorders                                  21
+AP.000. Anesthetics, Preoperative Medicines and Medical Gases                          23
+AP.101. Inhalational Anesthetics                                                       23
+AP.102. Intravenous Anesthetics                                                        23
+MR.000. Muscle Relaxants (Peripherally-acting) and Cholinesterase Inhibitors           24
+DJ.000. Medicines for Diseases of Joint                                                24
+VM.000.Vitamins and Minerals                                                           25
+
+
+
+
+                                 Document No. EFDA/GDL/067       Version No. 007          i
+Ethiopian Essential Medicines List
+
+
+
+
+Contents
+
+
+
+AL.000. Anti-allergic and Medicines Used in Anaphylaxis                          26
+ED.000.Medicines Used in Endocrine Disorders                                     27
+RH.000.Medicines for Reproductive Health and Perinatal Care                      28
+BL.000. Medicines Affecting the Blood                                            30
+BP.000. Blood Products of Human Origin and Plasma Substitutes                    31
+FE.000. Medicines Used for Correcting Fluid, Electrolyte and Acid Base Balance   32
+IM.000. Immunomodulators                                                         33
+AS.000. Antineoplastics and Supportive Medicines                                 34
+OP.000.Ophthalmological Preparations                                             38
+EN.000 Ear, Nose and Throat Preparations                                         40
+DN.000 Dental Medicines and Preparations                                         40
+DE.000 Dermatologic Medicines                                                    41
+VC.000 Vaccines                                                                  43
+AN.000 Antidotes and Other Substances Used in Poisoning                          44
+DA.000 Diagnostic agents                                                         45
+TF.000 Therapeutic Foods                                                         45
+MI.000 Miscellaneous                                                             46
+
+
+Annex 1                                                                          47
+A.   Technical Working Group members                                             47
+B.   Core Technical Team members                                                 48
+C.   Workshop Participants                                                       49
+
+
+Annex 2: Newly added and deleted medicines 51
+2.1. List of newly added medicines                                               51
+2.2. List of deleted medicines                                                   52
+
+
+Index53
+
+
+
+
+ii         Document No. EFDA/GDL/067     Version No. 007
+                                                  Ethiopian Essential Medicines List
+
+
+
+
+Abbreviations and Acronyms
+
+ACSH      Alert Comprehensives Specialized Hospital
+AMSH      Amanuel Mental Specialized Hospital
+AWaRe     Access, Watch, Reserve
+AAUCHS    Addis Ababa University, College of Health Sciences
+CHAI      Clinton Health Access Initiatives
+EBTBS     Ethiopian Blood and Tissue Bank service
+EFDA      Ethiopian Food and Drug Authority
+EEML      Ethiopian Essential Medicine List
+EHIS      Ethiopian Health Insurance Service
+EMA       Ethiopian Medical Association
+EPA       Ethiopian Pharmaceutical Association
+EPSS      Ethiopian Pharmaceuticals Supply Service
+JSI       John Snow Inc
+MOH       Ministry of Health
+QHA       Quality Health Activity
+RDDMH     Ras Desta Damtew Memorial Hospital
+RHB       Regional Health Bureau
+R4D       Result for Development
+SPHMMC    Saint Paul’s Hospital Millennium Medical College
+SPSH      Saint Peter’s Specialized Hospital
+TASH      Tikur Anbessa Specialized Hospital
+TBGH      Tirunesh Beijing General Hospital
+USAID     United States Aid for International Development
+WHO       World Health Organization
+
+
+
+
+                      Document No. EFDA/GDL/067          Version No. 007          iii
+                                                       Ethiopian Essential Medicines List
+
+
+
+
+Acknowledgments
+
+The Ministry of Health and the Ethiopian Food and Drug Authority would like
+to acknowledge all individuals and organizations involved in the revision of the
+Essential Medicine List (EML) for their commitment and unwavering efforts in
+finalizing the document.
+We express our sincere thanks to the Technical Working Group members for
+their steadfast and dedicated technical contributions in reviewing and revising
+the EML, making it a reality.
+Lastly, we would also like to gratefully acknowledge the technical guidance
+and financial support provided by the United States Agency for International
+Development (USAID) through the Results for Development (R4D) project and
+Jhpiego, and the World Health Organization (WHO). Our thanks also go to John
+Snow Inc. (JSI) and the Ethiopian Pharmaceutical Association (EPA) for their
+invaluable technical support throughout the revision process.
+
+
+
+
+                           Document No. EFDA/GDL/067           Version No. 007         v
+Ethiopian Essential Medicines List
+
+
+
+
+Foreword - Message from the EFDA
+
+The availability of safe, effective, and quality medicines is the backbone of
+healthcare services at all levels. The Ethiopian Essential Medicine List (EML)
+is a crucial tool that promotes access to essential medicines and ensures
+their correct selection, procurement, and use, thereby achieving maximum
+therapeutic benefit and optimal patient outcomes as envisioned in Universal
+Health Coverage (UHC).
+Ethiopia has been publishing the EML for nearly four decades. The first edition
+was published by the then Medicine Regulatory Section of the Ministry of
+Health in 1987. The development and revision process of the EML is stipulated
+in the Food and Medicine Administration Proclamation No. 1112/2019, Article
+4 (8), which authorizes the EFDA to prepare and periodically revise the EML
+as necessary. Given the dynamic nature of medicine use, the EML requires
+regular updates. The current revision is based on scientific evidence and
+the national health context. It also considers the WHO Model EMLs, 2023
+edition. A systematic and well-managed consensus-based process ensured
+the incorporation of current evidence-based therapeutic practices, supported
+by extensive scientific data and rigorous selection criteria. Therefore, the
+selection of medicines in this list is well justified and appropriately aligned
+with the national health sector context.
+Recognizing this, the National EML has been revised for the seventh time. This
+revision involved extensive stakeholder consultations including a series of
+workshops, reviewing the updates to clinical and disease-specific guidelines,
+and feedback solicited through the Ministry of Health and EFDA websites.
+Additionally, national assessment was conducted, and the findings were used
+as input during the revision of the EML.
+
+
+
+
+vi        Document No. EFDA/GDL/067    Version No. 007
+                                                       Ethiopian Essential Medicines List
+
+
+
+
+The EML should be used with confidence and commitment as a highly relevant,
+evidence-based and up-to-date reference document. Healthcare providers,
+purchasers, regulators, and other relevant stakeholders are advised to utilize
+this essential list. The Ethiopian government will use it to guide the selection
+of medicines across all healthcare settings, and all healthcare workers are
+expected to adhere to it in their prescribing, dispensing, and administration
+of medicines.
+Finally, I extend my heartfelt gratitude to all those who directly and indirectly
+contributed in the revision process, including the staff of MOH, EFDA, the
+Technical Working Group members, development partners, and workshop
+participants. Your tireless efforts made this revision possible. I strongly
+encourage all concerned health professionals and other stakeholders to make
+the best use of the EML in their daily work and provide feedback to the EFDA
+for its improvement and future revisions.
+
+
+
+
+Heran Gerba,
+Director General
+Ethiopian Food and Drug Authority
+
+
+
+
+                           Document No. EFDA/GDL/067          Version No. 007         vii
+Ethiopian Essential Medicines List
+
+
+
+
+Synopsis
+
+The Ministry of Health (MOH) and the Ethiopian Food and Drug Authority
+(EFDA) established a multidisciplinary team of professionals, including the
+Essential Medicines List (EML) Review Technical Working Groups (TWG) and
+Core Team from different organizations, to review the EML and ensure that it
+is based on the most current information. The EML review involved a series of
+meetings and discussions with a variety of healthcare specialists, as well as
+internal and external consultations, to produce this final product.
+During this revision process, various changes were made to the medicine
+list from the previous edition. These changes include the addition of new
+therapeutic categories, medicines, strengths, and dosage forms. Medicines
+that are considered obsolete, unsafe or have more cost-effective alternatives
+were deleted. In addition, therapeutic alternatives were introduced for some
+of the medicines which provide options to the list. The EML presents a list
+of minimum medicine needs for a basic health-care system, listing the most
+efficacious, safe, and cost–effective medicines for priority conditions.
+In this edition, medicines are listed by 29 major pharmacologic and/or
+therapeutic categories, within which there are 118 sub-categories. Among
+these, 5 major categories and 10 sub- categories are newly incorporated.
+Within each category, medicines are listed in alphabetical order by their
+international non-proprietary name (INN), dosage form, and strength. The
+listing does not imply preference for one medicine over another. In addition,
+this EML contains 548 medicines compared to the previous edition, which
+contained 498 medicines.
+The classification of antibiotics into Access, Watch, and Reserve (AWaRe)
+classes was also updated to guide the rational use of antibiotics in line
+with the national context and WHO recommendations in order to address
+antimicrobial stewardship efforts.
+
+
+
+
+viii       Document No. EFDA/GDL/067   Version No. 007
+                                                       Ethiopian Essential Medicines List
+
+
+
+
+Introduction
+
+The provision of comprehensive healthcare services by health facilities
+necessitates the availability of safe, efficacious, quality, and affordable
+medicines at all times. Access to essential medicines is a core component
+of the right to health and is a requisite to the attainment of national health
+goals. Given the vast number of medicines in the market, it’s neither wise
+nor affordable to make all these medicines available in any given country.
+Therefore, ensuring the availability of safe, efficacious, and high-quality
+medicines necessitates limiting the number of medicines used in a country.
+The Essential Medicine List (EML) defines the priority medicines for the health
+sector, aiming to provide equitable healthcare to the population in line with
+defined policies, strategies, laws, standards, and guidelines. It also plays a
+key role in promoting the rational use of medicines. This EML is based on the
+concepts and principles of the WHO Model List of Essential Medicines.
+
+1.1. Criteria for selection of medicines:
+
+The following criteria were considered in the revision process:
+a.   Public health relevance: The contribution of the medicine to meeting the
+     priority care needs of the population. It is used to treat the most common
+     prevalent diseases affecting the majority of the population.
+b.   Safety, comparative efficacy, and quality: Scientifically proven and
+     acceptable safety profile, proven and reliable efficacy compared with
+     available alternatives, and compliance with internationally accepted
+     standards, including stability under Ethiopia’s storage conditions.
+c.   Comparative cost-effectiveness: Favorable cost-benefit ratio in terms of
+     total product and treatment costs compared with available alternatives.
+d.   Local registration: Consideration of whether the medicine is registered in
+     Ethiopia by EFDA. Essential medicines not yet registered can be included
+     in the EML, anticipating fast-tracked registration of the medicine.
+e.   Fixed dose combination products: Essential medicines should be
+     formulated as single molecules. Fixed dose combination products are
+     selected only when the combination has a proven advantage in therapeutic
+     effect, safety, adherence in use, and decreasing the emergence of drug
+     resistance. The combination should also have the benefits of decreasing
+     pill burden and supply management costs.
+
+
+
+
+                           Document No. EFDA/GDL/067          Version No. 007          ix
+Ethiopian Essential Medicines List
+
+
+1.2. Main use of the EML
+
+The EML aims to assist the proper functioning of the health system and
+enhance the availability and proper use of medicines for improved health
+outcomes. The health sector will realize the benefits of the EML when it
+is appropriately utilized in healthcare financing and essential medicines
+supply budgeting, health insurance schemes, selection, procurement, and
+distribution, management of donations, regulation and quality assurance
+activities, healthcare workforce development, antimicrobial containment
+polices, local production initiatives, and appropriate use of medicines.
+
+
+1.3. EML Review and Revision Process
+
+The EML 2024 revision process involved several key steps to ensure the
+list is comprehensive, evidence-based, and aligned with both national and
+international guidelines. Various process has been followed to review and
+revise the essential medicines lists.
+
+Preliminary review: the process began with a preliminary review to assess
+relevance of the current lists and identify areas for improvement. A quick
+assessment was conducted to identify deletion, addition and modifications of
+the essential medicines. This initial step was crucial in setting the stage for a
+thorough and systematic revision. In this step, necessary resources were also
+secured and required arrangements for the revision process were finalized.
+
+Technical Working Group: following the preliminary review, a Technical Working
+Group (TWG) was established. This multidisciplinary team comprised experts
+from various fields who brought diverse perspectives and expertise to the
+revision process. The TWG was instrumental in guiding the overall direction of
+the review and ensuring that all necessary aspects were considered.
+
+Core Technical Team: This smaller group focused on the day-to-day tasks of
+the revision process, working closely with the TWG to develop detailed plans
+and strategies. They are also primarily tasked with developing a comprehensive
+guide for the EML revision.
+
+Development of a guide for EML revision: This guide outlined the
+methodologies, criteria, and processes to be followed during the revision,
+ensuring consistency and rigor throughout the revision.
+
+
+
+
+x        Document No. EFDA/GDL/067     Version No. 007
+                                                       Ethiopian Essential Medicines List
+
+
+Review and update of the EML: With the guide in place, the team began the
+actual review and revision of the EML. This involved a careful examination of
+existing lists, as well as the inclusion and deletion of medicines based on
+the latest scientific evidence and best practices. The team prepared a zero-
+draft list, which served as a preliminary version for further refinement and
+consultation.
+
+Consultations with stakeholders: The team sought input from a wide
+range of stakeholders, including frontline healthcare providers, professional
+associations, academic institutions, regional health bureaus, and partners.
+These consultations ensured that the revised EML was both comprehensive
+and practical; meeting the needs of the healthcare system and the population
+it serves.
+
+Approval of the EML: After extensive consultations and refinements, the
+TWG conducted a thorough review of the final EML draft. This review process
+involved rigorous scrutiny to ensure that the list was accurate, evidence-
+based, and aligned with both national and global standards. Following this,
+the final version of the EML was edited and formatted, and approved by the
+Ethiopian Food and Drug Authority (EFDA) leadership.
+
+The following materials have been used as a source document while revising
+the EEML- 2024.
+1.   Standard Treatment Guideline for General Hospitals in Ethiopia, 2021
+2.   Guidelines for Clinical and Programmatic Management of TB, TB/HIV, DR-
+     TB and Leprosy in Ethiopia 7th edition (August, 2021)
+3.   National Malaria Guideline, 5th edition ( August, 2022)
+4.   National consolidated Guideline for comprehensive HIV prevention, care
+     and treatment (January, 2022)
+5.   WHO Model List 23rd edition (Adults) and 9th edition (Children) of 2023
+6.   The 2023 WHO AWaRe Classification of Antibiotics for Evaluation and
+     Monitoring of use (WHO/EMP/IAU/2023.11)
+7.   Ethiopian Essential Medicine List (6th edition, 2020)
+8.   Guideline for Diagnosis, Treatment and Prevention of Leishmaniasis in
+     Ethiopia, 2nd edition (June, 2013)
+9.   National Comprehensive Guidelines for Clinical and Programmatic
+     Management of Major Non-Communicable Diseases (February, 2016)
+10. Ethiopian Pharmaceuticals Supply Services (EPSS) Procurement lists
+    (September, 2023)
+11. Ethiopian Health Insurance Agency Medicine list (2st edition, 2023)
+
+                           Document No. EFDA/GDL/067          Version No. 007          xi
+Ethiopian Essential Medicines List
+
+
+
+
+AWaRe Classification of Antibiotics
+
+AWaRe stands for ACCESS, WATCH, and RESERVE. It is an antibiotic
+classification system introduced in 2017 by WHO. The EEML 2024 has adopted
+the WHO’s AWaRe classification with modifications based on the prevailing
+healthcare delivery system and expert opinion. It includes 36 core or prototype
+antibiotics classified as Access (14), Watch (15), or Reserve (7), based on their
+pharmacological classes (see Table 1)
+ACCESS Group: These antibiotics have activity against a wide range of
+commonly encountered susceptible pathogens while showing lower resistance
+potential than antibiotics in the Watch and Reserve groups. They are widely
+used as empiric treatment options for most infectious syndromes and should
+be widely accessible, affordable, and quality-assured, accounting for 60 % of
+national antimicrobial consumption.
+WATCH Group: These antibiotics have higher resistance potential and
+include most of the highest priority agents among the Critically Important
+Antimicrobials (CIA) for Human Medicine. They are recommended as first line
+or alternative options for some of life-threatening infections. They are also
+key targets for hospital stewardship programs and should account for less
+than 40 % of antimicrobial consumption.
+RESERVE Group: These antibiotics are reserved for treatment of confirmed
+or suspected infections due to multi drug-resistant organisms and should
+be used as “last -resort” options. They must be protected and prioritized as
+key targets for hospital stewardship programs to preserve their effectiveness.
+The AWaRe classification aims to promote rational antibiotic use and provide
+a tool for antimicrobial stewardship activities and monitoring of antimicrobial
+consumption. Its implementation aims to improve the national and health
+facility antibiotic consumption goals, increasing the proportion of Access
+group antibiotics consumption to at least 60% and reducing the use of a
+Watch and Reserve group antibiotics.
+
+
+
+
+xii       Document No. EFDA/GDL/067     Version No. 007
+                                                       Ethiopian Essential Medicines List
+
+
+
+Table 1: AWaRe classification of antibiotics in the EEML2024
+
+
+ Access                        Watch                      Reserve
+ 1.   Amoxicillin              1.   Amikacin              1.    Ceftazidime +
+ 2. Amoxicillin + Clavulanic   2. Ampicillin +                  Avibactam
+    acid                          Sulbactam               2. Colistin
+ 3. Ampicillin                 3. Azithromycin            3. Linezolid
+ 4. Benzathine                 4. Cefepime                4. Meropenem
+    benzylpenicillin           5. Cefixime                5. Meropenem +
+    (Penicillin G,                                           aborbactam
+    Benzathine)                6. Cefotaxime sodium
+                               7.   Ceftazidime           6. Neomycin
+ 5. Benzylpenicillin
+    (Penicillin G)             8. Ceftriaxone             7.    Polymyxin B
+
+ 6. Cefalexin                  9. Cefuroxime
+ 7.   Cefazolin                10. Ciprofloxacin
+ 8. Cloxacillin                11. Clarithromycin
+ 9. Doxycycline                12. Clindamycin
+ 10. Gentamicin                13. Norfloxacin
+ 11. Metronidazole             14. Piperacillin +
+ 12. Nitrofurantoin                Tazobactam
+
+ 13. Procaine-                 15. Vancomycin
+     benzylpenicillin
+ 14. Sulphamethoxazole +
+     Trimethoprim
+
+
+
+Summary of Main Changes
+
+The 2024 revision of EML incorporates several significant updates to ensure
+it remains relevant and effective for the healthcare system. One of the major
+changes is the addition of new therapeutic categories and medicines. This
+revision introduces 77 new medicines (Annex 2) and incorporates new dosage
+forms and strengths for existing medicines. These additions are aimed at
+expanding treatment options and enhancing patient care.
+Conversely, the EML also saw the removal of certain medicines. Obsolete
+medicines, which are no longer considered essential, have been deleted
+
+
+
+                           Document No. EFDA/GDL/067           Version No. 007       xiii
+Ethiopian Essential Medicines List
+
+
+
+
+(Annex 2). Additionally, medicines that have more cost-effective or safer
+alternatives available were also removed from the list. This streamlining
+ensures that the EML contains only the most relevant and effective medicines
+for current medical practices.
+A significant modification in this edition involves the update of dosage
+recommendations for specific medicines based on the latest clinical evidence.
+Furthermore, the categorization of medicines has been revised to better align
+with contemporary clinical guidelines and practices. These changes aim to
+improve the clarity and usability of the EML for healthcare providers, ensuring
+they have the most accurate and up-to-date information for prescribing.
+The 2024 EML also introduces therapeutic alternatives within core lists. This
+provides healthcare providers with more options for treatment, especially in
+scenarios where the primary medicine might not be available or suitable. The
+inclusion of these alternatives is clearly outlined to guide providers on their
+appropriate use, enhancing flexibility in treatment without compromising on
+effectiveness or safety.
+A noteworthy update is the adoption of the WHO’s AWaRe classification
+system, tailored to fit the local context. This system categorizes antibiotics
+into Access, Watch, and Reserve groups to promote rational use and
+antimicrobial stewardship. The classification of 36 core antibiotics under this
+system aims to reduce the risk of antibiotic resistance and ensure the most
+effective antibiotics are preserved for critical situations.
+The revision process also focused on aligning the EML with both national and
+international guidelines. The EML has been harmonized with the WHO Model
+List of Essential Medicines, 2023 edition, and is aligned with updated national
+clinical and disease-specific guidelines. This ensures that the EML reflects
+the most current and globally accepted medical practices.
+Extensive stakeholder consultations were a critical part of the revision
+process. Feedback was sought from a broad range of stakeholders, including
+healthcare providers, professional associations, academic institutions, and
+regional health bureaus. These consultations ensured that the EML meets the
+practical needs of the healthcare system and addresses the specific health
+challenges faced by the Ethiopian population.
+Finally, the revisions were grounded in robust scientific evidence and best
+practices. The process employed a systematic approach to evaluate and
+select medicines, ensuring that each inclusion and exclusion was justified
+by the latest scientific data. This evidence-based approach guarantees that
+the EML remains a trustworthy and effective tool for healthcare providers,
+supporting the provision of safe, effective, and affordable medicines to the
+Ethiopian population.
+
+
+xiv        Document No. EFDA/GDL/067    Version No. 007
+                                                              Ethiopian Essential Medicines List
+
+
+
+
+Pharmacotherapeutic Classification of Medicines
+S.
+No   Generic name                 Dosage Form and Strength
+
+
+GI.000. Gastrointestinal Medicines
+GI.100 Antacids and Antiflatulents
+1    Aluminum hydroxide +         Suspension: (125mg + 250mg + 100mg + 50mg)/5ml
+     Magnesium hydroxide          Tablet (chewable): 200mg + 400mg + 100mg +
+     + Sodium alginate +
+                                  50mg
+     Simethicone*
+                                  * Aluminum hydroxide + Magnesium hydroxide + Simethicone can
+                                  be used as an alternative.
+
+2    Aluminum hydroxide +         Tablet (chewable): 120mg + 250 mg
+     Magnesium trisillicate
+3    Simethicone                  Tablet (chewable): 80mg
+                                  Oral drop: 40mg/ml, 66.6mg/ml,
+GI.200 Antiulcer Medicines
+1    Cimetidine                   Injection: 100mg/ml in 2ml ampoule
+2    Famotidine                   Tablet: 20mg, 40mg
+3    Omeprazole*                  Tablet/Capsule: 10 mg, 20 mg, 40mg
+                                  Powder for injection: 40 mg in vial
+                                  Powder for oral liquid: 20 mg, 40 mg sachets
+                                  * Other PPIs can be used as alternatives
+
+GI.300. Medicines for Upper GI Bleeding
+1    Octreotide                   Injection: 50mcg/ml, 100mcg/ml, 200mcg/ml,
+                                  500mcg/ml
+2    Omeprazole                   Powder for injection: 40 mg in vial
+3    Propranolol                  Tablet:10mg, 20mg, 40mg
+4    Pantoprazole                 Injection: 40 mg/vial
+                                  Tablet: 20mg, 40 mg
+GI.400. Antispasmodics
+1    Hyoscine (Scopolamine)       Injection: 20mg/ml
+     butyl bromide                Tablet: 10mg
+                                  Syrup: 5mg/5ml
+2    Hyoscine (Scopolamine)       Injection: 0.4mg/ml, 0.6mg/ml in 1ml ampoule
+     hydrobromide                 Transdermal patches: 2.1mg/72 hours
+                                  Tablet: 0.6mg
+
+
+
+
+                              Document No. EFDA/GDL/067                 Version No. 007          1
+Ethiopian Essential Medicines List
+
+
+
+
+S.
+No    Generic name                   Dosage Form and Strength
+GI.500. Antiemetic Medicines
+1     Aprepitant                     Capsule: 80 mg, 125 mg, 165 mg
+                                     Powder for oral suspension: 125 mg in sachet
+2     Chlorpromazine                 Drops: 25mg/ml
+      hydrochloride                  Tablet: 25mg, 100mg
+3     Dimenhydrinate                 Tablet: 50mg
+                                     Injection solution: 50mg/ml
+4     Dexamethasone                  Injection: 4mg/ml
+                                     Oral liquid: 0.5 mg/5 ml, 2 mg/5 ml
+                                     Oral solid:0.5 mg, 0.75 mg, 1.5 mg, 4 mg
+5     Doxylamine + Vitamin B6        Tablet: 10mg + 10mg
+      (pyridoxine)
+6     Metoclopramide                 Drops: 0.2mg/0.05ml
+      hydrochloride                  Injection: 1mg/ml, 5mg/ml in 2ml ampoule
+                                     Syrup: 5mg/5ml
+                                     Tablet: 10mg
+7     Ondansetron                    Injection: 2 mg/ml in 2 ml
+                                     Oral liquid: 4 mg base/5 ml
+                                     Tablet: 4 mg, 8mg, 24mg
+GI.600. Cathartics and Laxatives
+1     Bisacodyl                      Suppository: 5mg, 10mg
+                                     Tablet: 5mg, 10mg
+2     Castor oil                     Liquid (100%): 30ml, 60ml
+3     Glycerin                       Suppository: 1gm, 1.36gm, 2gm, 2.76gm
+4     Lactulose                      Enema: 300ml lactulose + + 700ml water
+                                     Oral solution: 10g/15ml, 3.35gm/5ml
+5     Polyethylene glycol (PEG)      Powder: 17gm per oral dose
+
+
+
+
+2        Document No. EFDA/GDL/067          Version No. 007
+                                                               Ethiopian Essential Medicines List
+
+
+
+
+S.
+No   Generic name                 Dosage Form and Strength
+GI.700. Medicines Used in Diarrhea
+1    Loperamide                   Tablet/Capsule: 2mg
+2    Oral Rehydration Salts       Powder for dilution, each sachet for 1 liter
+                                  contains:
+                                  Glucose: 75 mEq
+                                  Sodium: 75 mEq or mmol/L
+                                  Chloride: 65 mEq or mmol/L
+                                  Potassium: 20 mEq or mmol/L
+                                  Citrate: 10 mmol/L
+                                  Osmolarity: 245 mOsm/L
+                                  Glucose: 13.5 g/L
+                                  Sodium chloride: 2.6 g/L
+                                  Potassium chloride: 1.5 g/L
+                                  Trisodium citrate dihydrate: 2.9 g/L
+3    ReSoMal (Rehydration         For each sachet for 2 liter contains
+     Solution for Malnutrition)   Glucose: 125 mmol/L
+                                  Sodium: 45 mmol/L
+                                  Potassium: 40 mmol/L
+                                  Chloride: 70 mmol/L
+
+
+                                  Total Osmolarity: 294mEq/liter
+4    Zinc sulfate*                Tablet (dispersible): 10mg,20mg
+                                  Oral liquid: 10mg/unit
+                                  * In acute diarrhea zinc sulfate should be used as an adjunct to oral
+                                  rehydration salts (co-packaged ORS/zinc)
+
+GI.800. Medicines Used for Hemorrhoids
+1    Betamethasone valerate       Ointment/cream: 0.5mg + 1mg + 25mg
+     + Phenylephrine
+     hydrochloride + Lidocaine
+     hydrochloride
+2    Hydrocortisone +           Suppository: 5mg + 10mg + 5mg + 10mg
+     Framycetin + Cinchocaine + Ointment/cream: 15g/30g
+     Esculoside
+
+
+
+
+                              Document No. EFDA/GDL/067                 Version No. 007               3
+Ethiopian Essential Medicines List
+
+
+S.
+No    Generic name                   Dosage Form and Strength
+GI.900. Medicines Used for Inflammatory Bowel Disease
+1     Azathioprine                   Tablet: 25mg, 50mg
+                                     Oral liquid: 10mg/ml
+                                     Powder for injection (as sodium salt): 50mg,
+                                     100mg
+2     Budesonide                     Tablet: 3mg, 6 mg, 9 mg
+3     Methylprednisolone             Injection (as sodium succinate): 40mg/ml, 80mg/
+                                     ml
+4     Sulfasalazine*                 Tablet: 500mg
+                                     * Mesalazine can be used as alternative.
+
+
+
+CV.000.Cardiovascular Medicines
+CV.100. Medicines for Heart Failure
+1     Candesartan*                   Tablet: 4mg, 8mg, 16mg
+                                     * Valsartan and losartan can be used as alternatives.
+
+2     Captopril                      Tablet: 12.5mg
+3     Dapagliflozin                  Tablet: 5mg, 10mg
+                                     * Empagliflozin can be used as alternative
+
+4     Digoxin                        Elixir: 0.05mg/ml
+                                     Injection: 0.25 mg/ml in 2ml ampoule
+                                     Tablet:0.0625 mg, 0.125 mg, 0.25mg
+5     Enalapril*                     Tablet: 2.5mg, 5mg, 10mg, 20mg
+                                     Oral liquid (as hydrogen maleate): 1 mg per ml
+                                     * Lisinopril can be used as alternatives
+
+6     Furosemide                     Injection: 10 mg/ml in 2ml ampoule
+                                     Oral liquid: 20 mg/5ml, 50 mg/5ml
+                                     Tablet: 20mg, 40 mg
+7     Hydrochlorothiazide            Oral liquid: 50 mg/5ml
+                                     Tablet: 25mg
+8     Metoprolol succinate           Tablet: 25mg, 50mg,100mg
+                                     * Bisoprolol and carvedilol can be used as alternatives
+
+9     Norepinephrine                 Injection: 1mg/1ml
+10    Sacubitril + Valsartan         Tablet: 24mg + 26mg, 49mg + 51mg, 97mg + 103mg
+11    Spironolactone                 Tablet: 25mg
+                                     Oral liquid: 5mg/5ml, 10mg/5ml, 25mg/5ml
+
+
+
+
+4        Document No. EFDA/GDL/067             Version No. 007
+                                                               Ethiopian Essential Medicines List
+
+
+S.
+No   Generic name                  Dosage Form and Strength
+CV.200 Antiarrhythmics
+1    Adenosine                     Injection: 3mg/ml
+2    Amiodarone                    Tablet: 100mg, 200mg, 400mg
+                                   Injection: 50mg/ml
+3    Atropine*                     Injection, 0.1mg/ml, 1mg/ml
+                                   * Isoprenaline can be used as an alternative
+
+4    Digoxin                       Elixir: 0.05mg/ml
+                                   Injection: 0.25 mg/ml in 2mlampoule
+                                   Tablet: 0.0625mg, 0.125mg, 0.25mg
+5    Lidocaine hydrochloride       Injection: 5mg/ml, 10mg/ml, 20mg/ml in 20ml vial
+6    Metoprolol tartrate           Injection: 1mg/ml,5mg/ml
+                                   Tablet: 25mg, 50mg, 100mg
+                                   * Propranolol, carvedilol, and bisoprolol can be used as
+                                   alternatives
+
+7    Procainamide                  Injection: 100mg/ml, 500mg/ml
+8    Verapamil                     Injection: 2.5mg/ml in 2ml ampoule
+                                   Tablet: 40mg, 80mg
+CV.300 Antihypertensives
+1    Amlodipine*                   Tablet: 2.5mg, 5mg, 10mg
+                                   * Nifedipine (long acting) can be used as an alternative
+
+2    Candesartan                   Tablet: 8mg,16mg
+                                   * Losartan, telmisartan, valsartan, and other angiotensin receptor
+                                   1 inhibitors (ARBs) can be used as alternatives
+
+3    Carvedilol                    Tablet: 3.125mg, 6.25mg, 12.5mg, 25mg
+4    Enalapril                     Tablet : 2.5mg, 5mg ,10mg, 20mg
+                                   Oral liquid: 1 mg/mL (as hydrogen maleate)
+                                   * Other ACEIs can be used as alternatives
+
+5    Hydralazine                   Injection: 20mg/ml in 1ml ampoule
+6    Hydrochlorothiazide*          Tablet: 25mg, 50mg
+                                   * Chlorthalidone can be used as an alternative
+
+7    Labetalol                     Injection: 5mg/ml, 100mg/20ml
+                                   Tablet: 100mg
+8    Lisinopril + Amlodipine       Tablet: 10 mg + 5 mg, 20 mg + 5 mg, 20 mg + 10
+                                   mg.
+9    Lisinopril +                  Tablet: 10 mg + 12.5 mg, 20 mg + 12.5 mg, 20 mg +
+     Hydrochlorothiazide           25 mg.
+
+
+
+
+                               Document No. EFDA/GDL/067                 Version No. 007                5
+Ethiopian Essential Medicines List
+
+
+S.
+No    Generic name                   Dosage Form and Strength
+10    Metoprolol succinate           Tablet: 25mg, 50mg, 100mg
+                                     * Bisoprolol can be used as an alternative
+
+11    Methyldopa*                    Tablet: 250mg, 500mg
+                                     *Methyldopa should be used only in the management of pregnancy-
+                                     induced hypertension.
+
+CV.400. Diuretics
+1     Furosemide                     Injection: 10mg/ml in 2ml ampoule
+                                     Tablet: 40mg
+                                     Oral liquid: 20 mg/5ml, 50mg/5ml
+                                     * Toresamide can be used as an alternative
+
+2     Hydrochlorthiazide*            Tablet: 25mg, 50mg
+                                     * Chlorthalidone and indapamide can be used as alternatives
+
+3     Mannitol                       Injection: 10%, 20%
+4     Spironolactone*                Tablet: 25mg
+                                     * Eplerenone can be used as an alternative
+
+CV.500. Medicines Used for Angina/Ischemic Heart Disease
+1     Glyceryl trinitrate            Tablet (sublingual): 0.3mg, 0.5mg
+      (Nitroglycerine)*              Tablet (sustained release): 2.5mg
+                                     Injection: 5mg/ml
+                                     Spray: 400mcg/spray
+                                     * Isosorbide dinitrate can be used as an alternative
+
+2     Metoprolol succinate*          Table: 25mg, 50mg
+                                     * Atenolol and carvedilol can be used as alternatives
+
+3     Metoprolol tartrate            Injection: 1mg/ml, 5mg/ml
+4     Ranolazine*                    Tablet: 375mg, 500mg, 750mg, 1000mg
+                                     * Trimetazidine can be used as an alternative
+
+5     Verapamil                      Tablet: 40mg, 80mg
+CV.600.Medicine Used for Vascular Shock
+1     Adrenaline (Epinephrine)       Injection (as hydrochloride or hydrogen tartrate): 1
+                                     mg/ml in 1ml ampoule.
+                                     Injection (as acid tartrate or hydrochloride): 100
+                                     micrograms/ml in 10 ml ampoule
+2     Dopamine hydrochloride*        Injection: 40mg/ml in 5ml ampoule
+                                     * Dobutamine can be used as an alternative
+
+3     Noradrenaline                  Injection: 1mg/ml in 4ml ampoule
+      (Norepinephrine)
+
+
+
+
+6        Document No. EFDA/GDL/067             Version No. 007
+                                                               Ethiopian Essential Medicines List
+
+S.
+No   Generic name                 Dosage Form and Strength
+CV.700.Medicines Used for Pulmonary Hypertension
+1    Sildenafil citrate*          Tablet: 25mg, 50mg, 100mg
+                                  Suspension: 10mg/ml
+                                  * Tadalafil and bosentan can be used as alternatives
+
+CV. 800 Lipid-lowering Agents
+1    Atorvastatin                 Tablet: 10mg, 20mg, 40mg, 80mg
+                                  * Simvastatin and rosuvastatin can be used as alternatives
+
+2    Omega-3 fatty acid           Capsule: 1gm
+CV.900. Antiplatelates
+1    Acetylsalicylic acid         Tablet (enteric coated): 75mg, 81mg, 100mg,
+     (Aspirin)                    300mg
+2    Clopidogrel*                 Tablet: 75mg, 300mg
+                                  * Ticagrelor can be used as an alternative
+
+CV.1000. Thrombolytic Agents
+1    Alteplase                    Powder for injection: 10mg, 20mg, 50mg in vial
+2    Streptokinase                Powder for injection: 1.5 million IU in vial
+
+
+RE.000. Respiratory Medicines
+RE.100. Antitussive/Expectorant
+1    Codeine phosphate*           Tablet: 15mg, 30mg
+                                  * Use in children under the age of 12 is contraindicated
+
+2    Dextromethorphan             Syrup: 15mg/5ml
+     hydrobromide
+3    Guaifenesin                  Syrup: 100mg/5ml
+RE.200. Anti-asthmatic Medicines and Medicines for Chronic Obstructive Pulmonary
+Disease
+1    Adrenaline (Epinephrine)     Injection (as hydrochloride or hydrogen tartrate): 1
+                                  mg/ml in 1 ml ampoule
+2    Aminophylline                Injection: 250mg/10ml in 10ml
+3    Beclomethasone               Oral Inhalation (aerosol): 50mcg/dose, 100mcg/
+     dipropionate*                dose, 200mcg/dose
+                                  * Budesonide can be used as alternatives
+
+4    Budesonide + Formoterol*     Dry powder inhaler: 80 mcg + 4.5 mcg, 160 mcg +
+                                  4.5 mcg, 320 mcg + 9mcg
+                                  * Fluticasone + Salmeterol can be used as alternatives
+
+5    Magnesium sulfate            Injectable solution: 40mg/ml
+6    Hydrocortisone succinate     Injection: 40mg/ml, 80mg/2ml
+                                  Powder for injection: 100mg in a vial
+
+
+
+                            Document No. EFDA/GDL/067                    Version No. 007       7
+Ethiopian Essential Medicines List
+
+
+S.
+No    Generic name                   Dosage Form and Strength
+7     Ipratropium bromide            Aerosol: 20mcg/metered dose, 40mcg/metered
+                                     dose inhalation
+8     Oxygen                         Inhalation (medical gas)
+9     Prednisolone                   Tablet: 5mg
+                                     Syrup: 2.5mg/5ml
+10    Salbutamol                     Inhalation (aerosol): 0.1 mg (as sulfate) per dose
+                                     Respirator solution for use in nebulizers: 5 mg/mL
+                                     (as sulfate).
+                                     Injection: 50 micrograms/mL (as sulfate) in 5 mL
+                                     ampoule.
+11    Tiotropium                     Powder for inhalation, capsule: 18mcg
+                                     Inhalation solution: 1.25 mcg, 2.5 mcg
+RE.300. Medicines for Sarcoidosis, Intersitital Lung disease
+1     Azathioprine*                  Tablet: 50mg
+                                     * Mycophenolate mofetil can be used as an alternative
+
+2     Methotrexate                   Tablet: 2.5mg, 5mg
+3     Prednisolone                   Tablet: 5mg
+                                     Syrup: 2.5mg/5ml
+RE.400.Medicines for Apnea of Prematurity
+1     Aminophylline                  Injection: 25mg/ml in 10ml
+2     Caffeine citrate               Injection: 20 mg/ mL (equivalent to 10 mg caffeine
+                                     base/ mL).
+                                     Oral liquid: 20 mg/ mL (equivalent to 10 mg
+                                     caffeine base/ mL).
+
+
+AI.000.Anti-infectives
+AI.100.Antibacterials
+AI.101. Penicillins
+1     Amoxicillin (Access)           Capsule (as trihydrate): 250mg, 500mg
+                                     Oral powder for suspension (as trihydrate):
+                                     125mg/5ml, 250mg/5ml.
+                                     Tablet (dispersaible): 125mg, 250mg, 500mg (as
+                                     trihydrate).
+
+
+
+
+8        Document No. EFDA/GDL/067            Version No. 007
+                                                               Ethiopian Essential Medicines List
+
+
+S.
+No   Generic name                   Dosage Form and Strength
+2    Amoxicillin + Clavulanic       Injection: 500mg (as sodium salt) + 100mg (as
+     acid (Access)                  potassium salt), 1g (as sodium salt) + 200mg (as
+                                    potassium salt) in vial.
+                                    Tablet (as trihydrate): 250mg + 125mg, 500mg +
+                                    125mg, 875mg + 125 mg
+                                    Tablet (dispersible): 200 mg (as trihydrate) + 28.5
+                                    mg (as potassium salt); 250 mg (as trihydrate) +
+                                    62.5 mg (as potassium salt).
+                                    Oral suspension: 125mg (as trihydrate) + 31.25mg
+                                    (as potassium salt)/5ml, 200mg + 28.5mg/5ml,
+                                    250mg (as trihydrate) + 62.5mg (as potassium
+                                    salt)/5ml, 400mg + 57mg/5ml
+3    Ampicillin (Access)            Injection (as sodium salt): 250mg, 500mg, 1g in vial
+4    Ampicillin + Sulbactam         Powder for injection: 1000mg + 500mg
+     (Watch)
+5    Benzathine benzylpenicillin Injection: 0.6 MIU, 1.2 MIU, 2.4 MIU
+     (Penicillin G, Benzathine)
+     (Access)
+6    Benzylpenicillin (Penicillin   Powder for injection (sodium or potassium salt): 1
+     G) (Access)                    MIU, 5MIU, 10 MIU
+7    Cloxacillin (Access)           Capsule (as sodium salt): 250mg, 500mg, 1g
+                                    Injection (as sodium salt): 250mg, 500mg in vial
+                                    Suspension (as sodium salt): 125mg/5ml,
+                                    250mg/5ml
+8    Piperacillin + Tazobactam      Powder for injection (as sodium salt): 2000mg +
+     (Watch)                        250mg, 4000mg + 500mg in vial
+9    Procaine-benzylpenicillin      Powder for injection: 1 g (≈1 million IU), 3 g (≈3
+     (Access)                       million IU) in vial.
+AI.102 .Cephalosporins
+1    Cefalexin (Access)             Capsule: 250mg, 500 mg
+                                    Syrup (anhydrous): 125mg/5ml, 250mg/5ml
+                                    Tablet (dispersible): 125mg, 250mg
+2    Cefazolin (Access)             Powder for injection: 500mg, 1g, 2g
+3    Cefepime (Watch)               Powder for injection: 0.5g, 1 g, 2g
+                                    Infusion solution: 1g/50ml, 2g/100ml
+4    Cefixime* (Watch)              Tablet (as trihydrate): 100mg, 200mg, 400mg
+                                    Powder for suspension: 100/5ml, 200mg/5ml,
+                                    500mg/5ml
+                                    * Cefpodoxime (Watch) can be used as an alternative
+
+
+
+                                Document No. EFDA/GDL/067               Version No. 007        9
+Ethiopian Essential Medicines List
+
+
+S.
+No    Generic name                   Dosage Form and Strength
+5     Cefotaxime sodium              Injection: 250mg, 0.5g, 1g, 2g in vial
+      (Watch)
+6     Ceftazidime (Watch)            Injection (as pentahydrate): 250mg, 0.5g, 1g, 2g in
+                                     vial
+7     Ceftazidime + Avibactam        Powder for injection: 2g + 0.5g in vial
+      (Reserve)
+8     Ceftriaxone (Watch)            Injection (as sodium salt): 0.25g, 0.5g, 1g, 2g in vial
+9     Cefuroxime (Watch)             Capsule/tablet: 125mg, 250mg
+                                     Oral suspension: 125mg/ml
+                                     Powder for injection (as sodium salt): 250 mg, 750
+                                     mg; 1.5 g in vial.
+AI.103. Macrolides
+1     Azithromycin (Watch)*          Powder for oral suspension (anhydrous):
+                                     200mg/5ml
+                                     Tablet/capsule (anhydrous): 250mg, 500mg
+                                     * Azithromycin should be considered as an Access
+                                     for the mass drug administration programs.
+2     Clarithromycin* (Watch)        Powder for oral suspension: 125mg/5ml,
+                                     250mg/5ml
+                                     Tablet: 250mg, 500mg
+                                     Powder for IV infusion: 500mg/vial
+                                     * Erythromycin can be used as alternative for the treatment of
+                                     pharyngitis in children
+
+AI.104. Carbapenems
+1     Meropenem* (Reserve)           Powder for injection (as trihydrate): 500mg/vial,
+                                     1g/ vial
+                                     * Imipenem + cilastatin (Reserve) can be used as an alternative
+
+2     Meropenem + Vaborbactam Powder for injection: 1g + 1g in vial
+      (Reserve)
+AI.105. Aminoglycosides
+1     Amikacin (Watch)               Injection (as sulfate): 50 mg/ml, 250 mg/ml in 2
+                                     ml vial
+2     Gentamicin (Access)            Injection (as sulfate): 10mg/ml, 40mg/ml in 2ml
+                                     vial
+3     Neomycin (Reserve)             Tablet: 500mg
+
+
+
+
+10        Document No. EFDA/GDL/067             Version No. 007
+                                                               Ethiopian Essential Medicines List
+
+
+S.
+No   Generic name                  Dosage Form and Strength
+AI.106. Fluroquinolones
+1    Ciprofloxacin (Watch)         Solution for IV Infusion (as hyclate): 2mg/ml
+                                   Tablet (as hydrochloride): 100mg, 250mg, 500mg
+                                   Oral suspension (anhydrous): 250mg/5ml
+2    Norfloxacin (Watch)           Tablet: 400mg
+AI.107. Tetracyclines
+1    Doxycycline (Access)          Tablet/capsule: 100mg
+                                   Powder for oral liquid: 25 mg per 5 ml (as
+                                   monohydrate), 50 mg/5 ml (calcium).
+                                   Powder for injection: 100mg in vial
+AI.108. Miscellaneous
+1    Clindamycin (Watch)           Capsule (as hydrochloride): 75mg, 150mg
+                                   Injection (as phosphate): 150mg/ml in ampoule
+                                   Oral solution (as palmitate hydrochloride):
+                                   75mg/5ml
+2    Colistin (Reserve)             Powder for injection: 1M IU (as colistemethate
+                                   sodium) (equivalent to 34 mg colistin base activity)
+                                   in vial
+3    Linezolid* (Reserve)          Injection: 2mg/ml in 300ml bag
+                                   Powder for oral liquid: 100 mg/5ml
+                                   Tablet (dispersible): 150mg, 600mg
+                                   * Tedizolid can be used as an alternative
+
+4    Metronidazole (Access)        Intravenous infusion: 5mg/ml in 100ml
+                                   Tablet/Capsule: 250mg, 500mg
+                                   Oral liquid (benzoate): 125mg /5ml
+                                   Suppository: 500mg, 1g
+5    Nitrofurantoin (Access)       Tablet: 50mg, 100mg
+                                   Oral liquid: 25mg/5ml
+6    Polymyxin B (Reserve)         Powder for injection: 500,000 IU (equivalent to 50
+                                   mg polymyxin B base) in vial
+7    Sulphamethoxazole +           Tablet (dispersible): 100mg + 20mg
+     Trimethoprim (Access)         Tablet: 400mg + 80mg, 800mg + 160mg
+                                   Oral suspension: 240mg/5ml
+                                   Injection: (80mg + 16mg)/ml in 5ml, 10ml, 30ml
+8    Vancomycin (Watch)            Capsule: 125mg, 250mg, 500mg
+                                   Powder for injection (as hydrochloride): 500mg,
+                                   1000mg in vial
+
+                               Document No. EFDA/GDL/067                Version No. 007        11
+Ethiopian Essential Medicines List
+
+
+S.
+No    Generic name                   Dosage Form and Strength
+AI.109. Anti-tuberculosis Medicines
+1     Ethambutol                     Tablet (as hydrochloride): 100 mg to 400 mg
+                                     Tablet (dispersible): 100 mg
+2     Ethambutol + Isoniazid +       Tablet: 275 mg + 75 mg + 400 mg + 150mg
+      Pyrazinamide + Rifampicin
+2     Ethambutol + Isoniazid +       Tablet: 275 mg + 75 mg + 150 mg
+      Rifampicin
+4     Isoniazid                      Tablet: 100 mg, 300 mg
+                                     Tablet (dispersible): 100 mg
+5     Isoniazid + Pyrazinamide +     Tablet: 75 mg + 400 mg + 150 mg
+      Rifampicin                     Tablet (dispersible): 50 mg + 150 mg + 75 mg
+6     Isoniazid + Rifampicin         Tablet: 75 mg + 150 mg; 150 mg + 300 mg
+                                     Tablet (dispersible): 50 mg + 75 mg
+7     Isoniazid + Rifapentine        Tablet: 300 mg + 300 mg
+8     Pyrazinamide                   Tablet: 400mg, 500mg
+                                     Tablet (dispersible): 150mg
+9     Rifabutin*                     Solid oral dosage form: 150mg
+                                     * For use only in patients with HIV receiving protease inhibitor
+
+10    Rifampicin                     Oral liquid: 20mg/ml
+                                     Solid oral dosage form: 150mg, 300mg
+11    Rifapentine                    Tablet: 150 mg (dispersible), 300 mg
+NB: The following Medicines for the treatment of multidrug-resistant tuberculosis (MDR-TB)
+should be used in specialized centers adhering to WHO standards for TB control
+      Amikacin sulfate               Injection: 250 mg/ml in 2 ml vial
+      Amoxicillin + clavulanic       Powder for oral liquid: 250 mg (as trihydrate) +
+      acid*                          62.5 mg (as potassium salt)/5mL.
+                                     Tablet: 500 mg (as trihydrate) + 125 mg (as
+                                     potassium salt)
+                                     * For use only in combination with meropenem or imipenem +
+                                     cilastatin.
+
+      Bedaquiline                    Tablet: 20mg, 100mg
+      Clofazimine                    Capsule: 50mg,100mg,
+      Cycloserine*                   Capsule: 125mg, 250mg
+                                     * Terizidone can be used as an alternative
+
+      Delamanid                      Tablet: 50 mg tablet
+                                     Tablet (dispersible): 25 mg
+
+
+
+
+12        Document No. EFDA/GDL/067             Version No. 007
+                                                            Ethiopian Essential Medicines List
+
+
+S.
+No   Generic name                Dosage Form and Strength
+     Ethionamide*                Tablet: 125mg, 250mg
+                                 Tablet (dispersible): 125mg
+                                 * Prothionamide can be used as an alternative
+
+     Levofloxacin                Tablet: 250mg, 500mg, 750mg
+                                 Tablet (dispersible): 100mg
+     Linezolid                   Tablet: 600mg
+                                 Tablet (dispersible): 150 mg
+     Meropenem*                  Powder for injection (as trihydrate): 500mg, 1g in
+                                 vial
+                                 * Imipenem-cilastatin can be used as an alternative
+
+     Moxifloxacin                Tablet: 400mg
+                                 Tablet (dispersible): 100mg
+                                 Solution for infusion: 400mg/250ml
+     P-aminosalicylate sodium    Sachet: 5.52 g (equivalent to 4 g p-aminosalicylic
+                                 acid)
+     Pretomanid                  Tablet: 200 mg
+     Streptomycin                Powder for injection: 1gm, 5gm base
+AI.110.Antileprotic medicines
+1    Clofazimine                 Capsule: 50mg, 100mg
+2    Dapsone                     Tablet: 25mg, 50mg, 100mg
+3    Rifampicin                  Capsule: 150mg, 300mg
+                                 Oral liquid: 20 mg/ml
+AI.200.Antifungals
+1    Amphotericin B              Powder for injection (liposomal complex): 50mg/
+                                 vial
+2    Caspofungin*                Powder for injection: 50 mg, 70 mg
+                                 * Micafungin can be used as alternatives
+
+3    Clotrimazole                Tablet (vaginal): 100mg, 200mg, 500mg
+4    Fluconazole                 Capsule/tablet: 50mg, 100mg, 200mg
+                                 Oral liquid: 50mg/5ml, 200mg/5ml
+                                 Injection: 2 mg/ml in vial
+5    Flucytosine                 Capsule: 250mg, 500mg
+                                 IV Infusion: 10mg/ml, 2.5g/250ml
+6    Griseofulvin                Tablet: 125mg, 250mg
+                                 Oral suspension: 125mg/5ml
+
+
+
+
+                            Document No. EFDA/GDL/067                Version No. 007       13
+Ethiopian Essential Medicines List
+
+
+S.
+No    Generic name                   Dosage Form and Strength
+7     Itraconazole                   Capsule: 100mg, 200mg
+                                     Oral solution: 10mg/ml
+8     Miconazole                     Tablet (vaginal): 100mg, 200mg, 1200mg
+9     Nystatin                       Oral suspension: 100,000units/ml,
+                                     Pessary: 100000 IU, Lozenge : 100000 IU
+10    Terbinafine hydrochloride      Tablet: 125mg, 250mg
+11    Voriconazole                   Tablet 50mg: 200mg
+                                     Powder for injection: 200mg in vial
+                                     Powder for oral liquid: 40mg/ml
+AI.300. Antivirals
+AI.301. Antiretrovirals
+      Abacavir sulfate               Tablet: 60mg, 300mg
+      Abacavir sulfate +             Tablet (dispersible): 60mg + 30 mg, 120mg + 60mg
+      Lamivudine
+      Abacavir + Lamivudine +        Tablet (dispersible): 60mg + 30mg + 5mg
+      Dolutegravir
+      Atazanavir + Ritonavir         Tablet: 300mg + 100mg
+      Cabotigravir                   Injectable suspension : 200mg/ml in 3ml vial
+      Darunavir                      Tablet: 75mg, 50mg, 400mg, 600mg, 800mg
+                                     Suspension: 100mg/ml
+      Dolutegravir                   Tablet: 10mg, 25mg, 50mg
+                                     Tablet (dispersible): 5mg, 10mg
+      Dolutegravir + Lamivudine      Tablet: 25mg + 300mg + 300mg, 50mg + 300mg +
+      + Tenofovir                    300mg
+      Efavirenz                      Capsule: 50mg, 100mg, 200mg
+                                     Tablet: 200mg (dispersiable), 600mg
+      Efavirenz + Lamuvidine +       Tablet: 400mg + 300mg + 300mg
+      Tenofovir
+      Lamivudine                     Tablet: 150mg
+                                     Oral solution: 10mg/ml
+      Lamivudine + Tenofovir         Tablet: 300 mg + 300 mg
+      Lamivudine + Zidovudine        Tablet: 150mg + 300mg, 30mg + 60mg
+      Lopinavir + Ritonavir          Oral suspension: 80mg + 20mg/ml
+                                     Tablet: 40mg + 10 mg, 200mg + 50mg, 100mg +
+                                     25mg
+      Nevirapine                     Syrup: 10mg/ml
+
+
+
+14        Document No. EFDA/GDL/067          Version No. 007
+                                                                Ethiopian Essential Medicines List
+
+
+S.
+No   Generic name                 Dosage Form and Strength
+     Raltegravir                  Tablet (chewable): 25mg, 100mg
+                                  Tablet, 400mg
+                                  Granules for oral suspension: 100mg /sachet
+     Ritonavir                    Tablet (heat stable): 25 mg, 100 mg
+     Zidovudine                   Capsule: 100mg, 250mg
+                                  Tablet: 300mg
+                                  Solution for IV Infusion: 10mg/ml in 20 ml vial
+                                  Oral liquid: 50mg/5ml
+AI.302. Antihepatitis Medicines
+AI.302.1. Medicines for Hepatitis B
+1    Entecavir                    Tablet: 0.5mg, 1mg
+                                  Oral solution: 0.05mg/ml
+2    Tenofovir                    Tablet: 25mg (alafenamide), 300 mg (disoproxil
+                                  fumarate),
+AI.302.2. Medicines for Hepatitis C
+1    Glecaprevir + Pibrentasvir   Tablet: 100 mg + 40 mg
+2    Sofosbuvir + Daclatasvir     Tablet: 400 mg + 60mg
+3    Sofosbuvir + Ledipasvir      Tablet: 400 mg + 90 mg.
+4    Sofosbuvir + Velpatasvir     Tablet: 400 mg + 100 mg, 200 mg + 50 mg
+AI.303. Other Antivirals
+1    Aciclovir*                   Capsule/Tablet: 200mg, 400mg
+                                  Oral liquid: 200mg/5ml
+                                  Powder for injection (as sodium salt): 250mg,
+                                  500mg
+                                  * Also written as acyclovir
+
+2    Ganciclovir*                 Powder for IV injection: 500mg/vial
+                                  Capsule: 250mg, 500mg
+                                  * Valganciclovir can be used as an alternative
+
+AI.400.Antiprotozoals
+AI.401. Anti-malarial Medicines
+1    Artemether                   Injection: 20mg/ml, 40mg/ml, 80mg/ml
+2    Artemether + Lumefantrine Tablet (dispersible): 20mg + 120mg
+     (AL* )                    Tablet: 40mg + 240mg, 60mg + 360mg, 80mg +
+                                  480mg
+                                  * Dihydroartemisinin + Piperaquine phosphate (DP) can be used as
+                                  an alternative
+
+
+
+
+                             Document No. EFDA/GDL/067                 Version No. 007           15
+Ethiopian Essential Medicines List
+
+
+S.
+No    Generic name                   Dosage Form and Strength
+3     Artesunate                     Injection: 30mg/ml, 60mg/ml, 120mg/ml
+                                     Rectal (capsule): 50 mg; 200 mg; 100 mg
+4     Atovaquone + Proguanil         Tablet: 62.5mg + 25mg, 250mg + 100mg
+5     Chloroquine                    Syrup: 50mg base/5ml
+                                     Tablet: 250mg, 500mg (equivalent to 150mg, 300
+                                     mg base)
+6     Doxycycline                    Tablet/capsule: 100mg
+7     Mefloquine hydrochloride       Tablet: 250mg
+8     Primaquine phosphate           Tablet: 7.5 mg, 15mg
+9     Quinine hydrochloride          Injection: 300mg/ml in 2ml ampoule
+                                     Tablet: 300mg
+AI.402. Medicines for Amoebiasis
+1     Diloxanide furoate*            Tablet: 500mg
+                                     * Paromomycin can be used as an alternative
+
+2     Metronidazole                  Oral suspension (as benzoate): 125mg/5ml,
+                                     200mg/5 mL
+                                     Capsule/tablet: 250mg, 500mg
+                                     Injection: 500mg in 100ml vial
+3     Tinidazole                     Tablet: 500mg
+AI.403. Medicines for Giardiasis
+1     Metronidazole                  Oral suspension (as benzoate): 125mg/5ml,
+                                     200mg/5ml
+                                     Tablet/capsule: 250mg
+2     Tinidazole                     Tablet: 500mg
+AI.404.Antileshimanisiasis
+1     Amphotericin B                 Powder for injection (liposomal complex): 50mg/
+                                     vial
+2     Miltefosine                    Oral solid: 10mg, 50mg
+3     Paromomycin sulfate            Capsule: 250mg
+                                     Injection: 750mg base
+4     Sodium stibogluconate          Injection: 100mg/ml in 30ml vial
+AI.405. Trypanocides
+1     Fexinidazole                   Tablet: 600mg
+2     Melarsoprol                    Injection: 180mg/5ml in 5ml ampoule (3.6%
+                                     solution)
+3     Pentamidine isethionate        Powder for injection: 300mg in vial
+4     Suramin sodium                 Powder for injection: 1gm in vial
+
+16        Document No. EFDA/GDL/067            Version No. 007
+                                                               Ethiopian Essential Medicines List
+
+
+S.
+No   Generic name                   Dosage Form and Strength
+AI.406. Medicines for Toxoplasmosis and/or Pneumocystosis
+1    Clindamycin                    Capsule: 75mg, 150mg
+                                    Injection: 150mg/ml in ampoule
+                                    Oral solution: 15mg/ml
+2    Pentamidine                    Tablet: 200 mg, 300 mg
+3    Pyrimethamine                  Tablet: 25mg
+4    Sulfadiazine + Folinic Acid    Tablet: 500mg + 15mg
+5    Sulfamethoxazole +             Tablet(pediatric): 100mg + 20mg (Dispersible);
+     Trimethoprim*                  (adult), 400mg + 80mg; 800mg + 160mg
+                                    Suspension: 240mg/5ml
+                                    Injection: 80mg + 16mg/ml (5ml, 10ml, 30ml)
+                                    * Atovaquone can be used as an alternative
+
+AI.500.Antihelmentics
+AI. 501. Filaricides
+1    Albendazole                    Tablet (chewable): 200mg, 400mg
+                                    Oral suspension: 100mg/5ml, 200mg/5ml
+2    Diethyl carbamazine citrate Tablet: 50mg, 100mg
+3    Ivermectin                     Tablet: 3mg, 6mg
+AI.502 Drugs for Schistosomiasis and Fasciolosis
+1    Praziquantel                   Tablet: 150 mg, 500 mg, 600mg
+2    Triclabendazole                Tablet: 250 mg
+AI.503. Intestinal Anthelminthics
+1    Albendazole                    Tablet: 200mg, 400mg
+                                    Oral suspension: 100mg/5ml
+2    Ivermectin                     Tablet: 3mg
+3    Mebendazole                    Tablet (chewable): 100mg, 500mg
+                                    Syrup: 100mg/5ml
+4    Praziquantel                   Tablet: 150 mg, 500 mg, 600mg
+
+
+
+
+                             Document No. EFDA/GDL/067                 Version No. 007        17
+Ethiopian Essential Medicines List
+
+
+S.
+No    Generic name                   Dosage Form and Strength
+
+
+PM.000 Medicines for Pain and Palliative Care
+PM.100 Non-opioid and Non-steroidal Anti-inflammatory Medicines
+1     Acetylsalicylic acid           Tablet: 300mg, 500mg
+      (Aspirin)                      Suppository: 60mg, 120mg
+2     Diclofenac                     Injection: 25mg/ml in 3ml ampoule
+                                     Suppository: 12.5mg, 25 mg, 50mg, 100mg
+                                     Gel: 1%w/w
+3     Ibuprofen*                     Suspension: 100mg/5ml, 200mg/5ml
+                                     Tablet/capsule: 200mg, 400mg, 600mg
+                                     * Not in children less than 3 months
+
+4     Paracetamol                    Drops: 100mg/ml
+      (Acetaminophen)                Injection: 1g/100ml
+                                     Syrup: 125mg/5ml, 250mg/5ml
+                                     Suppository: 125 mg, 250 mg
+PM.200. Opioid Analgesics
+1     Fentanyl                       Injection: 50mg/ ml
+2                                    Transdermal patch: 12 mcg/hr., 25 mcg/hr., 50
+                                     mcg/hr., 75 mcg/hr., 100 mcg/hr
+      Methadone Hydrochloride        Tablet: 5mg, 10mg
+                                     Syrup: 5mg/5ml, 10mg/5ml
+3     Morphine*                      Injection: 10mg/ml
+                                     Syrup: 10mg/5ml, 20mg/5ml
+                                     Tablet: 10mg, 30mg
+                                     * Hydromorphone can be used as an alternative
+
+4     Pethidine (Meperidine)         Injection: 50mg/ml in 1ml or 2ml ampoule
+5     Tramadol hydrochloride         Injection: 50mg/ml
+                                     Tablet/Capsule: 50mg, 100mg
+PM.300. Medicines for Other Common Symptoms in Palliative Care
+1     Amitriptyline                  Tablet: 10mg, 25mg
+2     Carbamazepine                  Tablet: 100mg, 200mg
+3     Dexamethasone                  Injection: 4mg/ml in 1ml or 2ml ampoule
+                                     Oral liquid: 2mg/5ml
+                                     Tablet: 2mg, 4mg
+
+
+
+
+18        Document No. EFDA/GDL/067             Version No. 007
+                                                       Ethiopian Essential Medicines List
+
+
+S.
+No   Generic name               Dosage Form and Strength
+4    Diazepam                   Injection: 5mg/ml
+                                Syrup: 2mg/5ml
+                                Rectal gel: 5mg/ml in 0.5ml, 2ml, 4ml
+                                Rectal solution: 2mg/ml in 1.25ml, 2.5ml
+                                Rectal tube: 4mg/ml in 2.5ml
+                                Tablet: 5mg, 10mg
+5    Fluoxetine hydrochloride   Tablet: 10mg, 20mg
+6    Gabapentin                 Tablet: 150mg, 300mg
+7    Haloperidol                Injection: 5mg in 1ml ampoule
+                                Syrup: 2mg/ml
+                                Tablet: 0.5mg, 1.5mg, 2mg, 5mg
+8    Hyoscine butyl bromide     Injection: 20mg/ml
+                                Tablet: 10mg, 20mg
+9    Lactulose                  Oral solution: 10g/15ml
+10   Loperamide                 Tablet: 2mg
+11   Meclizine hydrochloride    Tablet: 12.5mg, 25mg
+12   Midazolam                  Injection: 1mg/ml, 5mg/ml
+                                Syrup: 2mg/ml
+                                Tablet: 7.5mg, 15mg
+13   Ondansetron                Injection: 4mg/ml in 1ml
+                                Syrup: 2mg/5ml
+                                Tablet: 2mg, 4mg
+14   Prednisone                 Tablet: 5mg
+
+
+ND.000. Medicines for Neurological Disorders
+ND.100. Antiseizure Medicines
+1    Carbamazepine              Oral liquid: 100mg/5ml
+                                Tablet (chewable): 100mg, 200mg
+                                Tablet (scored): 100mg, 200mg, 400mg
+2    Clonazepam                 Tablet: 0.5mg, 1mg, 2mg
+                                Syrup: 2mg/5ml
+3    Ethosuximide               Capsule: 250mg
+                                Oral liquid: 250mg/5ml
+
+
+
+
+                           Document No. EFDA/GDL/067          Version No. 007         19
+Ethiopian Essential Medicines List
+
+
+S.
+No    Generic name                   Dosage Form and Strength
+4     Diazepam                       Rectal gel: 5mg/ml in 0.5ml, 2ml, 4 ml
+                                     Oral liquid: 2mg/5ml
+                                     Tablet: 5mg, 10mg
+                                     Rectal solution: 2mg/ml in 1.25ml rectal tube, 2mg/
+                                     ml in 2.5ml rectal tube, 4mg/ml in 2.5 mL rectal
+                                     tube
+                                     Injection: 5mg/ml
+5     Lamotrigine                    Tablet: 25mg, 50mg, 100mg, 200 mg
+                                     Tablet (chewable, dispersible): 2mg, 5mg, 25mg,
+                                     50mg, 100mg, 200mg
+6     Levetiracetam                  Oral solution: 100mg/ml
+                                     Tablet: 250mg, 500mg, 750mg, 1000mg
+                                     Solution for infusion: 5mg/ml, 10mg/ml, 15mg/ml in
+                                     100ml bag
+7     Lorazepam                      Injection: 2mg/ml in 1ml ampoule; 4mg/ml in 1ml
+                                     ampoule
+                                     Tablet: 1mg
+8     Magnesium sulfate              Injection: 0.5g/ml in 2ml ampoule (equivalent to
+                                     1g in 2ml, 50% weight/volume), 0.5g/ml in 10ml
+                                     ampoule (equivalent to 5g in 10ml, 50% weight/
+                                     volume
+9     Midazolam                      Solution for oro-mucosal administration: 5mg/ml
+                                     in 0.5ml, 1ml, 1.5ml, 2ml pre-filled syringe, 10 mg/
+                                     ml in 0.25ml, 0.5ml, 0.75ml, 1ml pre-filled syringe
+                                     Injection: 1mg/ml in 5ml vial; 5mg/ml in 1 mL or
+                                     3ml vial
+10    Phenobarbital                  Injection: 30mg/ml or 60mg/ml, 200mg/ml
+                                     Syrup: 15mg/5ml
+                                     Tablet: 15mg, 30mg, 100mg
+11    Phenytoin sodium               Injection: 50mg/ml
+                                     Oral suspension: 30mg/5ml
+                                     Capsule: 25mg, 50mg, 100mg
+                                     Tablet: 50mg, 100mg
+                                     Tablet (chewable): 50mg
+12    Valproic acid (sodium          Syrup: 200mg/5ml
+      valproate)                     Tablet (crushable): 100mg
+                                     Tablet (enteric-coated): 200mg, 500mg
+                                     Injection: 100mg/ml in 3ml, 4mg/ml in 10 ml
+                                     ampoule
+
+20         Document No. EFDA/GDL/067          Version No. 007
+                                                             Ethiopian Essential Medicines List
+
+
+S.
+No   Generic name                Dosage Form and Strength
+ND.200. Medicines for Parkinsonism
+1    Benztropine                 Tablet: 1mg, 2mg
+2    Levodopa + Carbidopa        Tablet: 100mg + 10mg, 100mg + 25mg, 250mg +
+                                 25mg
+3    Trihexyphenidyl             Tablet: 2mg, 5mg
+     (benzhexol)
+ND.300. Antimigraine Medicines
+ND.301.For Treatment of Acute Attack
+1    Ibuprofen                   Tablet: 200mg, 400mg
+2    Paracetamol                 Tablet: 500mg
+3    Sumatriptan                 Tablet: 25mg, 50mg,100mg
+ND.302. For Prophylaxis
+1    Amitriptyline               Tablet: 25mg
+2    Propranolol                 Tablet: 20mg, 40mg
+
+
+MB.000. Medicines for Mental and Behavioral Disorders
+MB.100. Medicines for Anxiety Disorder
+1    Clomipramine*               Tablet: 10mg, 25mg, 50mg
+                                 * Imipramine can be used as an alternative
+
+2    Diazepam                    Injection: 5mg/ml in 2ml ampoule
+                                 Syrup: 2mg/5ml
+                                 Tablet: 2mg, 5mg, 10mg
+3    Fluoxetine*                 Tablet/capsule: 20mg
+                                 * Escitalopram, paroxetine and sertraline can be used as
+                                 alternatives
+
+4    Lorazepam                   Injection: 1mg/ml, 4mg/ml
+                                 Tablet: 0.5mg, 1 mg
+MB.200.Medicines for Obsessive Compulsive Disorders
+1    Clomipramine                Tablet/Capsule:10mg,25mg
+2    Fluoxetine                  Tablet:20mg
+MB.300. Medicines for Mood Disorders
+MB.301. Medicines for Depressive Disorders
+1    Amitriptyline*              Tablet: 25mg, 50mg
+                                 * Imipramine can be used as an alternative
+
+2    Fluoxetine*                 Capsule: 20mg
+                                 * Escitalopram, paroxetine and sertraline can be used as
+                                 alternatives
+
+
+
+                            Document No. EFDA/GDL/067                Version No. 007        21
+Ethiopian Essential Medicines List
+
+
+S.
+No    Generic name                   Dosage Form and Strength
+MB.302. Medicines for Bipolar Disorders
+1     Carbamazepine                  Syrup: 100mg/5ml
+                                     Tablet: 100mg, 200mg
+2     Lithium Carbonate              Tablet: 300mg
+3     Olanzapine*                    Tablet: 5mg, 10mg, 15mg
+                                     * Quetiapine can be used as an alternative
+
+4     Sodium Valproate               Syrup, 200mg/5ml
+                                     Tablet: 200mg, 500mg
+MB.400.Medicines for Psychotics Disorders
+1     Chlorpromazine                 Injection: 25mg/ml
+      hydrochloride                  Tablet: 25mg, 50mg, 100mg
+2     Clozapine                      Tablet: 25mg, 50mg, 100mg
+3     Fluphenazine decanoate         Injection (Depot. Oily): 25mg/ml
+4     Haloperidol                    Injection: 5mg/ml
+                                     Injection (Depot oily): 50mg/ml, 100mg/ml
+                                     Tablet: 1mg, 1.5mg, 2mg, 5mg
+5     Risperidone                    Tablet: 1mg, 2mg, 3mg, 4mg
+                                     Powder for injection, 50mg (Depot)
+                                     * Olanzapine and quetiapine can be used as an alternative
+
+MB.500. Medicines for Disorders due to Psychoactive Substance Use
+MB.501. Medicines for Alcohol Use Disorders
+1     Clonidine                      Tablet: 0.1mg, 0.2mg, 0.3mg
+2     Naltrexone hydrochloride       Tablet: 50m g
+                                     Injection: 380mg/vial
+MB.502. Medicines for Nicotine Use Disorders
+1     Bupropion                      Tablet: 75 mg, 100mg, 150mg
+2     Nicotine Replacement           Chewing Gum: 2mg, 4mg
+      Therapy (NRT)                  Transdermal Patch: 5mg – 30mg/16hrs, 7mg
+                                     -21mg/24hrs
+MB.503. Medicines for Opioid Use Disorders
+1     Methadone Hydrochloride* Tablet: 5mg, 10mg, 40mg
+                                     Concentrate for oral liquid: 5mg/ml, 10mg/ml
+                                     Oral liquid: 5mg/5ml, 10mg/5ml
+                                     * Buprenorphine can be used as an alternative
+
+
+
+
+22        Document No. EFDA/GDL/067             Version No. 007
+                                                               Ethiopian Essential Medicines List
+
+
+S.
+No   Generic name                  Dosage Form and Strength
+MB.600. Medicines for Attention Deficit Disorder
+1    Bupropion                     Tablet: 75 mg, 100mg
+2    Dextroamphetamine             Tablet: 2.5mg, 5mg,10mg, 15mg
+                                   Oral liquid: 5mg/5ml
+3    Methylphenidate               Tablet: 5mg, 10mg, 20mg
+
+
+AP.000. Anesthetics, Preoperative Medicines and Medical Gases
+AP.100. General Anesthetics
+AP.101. Inhalational Anesthetics
+1    Isoflurane                    Inhalation: 100ml, 250ml
+2    Nitrous oxide                 Inhalational gas
+3    Sevoflurane*                  Inhalation: 250ml
+                                   * Halothane can be used as alternative.
+
+AP.102. Intravenous Anesthetics
+1    Etomidate                     Injection: 2mg/ml in 10ml vial
+2    Fentanyl                      Injection: 50mcg/ml in 2ml vial
+3    Ketamine                      Injection: 10 mg/ml in 20ml, 50mg/ml
+4    Propofol                      Injection :10mg/ml or 20mg/ml in 20ml
+5    Thiopental sodium             Powder for injection: 0.5gm, 1gm in vial
+AP.200. Local Anesthetics
+1    Bupivacaine                   Injection: 0.25%, 0.5% (hydrochloride) in vial.
+                                   Injection for spinal anesthesia: 0.5%
+                                   (hydrochloride) in 4- mL ampoule to be mixed with
+                                   7.5% glucose solution
+2    Lidocaine hydrochloride       Injection: 0.5%, 1%, 2%, 5%
+                                   Jelly: 2% in 30 ml
+                                   Ointment: 5% in 10gm
+                                   Spray: 2%, 4%, 10 % in 80g
+                                   Injection for spinal anesthesia: 5% (hydrochloride)
+                                   in 2- mL ampoule to be mixed with 7.5% glucose
+                                   solution
+3    Lidocaine hydrochloride +     Injection: 1% + 1:200, 000 in 20ml vial
+     Adrenaline                    Injection: 2% + 1:200,000 in 20ml vials
+
+
+
+
+                              Document No. EFDA/GDL/067                Version No. 007        23
+Ethiopian Essential Medicines List
+
+
+S.
+No    Generic name                   Dosage Form and Strength
+AP.300. Preoperative Medication and Sedation for Short-term Procedures
+1     Atropine sulfate               Injection: 1mg/ml
+2     Midazolam*                     Injection: 1mg/mL
+                                     Tablet: 7.5mg,15mg
+                                     Oral liquid: 2mg/ml
+                                     * Diazepam can be used as an alternative
+
+3     Morphine                       Injection: 10 mg (sulfate or hydrochloride) in 1 mL
+                                     ampoule.
+AP.400. Medical Gases
+1     Oxygen                         Inhalation
+
+
+MR.000. Muscle Relaxants (Peripherally-acting) and Cholinesterase Inhibitors
+1     Cisatracurium*                 Injection: 2mg/ml
+                                     * Atracurium can be used as an alternative
+
+2     Suxamethonium chloride*        Powder for injection: 50mg, 100mg, 500mg
+      (Succinylcholine)              Injection: 50mg/ml in 2 ml ampoule
+                                     * Rocuronium can be used as an alternatives
+
+3     Neostigmine*                   Injection: 500mcg/ml, 2.5mg/ml in 1ml ampoule
+                                     Tablet: 15 mg
+                                     * Pyridostigmine can be used as an alternative
+
+4     Vecuronium bromide*            Powder for injection: 10mg in a vial
+                                     * Pancuronium bromide can be used as an alternative
+
+
+
+DJ.000. Medicines for Diseases of Joint
+DJ.100. Medicines Used for Gout
+1     Allopurinol                    Tablet: 100mg, 300mg
+2     Ibuprofen                      Capsule: 300mg
+                                     Syrup: 100mg/5ml
+                                     Tablet: 200mg, 400mg
+3     Indomethacin                   Capsule: 25mg, 50mg, 75mg
+                                     Suppository: 50mg, 100mg
+4     Meloxicam                      Tablet: 7.5mg, 15mg
+5     Prednisolone                   Tablet: 5mg
+6     Triamcinolone acetonide        Injection: 40mg/ml in Vial
+
+
+
+
+24         Document No. EFDA/GDL/067            Version No. 007
+                                                              Ethiopian Essential Medicines List
+
+
+S.
+No   Generic name                Dosage Form and Strength
+DJ.200. Disease Modifying Anti-rheumatic Medicine
+1    Azathioprine*               Tablet: 50 mg.
+                                 * Penicillamine can be used as an alternative
+
+2    Chloroquine phosphate       Tablet: 100mg, 150mg
+3    Methotrexate                Tablet: 2.5mg, 5mg, 7.5mg, 10mg, 15mg
+                                 Powder for Injection: 5mg, 50mg in vial
+4    Sulfasalazine               Tablet: 500mg
+                                 Suppository: 500mg
+DJ.300. Medicines for Juvenile Joint Diseases
+1    Acetylsalicylic acid        Suppository: 50 mg, 100mg, 150 mg
+                                 Tablet: 100 mg, 300mg, 500 mg
+2    Adalimumab                  Injection: 10 mg/0.2 mL, 20 mg/0.4 mL, 40 mg/0.8
+                                 mL, 40 mg/0.4 mL
+3    Methotrexate                Tablet: 2.5mg
+4    Triamcinolone               Injection: 20 mg/mL in vial.
+     hexacetonide*               * Triamcinolone acetonide can be used as an alternative
+
+
+
+
+VM.000.Vitamins and Minerals
+VM.100. Vitamins
+1    Ascorbic acid (Vitamin C)   Tablet: 50mg, 100mg, 500mg
+2    Cholecalciferol (Vitamin    Capsule: 10000iu, 50000iu
+     D3)*                        Injection: 300000iu/ml
+                                 * Alfacalcidol and Calcitriol can be used as alternative
+
+3    Folic Acid                  Tablet: 0.4mg ,1mg, 5mg
+4    Hydroxocobalamin            Injection: 1mg/ml in 1ml ampoule
+     (Vitamin B12)               * Cyanocobalamin can be used as an alternative
+
+5    Nicotinamide (water         Tablet: 50 mg
+     soluble form of vitamin B3)
+6    Phytomenadione (Vitamin     Injection: 1mg/0.5ml, 10mg/ml in 1ml ampoule
+     K1)                         Tablet: 10mg
+7    Pyridoxine Hydrochloride    Tablet: 25mg, 50mg
+     (Vitamin B6)
+8    Thiamine                    Tablet: 50mg, 100mg
+     Hydrochloride(Vitamin B1)   Injection, 50mg/ml in 2ml ampoule
+9    Vitamin A                   Capsule: 50,000IU, 100,000IU, 200,000IU
+                                 Injection: 50,000IU/ml
+
+
+
+                            Document No. EFDA/GDL/067                 Version No. 007        25
+Ethiopian Essential Medicines List
+
+
+S.
+No    Generic name                   Dosage Form and Strength
+10    Vitamin B1 + B6 + B12          Tablet: 100mg + 200mg + 240mcg, 100mg + 200mg
+                                     + 1000mcg
+                                     Injection: 100mg + 200mg + 1000mcg
+11    Vitamin B2 (riboflavin)        Tablet: 5 mg
+VM.200. Minerals
+1     Calcium                        Tablet: 500 mg (elemental)
+2     Calcium Gluconate              Injection: 100 mg/mL in 10 mL ampoule
+3     Iodine                         Capsule: 190 mg.
+                                     Iodized oil: 1ml (480 mg iodine), 0.5ml (240 mg
+                                     iodine) in ampoule (oral or injectable), 0.57 mL (308
+                                     mg iodine) in dispenser bottle
+4     Multiple micronutrient         Sachets containing:
+      powder                         – Iron (elemental) 12.5mg (as coated ferrous
+                                        fumarate),
+                                     – Zinc (elemental) 5mg,
+                                     – Vitamin A 300 micrograms, with or without
+                                        other micronutrients at recommended daily
+                                        values
+5     Zinc sulfate                   Tablet: 20 mg
+
+
+AL.000. Anti-allergic and Medicines Used in Anaphylaxis
+1     Adrenaline (Epinephrine)       Injection: 1 mg/mL (as hydrochloride or hydrogen
+                                     tartrate) in 1mL ampoule.
+2     Chlorpheniramine malate        Tablet: 2mg, 4mg, 6mg
+                                     Syrup: 2mg/5ml
+3     Dexamethasone                  Injection: 4mg/mL (as disodium phosphate salt) in
+                                     1mL ampoule.
+4     Hydrocortisone                 Powder for injection: 100mg (as sodium succinate)
+                                     in vial.
+5     Loratadine*                    Syrup: 5mg/5ml
+                                     Tablet/capsule: 10mg
+                                     * Desloratadine and Cetirizine can be used as alternatives.
+
+6     Prednisolone                   Oral liquid: 5mg/mL
+                                     Tablet: 5mg, 25mg
+
+
+
+
+26        Document No. EFDA/GDL/067             Version No. 007
+                                                              Ethiopian Essential Medicines List
+
+
+S.
+No   Generic name                 Dosage Form and Strength
+
+
+ED.000.Medicines Used in Endocrine Disorders
+ED.100.Corticosteriods Preparation
+1    Betamethasone                Injectable suspension: 0.6mg/ml
+2    Dexamethasone                Tablet :0.5mg, 0.75mg, 1mg, 2mg, 4mg
+                                  Injection: 4mg/ml, 25mg/ml, 50mg/ml
+3    Fludrocortisone              Tablet: 100 micrograms (acetate).
+4    Hydrocortisone               Injection (Sodium Succinate): 50mg/mlin 2ml
+                                  ampoule,125 mg/ml
+                                  Tablet (Acetate): 5mg, 10mg, 20mg
+5    Methylprednisolone           Injection (as sodium succinate): 40mg/ml, 80mg/
+                                  ml in 1ml and 2ml ampoules
+6    Prednisolone                 Tablet: 5mg, 10mg
+                                  Injection (sodium phosphate): 10mg/ml, 25mg/ml
+                                  in 2ml ampoule
+7    Triamcinolone acetonide      Injection: 10mg/ml, 40mg/ml in vial
+                                  Tablet: 4mg
+ED.200. Thyroid Hormone and Anti-thyroid medicines
+1    Carbimazole                  Tablet: 5mg
+                                  * Methimazole Can be used as alternative
+
+2    Levothyroxine                Tablet: 0.025mg, 0.05mg, 0.1 mg
+3    Lugol’s solution             Solution: 130mg total iodine /ml
+4    Proporanolol                 Tablet: 20mg, 40mg
+5    PropylThiouracil(PTU)        Tablet: 25mg, 50mg, 100mg
+ED.300. Medicines for Diabetes
+ED.301. Oral Hypoglycemic Agents
+1    Dapagliflozin*               Tablet: 10mg
+                                  * Empagliflozin and Canagliflozin can be used as alternatives
+
+2    Glibenclamide                Tablet: 5mg
+                                  * Not suitable above 60 years of age
+
+3    Gliclazide                   Tablets:30 mg, 60 mg,80 mg.
+4    Glimperide                   Tablet: 1mg, 2mg
+5    Metformin                    Tablet: 500mg, 750 mg, 850mg, 1000mg
+
+
+
+
+                             Document No. EFDA/GDL/067                   Version No. 007          27
+Ethiopian Essential Medicines List
+
+
+S.
+No    Generic name                   Dosage Form and Strength
+ED.302. Insulins
+1     Intermediate-acting            Injection: 40 IU/mL in 10 mL vial, 100 IU/mL in 10
+      insulin*                       mL vial, 100 IU/mL in 3 mL cartridge or pre-filled
+                                     pen (as compound insulin zinc suspension or
+                                     isophane insulin).
+                                     * Including quality assured biosimilars
+
+2     Long-Acting Insulin            Injection: 100 IU/mL in 3 mL cartridge or pre-filled
+      Analogues*                     pen
+                                     * Including quality assured biosimilars
+
+3     Short acting insulin           Injection: 40 IU/mL in 10 mL vial, 100 IU/mL in 10
+                                     mL vial, 100 IU/mL in 3 mL cartridge or pre-filled
+                                     pen
+ED.303. Medicines for the Management of Hypoglycaemia
+1     Diazoxide.                     Oral liquid : 50mg/ml
+                                     Tablet/Capsule: 25mg,50mg
+2     Glucagon                       Injection:1mg/ml
+ED.304. Medicines for the Disorders of the Pituitary Hormone System
+1     Bromocriptine*                 Tablet: 2.5mg
+                                     * Cabergoline can be used as alternative
+
+
+
+RH.000.Medicines for Reproductive Health and Perinatal Care
+RH.100. Contraceptives
+RH.101. Oral Hormonal Contraceptives
+1     Ethinylestradiol +             Tablet: 35 micrograms + 1mg.
+      Norethisterone
+2     Leovonorgestrel                Tablet: 0.75mg, 1.5mg
+      (D-Nongestrel)
+3     Levonorgestrel                 Tablet: 0.15mg + 0.03mg, 0.25mg + 0.05mg, 0.5mg +
+      (D-Norgestrel) +               0.05mg, 0.3mg + 0.03mg,
+      Ethinylestradiol               0.05mg + 0.03mg (6 tablet), 0.075mg + 0.04mg
+                                     (5 tablet), 0.125mg + 0.03mg (10 tablet)
+4     Norethindrone                  Tablet: 0.35mg;
+RH.102. Injectable Hormonal Contraceptives
+1     Estradiol cypionate +          Injection: 5 mg + 25 mg.
+      medroxyprogesterone
+      acetate
+2     Medroxyprogesterone            Injection (IM): 150mg/ml in 1ml vial
+      acetate                        Injection (SC): 104mg/ml in 1ml vial
+3     Norethisterone enantate        Oily solution: 200 mg/mL in 1 mL ampoule.
+
+28         Document No. EFDA/GDL/067            Version No. 007
+                                                              Ethiopian Essential Medicines List
+
+
+S.
+No   Generic name                  Dosage Form and Strength
+RH.103. Contraceptive Devices and Barriers
+1    Condoms                       Male or Female
+2    Copper TCu380A
+3    Levonorgestrel-releasing      Intrauterine with reservoir containing 52mg of
+     intrauterine system           levonorgestrel
+RH.104.Implantable Contraceptives
+1    Etonogestrel-releasing        Single-rod etonogestrel-releasing implant,
+     implant                       containing 68 mg of etonogestrel
+2    Levonorgestrel-releasing      Two-rod levonorgestrel-releasing implant, each
+     implant                       rod containing 75 mg of levonorgestrel (150 mg
+                                   total)
+RH.200. Ovulation Inducers
+1    Clomifene citrate             Tablet: 50mg
+2    Letrozole                     Tablet: 2.5mg
+RH.300. Uterotonics
+1    Carbetocin                    Injection (heat stable): 100 micrograms/ml
+2    Ergometrine (Ergonovine)      Injection (hydrogen maleate): 0.2mg/ml
+3    Misoprostol                   Vaginal tablet: 0.025mg
+                                   Tablet: 200mcg
+4    Misoprostol + Mifeprostone Tablet: 200mcg + 200mg
+5    Oxytocin                      Injection: 10unit/ml
+RH.400. Antioxytocics (tocolytics)
+1    Nifedipine                    Tablet, 10 mg.
+RH.500. Other Medicines Administered to the Mother
+1    Dexamethasone*                Injection: 4mg/ml
+                                   * Bethamethasone will be used alternatively
+
+2    Dinoprostone*                 Tablet: 3mg
+     (Prostaglandine E2)           * Carboprost can be used as an alternative
+
+3    Estradiol                     Vaginal cream 0.01%
+4    Magnesium sulfate             Injection: 50% in 20ml
+5    Pethidine hydrochloride       Injection: 50mg/ml
+6    Tranexamic acid               Injection: 100mg/ml in 10ml ampule
+
+
+
+
+                              Document No. EFDA/GDL/067                Version No. 007       29
+Ethiopian Essential Medicines List
+
+
+S.
+No    Generic name                   Dosage Form and Strength
+
+
+BL.000. Medicines Affecting the Blood
+BL.100. Antianaemia Medicines
+      Erythropoiesis-stimulating     Injection: 1000 IU/0.5 mL, 2000 IU/0.5 mL, 3000
+      agents                         IU/0.3 mL, 4000 IU/0.4 mL, 5000 IU/0.5 mL, 6000
+      (epoetin alfa, beta and        IU/0.6 mL, 8000 IU/0.8mL, 10 000 IU/1 mL, 20 000
+      theta; darbepoetin alfa;       IU/0.5 mL, 40 000 IU/1 ml
+      methoxy polyethylene
+      glycol-epoetin beta)
+      Ferrous salt                   Tablet: equivalent to 60 mg elemental iron
+                                     Oral liquid: equivalent to 25 mg iron (as sulfate)/
+                                     mL
+      Ferrous salt + Folic Acid      Tablet: equivalent to 60 mg elemental iron +
+                                     400 micrograms Folic Acid; equivalent to 60 mg
+                                     elemental iron + 2.8 mg Folic Acid
+                                     Capsule: 150mg (as sulfate) + 0.5mg; 60mg + 400
+                                     mcg (Pregnant)
+      Folic Acid                     Tablet: 400 micrograms, 800mcg,1 mg; 5 mg
+      Folinic acid (calcium          Tablet: 5mg; 15mg; 25 mg (as calcium folinate)
+      folinate/leucovorin            Capsule: 5 mg; 25 mg
+      calcium)
+                                     Solution for injection: 3 mg/mL in 10 mL ampoule;
+                                     7.5 mg/mL in 2 mL ampoule; 10 mg/mL in 5 mL
+                                     ampoule
+      Hydroxocobalamin               Injection: 1 mg/mL (as acetate, as hydrochloride or
+      (Vitamin B12)*                 as sulfate) in 1 mL ampoule
+                                     * Cyanocobalamin can be used as an alternative
+
+      Iron sucrose*                  Injection: 20 mg/mL in 5mLvials
+                                     * Iron gluconate can be used as an alternative
+
+BL.200. Medicines Affecting Coagulation
+1     Enoxaparin*                    Injection: 20 mg/0.2 mL, 40 mg/0.4 mL, 60 mg/0.6
+                                     mL, 80 mg/0.8 mL,100 mg/1 mL, 120 mg/0.8 mL,
+                                     150 mg/1 mL
+                                     * Dalteparin and nadroparin can be used as alternatives
+
+2     Desmopressin                   Injection: 4 micrograms/mL (as acetate) in 1 mL
+                                     ampoule
+                                     Nasal spray: 10 micrograms (as acetate) per dose
+                                     Tablet: 60 mcg, 120 mcg, 240 mcg
+3     Heparin (unfractionated        Solution for injection: 1000 IU/ml, 5000 IU/ml,
+      heparin)                       10000 IU/ml, 12500IU/ml, 25000IU/5mL
+
+
+30         Document No. EFDA/GDL/067            Version No. 007
+                                                               Ethiopian Essential Medicines List
+
+
+S.
+No   Generic name                   Dosage Form and Strength
+4    Phytomenadione (Vitamin        Injection: 1 mg/mL, 10 mg/mL in ampoule.
+     K1)                            Tablet: 10 mg
+5    Protamine sulfate              Injection: 10 mg/mL in 5 mL ampoule
+6    Rivaroxaban*                   Tablet: 10 mg, 15 mg, 20mg
+                                    * Apixaban, edoxaban and dabigatran can be use as alternatives
+
+7    Tranexamic acid                Tablet: 500 mg, 650 mg
+                                    Capsule: 250 mg
+                                    Injection: 100 mg/mL in 10 mL ampoule
+8    Warfarin                       Tablet: 0.5mg, 1 mg, 2 mg, 2.5 mg, 3 mg, 5 mg, 7.5
+                                    mg (as sodium salt)
+
+
+BP.000. Blood Products of Human Origin and Plasma Substitutes
+BP.100. Human Immunoglobulins
+     Anti-D immunoglobulin          Injection: 250 micrograms in single dose vial; 300
+                                    micrograms in single dose vial
+     Anti-rabies                    Injection: 150 IU/mL in vial.
+     immunoglobulin
+     Anti-tetanus                   Injection: 250 IU,500 IU in vial.
+     immunoglobulin
+     Hepatitis B Immunoglobulin Injection: 1500 - 2000 units /bottle
+     Normal human                   Solution for injection: 5% and 10% protein
+     immunoglobulin                 solution (iv use); 15% and 16% protein solution
+                                    (subcutaneous use); 16% protein solution (IM use)
+BP.200. Blood Coagulation Factors
+1    Coagulation factor VIII        Powder for injection: 250 IU, 500 IU, 1000 IU in vial
+2    Coagulation factor IX*         Powder for injection: 500 IU; 1000 IU in vial
+                                    * Coagulation factor IX complex can be used as an alternative
+
+BP.300. Plasma Substitutes
+1    Albumin                        Solution: 20%
+2    Dextran (Mw 40,000)            Solution: 10%w/v in 5% dextrose
+3    Dextran (Mw 70,000)            Solution: 6%w/v in 5% dextrose
+
+
+
+
+                               Document No. EFDA/GDL/067                Version No. 007              31
+Ethiopian Essential Medicines List
+
+S.
+No    Generic name                   Dosage Form and Strength
+BP.400. Blood and Blood Components
+1     Cryoprecipitate, pathogen- One unit: 10-15ml, 317-433 ml
+      reduced*                   Injection: frozen liquid in bag containing:
+                                     –   50 IU Factor VIII
+                                     –   100 IU vWF
+                                     –   140 mg clottable fibrinogen per unit
+                                     * Cryoprecipitate (not pathogen-reduced) can be used as an
+                                     alternative
+
+2     Fresh-frozen plasma
+3     Platelets
+4     Red blood cells
+5     Whole blood
+
+
+FE.000. Medicines Used for Correcting Fluid, Electrolyte and Acid Base Balance
+FE.100. Oral
+1     Calcium Carbonate              Tablet: 600mg
+2     Calcium Gluconate              Tablet: 500mg
+                                     Syrup: 4g/15ml
+3     Oral Rehydration Salt
+      powder, each sachet for
+      1 liter contains:
+      Gram/Liter mmol/L
+
+
+      Sodium chloride = 2.6          Sodium = 75
+      Glucose anhydrase = 13.5       Chloride = 65
+      Potassium chloride = 1.5       Glucose anhydrase = 75
+      Trisodium citrate              Potassium = 20
+      dehydrate = 2.9                Citrate = 10
+
+      Total osmolarity = 245
+4     ReSoMal (rehydration
+      solution for malnutrition)
+      each sachet for 2 liter
+
+
+      Glucose                        125 mmol/L
+      Sodium                         45 mmol/L
+      Potassium                      40 mmol/L
+      Chloride                       70 mmol/L
+
+
+      Total Osmolality 294 mEq/
+      liter
+
+
+32        Document No. EFDA/GDL/067             Version No. 007
+                                                              Ethiopian Essential Medicines List
+
+S.
+No   Generic name                 Dosage Form and Strength
+5    Potassium Chloride           Tablet: 600mg
+6    Sevelamer                    Tablet: 800mg, 1200mg, 1600 mg
+7    Sodium Bicarbonate           Tablet: 500mg, 650mg
+FE.200. Parenterals
+1    Calcium Gluconate            Injection: 10% in 10ml ampoule
+2    Dextrose (Glucose)           Injection: 5% in 250ml, 1000ml, 10% in 500ml,
+                                  1000ml, 40% in 20ml
+3    Dextrose in Normal Saline    Injection: 5% in 500ml, 1000ml, 10% in 500ml,
+                                  1000ml
+4    Lactated Ringer’s            Injectable solution: K + 4mEq + Na + 130mEq + Ca
+     (Hartmann’s Solution)        + , 3mEq + Cl- 110mEq + Lactate 28mEq in 1000ml
+5    Potassium chloride           Injection: 150mg/ml in 10ml ampoule
+6    Sodium Bicarbonate           Injection (concentrated): 8.4% (50meq/50ml)
+7    Sodium chloride              Injection: 0.9% in1000ml, 0.9% in 500ml, 3% in
+                                  500ml, 0.45% sodium chloride (equivalent to Na +
+                                  75 mmol/L and Cl- 75 mmol/L)
+
+
+IM.000. Immunomodulators
+1    Adalimumab*                  Injection: 10 mg/0.2 mL, 20 mg/0.4 mL, 40 mg/0.8
+                                  mL,40 mg/0.4 mL
+                                  * Certolizumab pegol, etanercept, golimumab and infliximab can
+                                  be used as alternatives
+
+2    Azathioprine                 Tablet: 25 mg, 50mg
+                                  Oral liquid: 10 mg/mL
+                                  Powder for injection: 50 mg, 100 mg (as sodium
+                                  salt) in vial.
+3    Ciclosporin                  Capsule: 10mg, 25 mg, 50mg, 100mg
+                                  Concentrate for injection: 50 mg/mL in 1 mL
+                                  ampoule
+                                  Oral liquid: 100 mg/mL
+4    Filgrastim (G-CSF)*          Injection: 300mcg, 600mcg
+                                  * Pegfilgrstim can be used as an alternative
+
+5    Lenalidomide                 Capsule: 5 mg, 10 mg, 15 mg, 25 mg
+6    Mycophenolate Mofetil        Tablet: 500 mg, 1000mg
+                                  Oral liquid: 200mg/ml
+7    Nivolumab                    Solution for injection: 10 mg/ml
+
+
+
+
+                             Document No. EFDA/GDL/067                Version No. 007              33
+Ethiopian Essential Medicines List
+
+
+S.
+No    Generic name                   Dosage Form and Strength
+8     Tacrolimus                     Tablet: 25mg, 50mg
+                                     Capsule (immediate-release): 0.5 mg, 0.75 mg, 1
+                                     mg, 2 mg, 5 mg
+                                     Granules for oral suspension: 0.2 mg, 1 mg
+                                     Injection: 5 mg/mL in 1 mL vial
+9     Thalidomide                    Capsule: 50mg, 100 mg
+
+
+AS.000. Antineoplastics and Supportive Medicines
+AS.100. Cytotoxic Medicines
+      Actinomycin-D/                 Powder for injection: 0.5 mg in vial
+      Dactinomycin
+      Arsenic trioxide               Injection: 1mg/ml in 10ml ampoule
+                                     Concentrate for solution for infusion: 1 mg/ml; 2
+                                     mg/ml
+      Bendamustine                   Powder for injection (lyophilized): 100mg in vial
+                                     Injection: 45 mg/0.5 mL; 180 mg/2 ml
+      Bleomycin                      Powder for injection (lyophilized): 15000 IU (as
+                                     sulfate) in vial
+      Capecitabine                   Tablet: 150 mg, 500 mg
+      Carboplatin                    Injection: 50 mg/5 ml, 150 mg/15 ml, 450 mg/45
+                                     mL, 600 mg/60 ml
+      Chlorambucil                   Tablet: 2 mg
+      Cisplatin                      Injection: 10 mg/10 ml, 20 mg/20 ml, 50 mg/50 mL,
+                                     100 mg/100 ml
+      Cyclophosphamide               Powder for injection: 200mg, 500mg, 1000mg,
+                                     2000mg in vial
+                                     Capsule/Tablet: 25mg, 50 mg
+      Cytarabine                     Tablet: 50 mg
+                                     Powder for injection: 100 mg in vial
+                                     Injection: 100 mg/ml in vial
+      Dacarbazine                    Powder for injection: 100mg, 200 mg, 500mg in vial
+      Daunomycin hydrochloride/ Powder for injection: 20 mg, 50 mg (as
+      Daunorubicin              hydrochloride) in vial
+                                     Injection: 2 mg/mL, 5 mg/ml (as hydrochloride) in
+                                     vial.
+      Docetaxel                      Injection: 20mg/ml, 40 mg/ml, 80mg/ml
+
+
+
+
+34         Document No. EFDA/GDL/067          Version No. 007
+                                                          Ethiopian Essential Medicines List
+
+
+S.
+No   Generic name              Dosage Form and Strength
+     Doxorubicin               Powder for injection: 10 mg, 50 mg (hydrochloride)
+                               in vial
+                               Injection: 2 mg/ml (hydrochloride) in 5 ml, 25 mL
+                               vial, 2 mg/ml (as pegylated liposomal) in 10 mL, 25
+                               ml vial
+     Epirubicin                Injection: 50mg in 25 ml vial
+                               Powder for Injection (lyophilized): 10mg
+     Etoposide                 Powder for injection: 100mg
+                               Injection: 20 mg/mL in 5 ml ampoule
+                               Capsule: 50 mg, 100 mg
+     Fludarabine               Powder for injection (phosphate): 50 mg in vial
+                               Tablet: 10 mg
+     Fluorouracil              Injection: 50 mg/ml in 10 ml ampoule
+     Gemcitabine               Powder for injection: 200mg, 1g in vial
+                               Injection: 10 mg/ml
+     Hydroxyurea               Tablet: 100 mg, 200 mg, 300 mg, 400 mg, 500 mg,
+     (hydroxycarbamide)        1g
+                               Capsule: 500mg
+     Ifosfamide                Powder for injection: 500 mg, 1000mg, 2000mg,
+                               3000mg in vial
+     L- Asparaginase*          Powder for injection: 5000 IU, 10000 IU in vial
+                               * Pegasparaginase can be used as an alternative.
+
+     Irinotecan                Injection: 40 mg/2 ml in 2 ml vial; 100 mg/5 ml in 5
+                               ml vial, 500 mg/25 ml in 25 mL vial
+     Melphalan                 Tablet: 2 mg
+                               Powder for injection: 50 mg in vial
+     Mercaptopurine            Tablet: 50 mg
+                               Oral liquid: 20 mg/ml
+     Methotrexate              Powder for injection: 50 mg in vial
+                               Concentrated injection: 1000 mg/10 ml
+                               Injection: 50mg/2 ml
+                               Tablet: 2.5 mg, 5mg (as sodium salt)
+                               Intrathecal methotrexate: 5mg/2ml
+
+
+
+
+                          Document No. EFDA/GDL/067               Version No. 007        35
+Ethiopian Essential Medicines List
+
+
+S.
+No    Generic name                   Dosage Form and Strength
+      Oxaliplatin                    Injection: 50 mg/10 ml in 10 mL vial, 100 mg/20 mL
+                                     in 20 ml
+                                     vial; 200 mg/40 ml in 40 mL vial.
+                                     Powder for injection: 50 mg, 100 mg in vial.
+      Paclitaxel                     Injection: 6 mg/ ml, 100mg/16.7ml, 30mg/5ml
+      Procarbazine                   Capsule: 50 mg (as hydrochloride).
+      Vinblastine                    Powder for injection: 10 mg (sulfate) in vial.
+                                     Injection: 1 mg/mL (sulfate)
+      Vincristine                    Powder for injection: 1mg, 2mg, 5 mg (sulfate) in
+                                     vial
+                                     Injection (as sulfate): 1mg/ml
+      Vinorelbine                    Injection: 10 mg/ml in vial
+                                     Capsule: 20mg, 30mg, 80mg
+AS.200.Targeted Therapies
+1     All-trans retinoid acid        Capsule: 10 mg.
+      (ATRA)
+2     Azacitidine*                   Powder of injection: 100mg/vial
+                                     * Decitabine can be used as an alternative
+
+3     Bortezomib                     Powder for injection: 3.5 mg in vial.
+4     Dasatinib                      Tablet: 20 mg, 50 mg, 70 mg, 80 mg, 100 mg, 140
+                                     mg.
+5     Erlotinib                      Tablet: 25mg, 100 mg, 150 mg.
+6     Ibrutinib                      Capsule: 140mg
+7     Imatinib                       Tablet: 100 mg, 400mg
+8     Nilotinib                      Capsule: 150mg, 200 mg.
+9     Rituximab                      Injection (intravenous): 100 mg/10 mL in 10 mL
+                                     vial, 500 mg/50 mL in 50 mL via
+10    Trastuzumab                    Powder for injection: 60 mg, 150 mg, 440 mg in vial
+                                     Injection: 600mg/5ml
+AS.300. Hormone and Antihormones
+1     Abiraterone                    Tablet: 250 mg, 500 mg
+2     Anastrozole*                   Tablet: 1 mg
+                                     * Letrozole can be used as an alternative.
+
+3     Bicalutamide                   Tablet: 50mg, 150mg
+4     Cabergoline                    Tablet: 0.5mg, 1mg
+
+
+
+
+36        Document No. EFDA/GDL/067             Version No. 007
+                                                             Ethiopian Essential Medicines List
+
+
+S.
+No   Generic name                Dosage Form and Strength
+5    Dexamethasone               Injection: 4 mg/mL (as disodium phosphate salt) in
+                                 1 ml ampoule
+                                 Oral liquid: 2 mg/5 ml
+                                 Tablet: 2 mg, 4 mg.
+6    Goserelin*                  Injection(implant): 3.6mg, 10.8mg
+                                 * Leuprorelin and triptorelin can be used as alternatives
+
+7    Hydrocortisone              Powder for injection: 100 mg (as sodium succinate)
+                                 in vial.
+8    Methylprednisolone          Injection: 40 mg/ml (as sodium succinate) in 1 mL
+                                 single-dose vial and 5 mL multi-dose vials, 80 mg/
+                                 ml (as sodium succinate) in 1 ml single-dose vial,
+                                 40mg/ml (as acetate), 40mg/ml (as acetate)
+                                 Powder for injection: 500mg, 1000mg
+9    Prednisolone                Tablet: 5 mg; 25 mg.
+                                 Oral liquid: 5 mg/ml
+10   Tamoxifen                   Tablet(as citrate): 10mg, 20mg
+AS.400.Supportive Medicines
+1    Alendronate                 Tablet: 70mg
+2    Allopurinol                 Tablet: 100 mg, 300 mg
+3    Calcium folinate            Injection: 3 mg/ml in 10 ml ampoule, 7.5 mg/mL in
+     (leucovorin calcium)        2 ml ampoule, 10 mg/ml in 5 ml ampoule
+                                 Tablet: 5 mg, 15 mg, 25 mg
+4    Mesna                       Injection: 100 mg/mL in 4 ml and 10 ml ampoules
+                                 Tablet: 400 mg; 600 mg
+5    Rasburicase                 Powder for injection: 1.5mg,7.5 mg in vial
+6    Zoledronic acid             Concentrate solution for infusion: 4 mg/5 ml in vial
+                                 Solution for infusion: 4 mg/100 ml and 5mg/100 in
+                                 100 ml bottle
+BH. 000.Medicines used for BPH
+1    Alfuzosin                   Tablet: 10mg
+2    Dutasteride                 Tablet: 0.5 mg
+3    Dutasteride + Tamsulosin    Tablet: 0.5mg + 0.4mg
+4    Tamsulosin                  Tablet: 0.4mg
+
+
+
+
+                            Document No. EFDA/GDL/067                 Version No. 007        37
+Ethiopian Essential Medicines List
+
+
+S.
+No    Generic name                    Dosage Form and Strength
+
+
+OP.000.Ophthalmological Preparations
+OP.100.Miotics and Anti-glaucoma Medicines
+1     Acetazolamide                   Tablet: 250mg
+2     Acetylcholine chloride          Powder for solution:10mg/ml
+3     Brimonidine                     Solution: 0.5%
+4     Dorzolamide                     Solution: eye drop 2%
+5     Dorzolamide and timolol         Solution: eye drop 2% + 0.5%
+6     Glycerin                        Oral solution: 50%
+7     Latanoprost                     Solution: 0.005%
+8     Mannitol                        Solution for infusion: 20% in 500ml
+9     Mitomycin C                     Injection: 20mg
+10    Pilocarpine hydrochloride* Eye drops: 1%, 2%, 4%
+      (Nitrate)                  * Carbachol can be used as an alternative.
+
+11    Timolol Maleate*                Eye drops: 0.25%, 0.5%
+                                      Gel: 0.5%
+                                      * Betaxolol can be used as an alternative
+
+OP.200. Mydriatics
+1     Atropine Sulfate                Eye drops: 1%
+2     Cyclopentolate                  Eye drops: 1%
+      hydrochloride
+3     Phenylephrine                   Eye drop: 2.5%
+OP.300.Antiinfectives
+OP.301. Antibacterials
+1     Azithromycin                    Tablet/capsule: 500mg
+2     Ciprofloxacin*                  Solution (eye drop): 0.3%
+                                      * Moxifloxacin eye drop can be used as an alternative
+
+3     Ofloxacin                       Solution (eye drops): 0.3%
+4     Tetracycline                    Eye ointment: 1%
+5     Tobramycin*                     Eye drops: 0.3%
+                                      * Other aminoglycosides can be used as alternatives
+
+OP.302. Antivirals
+1     Aciclovir                       Eye ointment: 3%
+2     Ganciclovir                     Tablet: 500mg
+OP. 303 Antifungals
+1     Fluconazole eye drop            Eye drop: 0.3%
+2     Natamycin                       Eye drop: 5%
+
+38        Document No. EFDA/GDL/067              Version No. 007
+                                                              Ethiopian Essential Medicines List
+
+
+S.
+No   Generic name                  Dosage Form and Strength
+OP.400.Antiinflammatory/Anti allergic Medicines
+1    Dexamethasone                 Eye drops suspension: 0.1%
+2    Hydroxypropyl                 Eye drop: 1%
+     Methylcellulose (Artificial
+     tears)
+3    Methylprednisolone            Injection: 40mg/ml
+4    Olopatadine                   Eye drop: 0.1%, 0.2%
+5    Prednisolone                  Eye drops: 1%
+6    Sodium cromogylate            Solution (eye drop): 2%, 4%
+7    Sodium Chloride               Eye drop: 5%
+OP.500.Anti-infective and Anti-inflammatory Combinations
+1    Chloramphenicol +             Eye drops: 0.5% + 0.1%
+     Dexamethasone
+2    Ciprofloxacin +               Eye Suspension: 0.3%, 0.1%
+     Dexamethasone
+3    Oxytetracycline               Eye drops: 10mg + 5mg + 1000 Unit/ml, 5mg + 15mg
+     hydrochloride +               + 10,000 Unit/ml
+     Hydrocortisone acetate +
+     Polymixin B sulfate
+OP.600. Topical Anesthetics
+1    Proparacaine                  Eye drop: 0.5%
+2    Tetracaine Hydrochloride      Eye drops: 0.5%
+OP.700.Ophthalmic Analgesics
+1    Flurbiprofen                  Eye drops: 0.03%
+OP.800. Antiseptic Agent
+1    Povidone Iodine               Eye drops: 5%, 10%
+OP.900: Anti-vascular Endothelial Growth Factor (VEGF) Preparations
+1    Bevacizumab*                  Injection: 25 mg/mL.
+                                   * Ranibizuman can be used as alternative.
+
+
+
+EN.000 Ear, Nose and Throat Preparations
+1    Acetic acid                   Solution: 2%
+2    Betahistine                   Tablet: 24mg
+3    Chlorhexidine                 Solution: 0.12%
+4    Ciprofloxacin                 Ear drop: 0.3%
+5    Clotrimazole                  Solution (ear drops): 1%
+6    Hydrogen Peroxide             Solution: 3%
+7    Lidocaine                     Spray (Hydrochloride): 4%
+
+                              Document No. EFDA/GDL/067               Version No. 007        39
+Ethiopian Essential Medicines List
+
+
+S.
+No    Generic name                   Dosage Form and Strength
+8     Miconazole                     Oral gel: 25mg/ml
+9     Mometasone*                    Nasal spray: 50mcg/dose (0.05%)
+                                     * Fluticasone can be sued as alternatives
+
+10    Nystatin                       Suspention: 100000 u/ml
+11    Oxytetracycline                Ear drops: 5mg + 15mg + 10,000U/ml
+      Hydrochloride +
+      Hydrocortisone Acetate +
+      Polymixin B sulfate
+12    Pilocarpine                    Tablet: 5 mg
+13    Saline spray                   Isotonic: 0.9%
+                                     Hypertonic: 3%
+14    Silver nitrate                 Solution: 0.75%
+15    Xylometazoline                 Solution (nasal drops): 0.05%, 0.1%
+16    Triamcinolone acetonide        Oral paste: 0.1%
+
+
+DN.000 Dental Medicines and Preparations
+1     Glass ionomer cement           Single-use capsules: 0.4 g powder + 0.09 ml liquid.
+                                     Multi-use bottle: powder + liquid.
+                                     Powder (fluoro-alumino-silicate glass) contains:
+                                     25-50% silicate, 20-40% aluminium oxide, 1-20%
+                                     fluoride, 15-40% metal oxide, 0-15% phosphate,
+                                     remainder are polyacrylic acid powder and
+                                     metals in minimal quantities. Liquid (aqueous)
+                                     contains: 7-25% polybasic carboxylic acid, 45-60%
+                                     polyacrylic acid.
+2     Fluoride                       Gel: containing 2500 to 12500 ppm fluoride (any
+                                     type). Mouthrinse: containing 230 to 900 ppm
+                                     fluoride (any type).
+                                     Toothpaste, cream or gel: containing 1000 to 1500
+                                     ppm fluoride (any type).
+                                     Varnish: containing 22500 ppm fluoride (any type).
+3     Silver diamine fluoride        Solution: 38% w/v.
+
+
+DE.000 Dermatologic Medicines
+DE.100 Anti-infectives, Topical
+DE101: Anti bacterials
+1     Metronidazole                  Cream: 0.75 % w/w, 1%w/w
+2     Mupirocin*                     Cream/ointment: 2%
+                                     * Fusidic Acid can be used as alternative
+3     Paromomycin                    Cream: 15%
+
+40         Document No. EFDA/GDL/067            Version No. 007
+                                                         Ethiopian Essential Medicines List
+
+
+S.
+No   Generic name                 Dosage Form and Strength
+4    Silver sulfadiazine*         Cream: 0.01%, 1%
+                                  * Nitrofurazone can be used as alternateves
+5    Tetracycline                 Skin ointment: 3%
+DE 102: Antivirals
+1    Aciclovir                    Cream: 5%
+2    Ganciclovir                  Tablet: 500mg
+DE103: Antifungals
+1    Benzoic acid + Salicylic     Ointment: 6% + 3%
+     acid
+2    Clotrimazole                 Cream/ointment: 1%
+3    Ketoconazole                 Cream: 2%
+                                  Shampoo: 2%
+4    Miconazole                   Cream/ointment: 2 %
+5    Terbinafine hydrochloride    Cream/ointment: 1%
+                                  Tablet: 250mg
+DE 104: Scabicides and Pediculicides
+1    Benzyl Benzoate              Lotion: 25%
+2    Permethrin                   Cream: 1%, 5%
+                                  Lotion: 1%, 5%
+                                  Shampoo: 1%
+3    Sulfur                       Ointment: 10%
+DE.200 Anti-inflammatories
+1    Betamethasome valerate       Ointment: 0.1%
+                                  Cream: 0.05%, 0.1%
+2    Clobetasol propionate        Cream/ointment: 0.05%
+3    Hydrocortisone acetate       Cream/ointment: 1%
+4    Mometasone furoate           Cream/ointment: 0.1%
+5    Methyl salicylate            Cream/ointment: 25%w/w
+6    Propranolol                  Tablet: 5mg, 10mg
+7    Tacrolimus                   Ointment: 0.1%w/w
+                                  Tablet: 25mg, 50mg
+8    Triamcinolone Acetonide      Cream: 0.1%w/w
+                                  Paste: 0.1%w/w
+
+
+
+
+                             Document No. EFDA/GDL/067          Version No. 007         41
+Ethiopian Essential Medicines List
+
+
+S.
+No    Generic name                   Dosage Form and Strength
+DE.300 Keratolytics/Caustics and Antiacne Medicines
+1     Azelaic acid                   Cream: 20%w/w
+2     Benzoyl peroxide               Gel: 2.5%, 5%, 10%
+                                     Solution: 2.5%, 5, 10%
+3     Clindamycin*                   Lotion/Gel: 1%w/w
+                                     * Erythromycin topical can be used as alternative
+4     Coal tar                       Ointment: 5%w/w
+                                     Solution: 5%, 20%
+5     Hydroquinone                   Topical solution/cream: 2%, 4%
+6     Isotretinoin                   Capsule: 10mg, 20mg
+7     Retinoic acid                  Cream: 0.025%w/w
+                                     Gel: 0.01%
+                                     Lotion: 0.025%
+                                     Ointment: 0.05%
+8     Salicylic acid                 Ointment, 2%, 5%, 10%, 20%
+                                     Solution: 5%
+9     Trichloroacetic acid*          Topical solution: 80% solution
+                                     * Podophyllum resin and imiquimod can be used as alternative
+
+10    Urea                           Cream: 10% w/w, ointment: 10%w/w
+DE.400 Medicines for Psoriasis and Eczema
+1     Acitretin                      Tablet/capsule: 10mg, 25 mg
+2     Calcipotriol                   Cream/ointment (scalp application): 0.005%
+3     Dithranol                      Paste: 1% (scalp application), 0.25%, 0.5%
+4     Ichthammol                     Ointment: 10%w/w
+5     Methotrexate                   Tablet: 2.5mg, 5mg
+6     Sun screen                     with SpF 30 + (UVA + UVB block)
+7     Zinc Oxide                     Paste: 20%w/w
+DE.500 Antipruritics
+1     Calamine                       Lotion: 15% w/v
+DE.600 Antiseptics and Disinfectants
+DE.601 Antiseptics
+1     Chlorhexidine                  Solution or gel: 7.1% (digluconate) delivering 4%
+                                     chlorhexidine (for umbilical cord care)
+2     Ethyl alcohol                  Solution: 70% w/v
+3     Gentian Violet                 Solution: 1%v/v
+
+
+
+42         Document No. EFDA/GDL/067            Version No. 007
+                                                         Ethiopian Essential Medicines List
+
+
+S.
+No   Generic name                 Dosage Form and Strength
+4    Iodine                       Solution: 2% V/V
+5    Povidone Iodine              Solution: 10%V/V
+DE.602.Disinfectants
+1    Alcohol based hand rub       Solution: 75% (isopropyl alcohol), 80% (ethanol)
+                                  V/V
+2    Chlorine base compound       Liquid: (0.1% available chlorine) for solution.
+                                  Powder: (0.1% available chlorine) for solution
+                                  Solid: (0.1% available chlorine) for solution
+3    Chloroxylenol                Solution: 4.8%.
+4    Glutaral                     Solution: 2%
+
+
+VC.000 Vaccines
+1    BCG Vaccine                  Injection: 500,000 organisms /ml in 0.05ml, 0.1ml
+2    Bivalent Oral Polio Vaccine Oral: 0.5ml, 10ml, and 20ml
+     (BOPV)
+3    Hepatitis B Vaccine          Injection: 0.5ml
+4    Hepatitis B Vaccine,         Injection: 16.5% in 2ml, 10ml
+     inactivated
+5    Hepatitis B Vaccine,         Injection: 0.5ml
+     recombinant
+6    Human Papillomavirus         Injection: 0.5ml
+     Vaccine quadrivalent
+7    Inactivated Poliomyelitis    Injection: 0.5ml
+     Vaccine (IPV)
+8    Influenza vaccine            Injection: 0.25 mL, 0.5ml, 5ml
+     (seasonal)
+9    Malaria vaccines (RTS,S/     Injection: 0.5ml
+     AS01 and R21)
+10   COVID-19 Vaccines            Injection: 0.5ml
+11   Measles Vaccine, live        Injection: 0.5ml
+     attenuated
+12   Novel Oral Polio Vaccine     Injection: 0.5ml
+     (nOPV2)
+13   Oral Cholera Vaccine (OCV) Injection: 1.5ml
+14   Pentavalent (Diphtheria,     Injection: 0.5ml
+     Pertusis, Tetanus,
+     Haemophilus influenzae B,
+     and Hepatitis B) Vaccine
+
+
+
+
+                             Document No. EFDA/GDL/067         Version No. 007          43
+Ethiopian Essential Medicines List
+
+
+S.
+No    Generic name                   Dosage Form and Strength
+15    Pentavalent meningococcal Injection: 0.5ml
+      conjugate vaccine
+      (MenACV)
+16    Pneumococcal conjugate         Injection: 0.5ml
+      vaccine (PCV) (13 Valent)
+17    Rabies Vaccine (Human          Injection: 2.5IU/ml in 2ml
+      Diploid Cell)
+18    Rotavirus Vaccine              Oral solution: 2ml
+19    Tetanus Toxoid                 Injection: 0.5ml, 1ml
+20    Yellow Fever Vaccine           Injection: 0.5ml
+
+
+AN.000 Antidotes and Other Substances Used in Poisoning
+1     Acetylcysteine                 Injection: 200mg/ml in 10ml ampoule
+2     Activated charcoal             Tablet: 250 mg
+                                     Powder.
+3     Atropine                       Injection: 1mg (sulfate) in 1mL ampoule
+4     Calcium Gluconate              Injection: 10% in 10ml ampoule
+5     Deferoxamine Mesylate          Powder for injection: 500mg in vial
+6     Digoxin Immune (Fab            Powder for injection: 40mg in a vial
+      Ovine) Digoxin-specific,
+      antibody fragments
+7     Flumazenil                     Injection: 0.5mg/5 mL in ampoule
+8     Lipid emulsion                 Injection: 20% (200 to 500ml)
+9     Naloxone hydrochloride         Injection: 0.4mg in 1ml ampule
+10    Methyl thioninium chloride Injection: 10mg/ml in 10mL ampoule
+      (methylene blue)
+11    Penicillamine                  Solid oral dosage form: 250 mg.
+12    Potassium ferric               Powder for oral administration
+      hexacyano-ferrate (II)
+      -2H2O (Prussian blue)
+13    Physostigmine                  Injection: 1mg/ml
+14    Phytomenadione (Vitamin        Injection: 1mg/ml, 10mg/ml in 1ml ampoule
+      K1)
+15    Pralidoxime chloride           Powder for injection: 1000mg/vial
+                                     Tablet: 500mg
+16    Protamine sulfate              Injection: 10mg/ml in 5ml ampoule, 250mg (10mg/
+                                     ml), 25ml
+17    Snake Venom Antiserum          Injection: 10ml
+      Polyvalent
+
+44         Document No. EFDA/GDL/067          Version No. 007
+                                                           Ethiopian Essential Medicines List
+
+
+S.
+No   Generic name                Dosage Form and Strength
+18   Sodium Bicarbonate          Tablet: 10mg
+19   Sodium nitrite              Injection: 3% (30mg/ml)
+20   Sodium thiosulfate          Injection: 250mg/ml (12.5g/50ml vial) 1 vial
+
+
+DA.000 Diagnostic agents
+DA.100. Ophthalmic Medicines
+1    Fluorescein                 Eye drops: 1% (sodium salt), Eye paper (sterile
+                                 strip)
+2    Tropicamide                 Eye drops: 0.5%, 1%
+3    Tropicamide +               Eye drops:40mg + 250mg in 5ml
+     Phenylephrine
+DA.200 Radiocontrast Media
+1    Amidotrizoate (Urografin)   Solution for injection: 76%
+2    Barium Sulfate              Powder in Sachets
+3    Iopamidol                   Solution for injection: 370mg/50ml
+4    Iohexol                     Solution for injection: 350 mg/ml
+5    Gadobutrol                  Solution for injection: 1mmol/ml
+6    Gadodiamide                 Solution for injection: 287mg/ml
+
+
+TF.000 Therapeutic Foods
+1    F-75                        Powder
+2    F-100                       Powder
+3    Ready to use therapeutic    Oral paste/Bar/liquid/powder
+     foods (RUTF)*               * Standard formula: (minimum 500kal/100g)
+
+
+
+MI.000 Miscellaneous
+1    Liquid nitrogen             Solution: 997ml/L
+2    Water for Injection         In 2ml, 5ml, 10ml vial
+
+
+
+
+                           Document No. EFDA/GDL/067              Version No. 007         45
+Ethiopian Essential Medicines List
+
+
+Annex 1
+
+List of individuals that have contributed in drafting, reviewing, validating and
+editing of the 7th edition of Ethiopian Essential Medicines list
+
+A.   Technical Working Group members
+
+Sr No. Name                             Qualification             Institution
+
+1        Dr. Bisrat Demeke              Cardiologist              EMA
+2        Dr. Dawit Mekuanente           General Practitioner      EBTBS
+3        Dr. Shemsu Umer                Pharmacologist            EFDA
+4        Dr. Yared Wasihun              General Practitioner      RDDH
+5        Mr. Abiyot Aschenaki           Public health             EFDA
+6        Mr. Asmamaw Silesh             Pharmacist                CHAI
+7        Mrs. Asnakech Alemu            Pharmacist                EFDA
+8        Mr. Berihu Sbagadis            Public health             MOH
+9        Mr. Bisrat Fantaye             Pharmacist                MOH
+10       Mr. Debela Gemeda              Pharmacologist            SPHMMC
+11       Mr. Edessa Diriba              Pharmacist                MOH
+12       Mr. Getachewu Alemkere         Clinical pharmacist       JSI/QHA
+13       Mr. Girma Tekle                Clinical pharmacist       AAU
+14       Mr. Hailemariam Eshete         Pharmacist                EFDA
+15       Mr. Mezgebu Seyoum             Nutrition specialist      MOH
+16       Mr. Mulu Legesse               Pharmacist                MOH
+17       Mr. Taddele Awoke              Pharmacist                MOH
+18       Mr. Tesfahun Abre              Pharmacist                EPSS
+19       Mr. Tesfaye Godana             Pharmacist                Jhpiego RISE
+20       Mr. Wondie Alemu               Pharmacist                PSM/EFDA
+21       Mr. Yohannes Addisu            Pharmacist                R4D
+22       Mr.Asmamaw Yenesew             Clinical pharmacist       EPA
+23       Mr.Kidanemariam Gebremichael   Pharmacist                EFDA/JSI
+24       Mr.Mengistab Woldearegay       Pharmacist                WHO
+25       Mrs. Alemtsehay Berhanu        Pharmacist                MOH
+26       Mrs. Hana Israel               Pharmacist                MOH
+27       Mrs. Hermela Sisay             Pharmacist                EHIS
+28       Mss. Muluembet Fikadu          Clinical pharmacist       WHO
+
+46         Document No. EFDA/GDL/067    Version No. 007
+                                                        Ethiopian Essential Medicines List
+
+
+B.   Core Technical Team members
+
+Sr No. Name                              Qualification                   Institution
+
+1      Dr. Bisrat Demeke                 Cardiologist                    EMA
+2      Dr. Shemsu Umer                   Pharmacologist                  EFDA
+3      Dr. Yared Wasihun                 General Practitioner            RDDMH
+4      Mr. Abiyot Aschenaki              Public health                   EFDA
+5      Mr. Debela Gemeda                 Pharmacologist                  SPHMMC
+6      Mr. Edessa Diriba                 Pharmacist                      MOH
+7      Mr. Getachewu Alemkere            Clinical pharmacist             JSI/QHA
+8      Mr. Hailemariam Eshete            Pharmacist                      EFDA
+9      Mr. Asmamaw Yenesew               Clinical pharmacist             EPA
+10     Mr. Kidanemariam Gebremichael     Pharmacist                      EFDA/JSI
+11     Mrs. Hana Israel                  Pharmacist                      MOH
+12     Mss. Muluembet Fikadu             Clinical pharmacist             WHO
+
+
+
+
+                           Document No. EFDA/GDL/067           Version No. 007         47
+Ethiopian Essential Medicines List
+
+
+C.   Workshop Participants
+
+Sr No. Name                            Qualification          Institution
+
+1        Dr. Abdurehman Hamza          Dermatologist          Jimma University
+2        Dr. Abebe Worku               Internist              University of Gonder
+3        Dr. Adugna Lesanework         Ophthalmologist        SPHMMC
+4        Dr. Alia Abdulmejid           Family Physician       SPHMMC
+5        Dr. Ananya Abate              Aneasthelogist         TASH
+6        Dr. Ashenafi Yirdaw           Surgeon                RDDMH
+7        Dr. Azeb Kebebe               Nephrologist           SPHMMC
+8        Dr. Damena Teshome            Oncologist             TASH
+9        Dr. Daniel Mezmur             Internist              Mekele University
+10       Dr. Degu Debie                Pediateritian          SPSH
+11       Dr. Derebe Assefa             Cardiologist           University of Gonder
+12       Dr. Diriba Fufa               Oncologists            Jimma University
+13       Dr. Ekram Hussein             Internist              ACSH
+14       Dr. Eyosias Lemma             Internist              SPHMMC
+15       Dr. Girma G/michael           Aneasthelogist         Jimma University
+16       Dr. Helen Abera               Internist              TBGH
+17       Dr. Lulu Bekena               Psycatrist             AMSH
+18       Dr. Mekonnen Yimer            Internist              University of Gonder
+19       Dr. Mihret Daniel             Psycatrist             Eka Kotebe Hospital
+20       Dr. Muluneh Solomon           Physician EMCCS        SPSH
+21       Dr. Nebiyou Samuel            Urologist              SPHMMC
+22       Dr. Rediet Teshome            Internist              Eka Kotebe Hospital
+23       Dr. Sinshaw Abay              Internist              RDDH
+24       Dr. Thomas Ashenafi           Surgeon                RDDMH
+                                       Infectious Disease
+25       Dr. Tilahun Bizuayehu         Sub Specialist         UOG
+26       Dr. Wubakal Teshome           Internist              SPSH
+27       Dr. Yared Girma               Dental Surgeon         YHMC
+28       Mr. Abdulnur Sharif           Pharmacist             Somale RHB
+29       Mr. Abdunasir Anter           Pharmacist             HRHB
+30       Mr. Admasu Teketel            Pharmacist             R4D
+31       Mr. Afeworki G/Meskel         Pharmacist             TRHB
+
+
+48         Document No. EFDA/GDL/067        Version No. 007
+                                                         Ethiopian Essential Medicines List
+
+
+
+
+Sr No. Name                           Qualification              Institution
+
+32    Mr. Ahmed Mohammed              Pharmacist                 Afar RHB
+33    Mr. Alemayehu Lema              Pharmacist                 EPSS
+34    Mr. Amri Raya                   Clinical Pharmacist        Zewditu Hospiatal
+35    Mr. Asefa Taresa                Pharmacist                 AAFDA
+36    Mr. Bekele Ashagere             Pharmacist                 EFDA
+37    Mr. Dargicho Ahmed              Pharmacist                 CERHB
+38    Mr. Desalegn Dawit              Clinical Pharmacist        Hawassa University
+39    Mr. Gedifew Nigatu              Toxicolologist             SPHMMC
+40    Mr. Getnet Sintayehu            Public health              Amhara RHB
+41    Mr. Gubale Temtem               Clinical Pharmacist        Yekatit 12 Hospital
+42    Mr. H/michael Embafrash         Clinical Pharmacist        Mekele University
+43    Mr. Ibrahim Sisay               Clinical Pharmacist        RDDMH
+44    Mr. Mersha Worku                Nutrition                  MOH
+45    Mr. Mohamed Ibrahim             Pharmacist                 Dire Dawa RHB
+46    Mr. Mohammed Seid               Druggist                   Afar RHB
+47    Mr. Mulugeta Olika              Pharmacist                 Oromia RHB
+48    Mr. Muluneh Zelalem             Clinical Pharmacist        SPSH
+49    Mr. Samson Getu                 Clinical Pharmacist        TASH
+50    Mr. Shami Mumed                 Pharmacist                 Harari RHB
+51    Mr. Shewa Negash                Pharmacist                 EHIS
+52    Mr. Tarekegn Disase             Pharmacist                 Oromia RHB
+53    Mr. Teame Aradom                Pharmacist                 Tigray FDA
+54    Mr. Tilahun Tesfaye             Clinical Pharmacist        ACSH
+55    Mr. Yoseph Sonko                Public health              South Ethiopia RHB
+56    Mr. Zeleke Abeje                Pharmacist                 Amahara RHB
+57    Mrs. Fasika Berhanu             Pharmacist                 Dire Dawa RHB
+58    Mrs. Haregewoin Mulugeta        Pharmacist                 EFDA
+59    Mrs. Nigest Nigussie            Clinical Pharmacist        TBGH
+60    Mrs. Tigist Mekonen             Public health              EMA
+62    Mrs. Wosene Zeleke              Pharmacist                 South Ethiopia RHB
+63    Mss. Martha Kifle               Pharmacist                 Addis Ababa RHB
+
+
+
+                             Document No. EFDA/GDL/067         Version No. 007          49
+Ethiopian Essential Medicines List
+
+
+Annex 2: Newly added and deleted medicines
+
+2.1. List of newly added medicines
+1.    Abacavir + Lamivudine +            31. Ibrutinib
+      Dolutegravir                       32. Intermediate-acting insulin
+2.    Acetylcholine chloride             33. Iohexol
+3.    Aluminum Hydroxide + Magnesium     34. Isoniazid + rifapentine
+      Hydroxide + Sodium Alginate +      35. COVID-19 Vaccines
+      Simethicone
+                                         36. Lamivudine + Tenofovir
+4.    Aprepitant
+                                         37. Letrozole
+5.    Atovaquone + Proguanil
+                                         38. Levetiracetam
+6.    Bevacizumab
+                                         39. Lisinopril + Amlodipine
+7.    Bromocriptine
+                                         40. Lisinopril + Hydrochlorothiazide
+8.    Budesonide
+                                         41. Long-acting insulin analogues
+9.    Carbetocin
+                                         42. Malaria vaccines (RTS,S/AS01 and
+10. Caspofungin                              R21)
+11.   Chlorine base compound             43. Meclizine hydrochloride
+12. Chloroxylenol                        44. Melarsoprol
+13. Clonidine                            45. Meloxicam
+14. Codeine                              46. Methylthioninium chloride
+15. Delamanid                                (methylene blue)
+16. Diazoxide.                           47. Multiple micronutrient powder
+17.   Dutasteride                        48. Mycophenolate Mofetil
+18. Erlotinib                            49. Nicotinamide (water soluble form of
+19. Estradiol cypionate +                    vitamin B3)
+    medroxyprogesterone acetate          50. Nivolumab
+20. Ethinylestradiol + norethisterone    51. Oral Cholera Vaccine (OCV)
+21. F-100                                52. Penicillamine
+22. F-75                                 53. Pentavalent meningococcal
+23. Famotidine                               conjugate vaccine (MenACV)
+24. Fexinidazol                          54. Platelets
+25. Fluoride                             55. Potassium ferric hexacyano-ferrate
+26. Fresh-frozen plasma                      (II) -2H2O (Prussian blue)
+27. Glass ionomer cement                 56. Pretomanid
+28. Gliclazide                           57. Procainamide
+29. Glutaral                             58. Procaine-benzylpenicillin
+30. Hydroxocobalamin (Vitamin B12)       59. Ranolazine
+
+
+
+
+50         Document No. EFDA/GDL/067    Version No. 007
+                                                            Ethiopian Essential Medicines List
+
+
+
+
+60. Rasburicase                                69. Silver diamine fluoride
+61. Ready to use therapeutic foods             70. Sodium thiosulfate
+    (RUTF)                                     71. Triamcinolone hexacetonide
+62. Red blood cells                            72. Trichloroacetic acid
+63. Rifapentine                                73. Triclabendazole
+64. Ritonavir                                  74. Tropicamide + Phenylephrine
+65. Sacubitril + Valsartan                     75. Vitamin B2 (riboflavin)
+66. Sevelamir                                  76. Whole blood
+67. Sevoflurane                                77. Yellow Fever Vaccine
+68. Short acting insulin
+
+
+
+
+2.2. List of deleted medicines
+1.    Aluminum Hydroxide + Magnesium           16. Kanamycine
+      Hydroxide + Simethicone                  17.   Lisinopril
+2.    Bosentan                                 18. Meclizine Hydrochloride + Vitamin
+3.    Capreomycine                                 B6
+4.    Cefpodoxime                              19. Olanzapine and Quetiapine
+5.    Ceftriaxone + sulbactam                  20. Pancuronium Bromide
+6.    Cetrizine                                21. Phenylephrine Hydrocloride
+7.    Chlorpheniramin + psuedoephedrine        22. Piperazine
+8.    Colchicine                               23. Promethazine Hydrochloride
+9.    Efavirenz + Emtricitabine + Tenofovir    24. Ranitidine
+10. Emtricitabine + Tenofovir                  25. Salbenazine
+11.   EphedrneHydrocloride                     26. Sertraline hydrocloride
+12. Finastride
+13. Glycopyrronium
+14. Halothane
+15. Impramine
+
+
+
+
+                                Document No. EFDA/GDL/067          Version No. 007         51
+Ethiopian Essential Medicines List
+
+
+
+
+Index
+
+
+A                                    Magnesium Hydroxide            B
+                                     + Sodium Alginate +
+Abacavir + Lamivudine +              Simethicone 50                 Barium Sulfate 45
+     Dolutegravir 14, 50         Amidotrizoate (Urografin) 45       BCG Vaccine 43
+Abacavir sulfate 14              Amikacin xiii, 10, 12              Beclomethasone dipropionate
+Abiraterone 36                   Aminophylline 7, 8                     7
+Acetaminophen 18                 Amiodarone 5                       Bedaquiline 12
+Acetazolamide 38                 Amitriptyline 18, 21               Bendamustine 34
+Acetic acid 39                   Amlodipine 5, 50                   Benzathine benzylpenicillin
+Acetylcholine chloride 38, 50    Amoxicillin xiii, 8, 9, 12             (Penicillin G, Benzathine)
+Acetylcysteine 44                                                       xiii, 9
+                                 Amphotericin B 13, 16
+Acetylsalicylic acid 7, 18, 25                                      Benzoic acid + Salicylic acid
+                                 Ampicillin xiii, 9
+Aciclovir 15, 38, 41                                                    41
+                                 Anastrozole 36
+Acitretin 42                                                        Benzoyl peroxide 42
+                                 Anti-D immunoglobulin 31
+Actinomycin-D/ Dactinomycin                                         Benztropine 21
+                                 Anti-rabies immunoglobulin
+     34                                                             Benzyl Benzoate 41
+                                     31
+Activated charcoal 44                                               Benzylpenicillin (Penicillin G)
+                                 Anti-tetanus immunoglobulin
+Adalimumab 25, 33                                                       xiii, 9
+                                     31
+Adenosine 5                                                         Betahistine 39
+                                 Aprepitant 2, 50
+Adrenaline 6, 7, 23, 26                                             Betamethasome valerate 41
+                                 Arsenic trioxide 34
+Adrenaline (Epinephrine) 6,                                         Betamethasone 3, 27
+                                 Artemether 15
+     7, 26                                                          Betamethasone valerate
+                                 Artemether + Lumefantrine
+Albendazole 17                                                          + Phenylephrine
+                                     (AL* ) 15
+                                                                        hydrochloride + Lidocaine
+Albumin 31                       Artesunate 16
+                                                                        hydrochloride 3
+Alcohol based hand rub 43        Ascorbic acid 25
+                                                                    Bevacizumab 39, 50
+Alendronate 37                   Atenolol 6
+                                                                    Bicalutamide 36
+Alfuzosin 37                     Atorvastatin 7
+                                                                    Bisacodyl 2
+Allopurinol 24, 37               Atovaquone + Proguanil 16,
+                                                                    Bivalent Oral Polio Vaccine
+All-trans retinoid acid (ATRA)       50
+                                                                        (BOPV) 43
+     36                          Atropine 5, 24, 38, 44
+                                                                    Bleomycin 34
+Alteplase 7                      Azacitidine 36
+                                                                    Bortezomib 36
+Aluminum hydroxide 1             Azathioprine 4, 8, 25, 33
+                                                                    Bosentan 51
+Aluminum Hydroxide 50, 51        Azelaic acid 42
+                                                                    Brimonidine 38
+Aluminum hydroxide +             Azithromycin xiii, 10, 38
+                                                                    Bromocriptine 28, 50
+     Magnesium hydroxide
+     + Sodium alginate +                                            Budesonide 4, 7, 50
+
+     Simethicone* 1                                                 Bupivacaine 23
+
+Aluminum Hydroxide +                                                Bupropion 22, 23
+
+
+52           Document No. EFDA/GDL/067            Version No. 007
+                                                                Ethiopian Essential Medicines List
+
+
+
+C                              Chloroquine 16, 25                   Cyclophosphamide 34
+                               Chloroxylenol 43, 50                 Cycloserine 12
+Cabergoline 28, 36             Chlorpheniramin+                     Cytarabine 34
+Cabotigravir 14                   psuedoephedrine 51
+Caffeine citrate 8             Chlorpheniramine malate 26
+Calamine 42                                                         D
+                               Chlorpromazine hydrochloride
+Calcipotriol 42                   2, 22
+                                                                    Dacarbazine 34
+Calcium 26, 32, 33, 37, 44     Cholecalciferol 25
+                                                                    Dapagliflozin 4, 27
+Calcium Carbonate 32           Ciclosporin 33
+                                                                    Dapsone 13
+calcium folinate/leucovorin    Cimetidine 1
+                                                                    Darunavir 14
+    calcium 30                 Ciprofloxacin xiii, 11, 38, 39
+                                                                    Dasatinib 36
+Calcium Gluconate 26, 32,      Cisatracurium 24
+                                                                    Daunomycin hydrochloride/
+    33, 44                     Cisplatin 34
+                                                                        Daunorubicin 34
+Candesartan 4, 5               Citrate 3, 32
+                                                                    Deferoxamine Mesylate 44
+Capecitabine 34                Clarithromycin xiii, 10
+                                                                    Delamanid 12, 50
+Capreomycine 51                Clindamycin xiii, 11, 17, 42
+                                                                    Desmopressin 30
+Captopril 4                    Clobetasol propionate 41
+                                                                    Dexamethasone 2, 18, 26, 27,
+Carbamazepine 18, 19, 22       Clofazimine 12, 13
+                                                                        29, 37, 39
+Carbetocin 29, 50              Clomifene citrate 29
+                                                                    Dextran (Mw 40,000) 31
+Carbimazole 27                 Clomipramine 21
+                                                                    Dextran (Mw 70,000) 31
+Carboplatin 34                 Clonazepam 19
+                                                                    Dextroamphetamine 23
+Carvedilol 5                   Clonidine 22, 50
+                                                                    Dextromethorphan
+Caspofungin 13, 50             Clopidogrel 7                            hydrobromide 7
+Castor oil 2                   Clotrimazole 13, 39, 41              Dextrose (Glucose) 33
+Cefalexin xiii, 9              Cloxacillin xiii, 9                  Dextrose in Normal Saline 33
+Cefazolin xiii, 9              Clozapine 22                         Diazepam 19, 20, 21, 24
+Cefepime xiii, 9               Coagulation factor IX 31             Diazoxide 28, 50
+Cefixime xiii, 9               Coagulation factor VIII 31           Diclofenac 18
+Cefotaxime sodium xiii, 10     Coal tar 42                          Diethyl carbamazine citrate
+Cefpodoxime 9, 51              Codeine 7, 50                            17
+Ceftazidime xiii, 10           Codeine phosphate 7                  Digoxin 4, 5, 44
+Ceftriaxone xiii, 10, 51       Colchicine 51                        Digoxin Immune (Fab Ovine)
+Cefuroxime xiii, 10            Colistin xiii, 11                        Digoxin-specific, antibody
+Cetrizine 51                   Condoms 29                               fragments 44
+Chlorambucil 34                Copper TCu380A 29                    Diloxanide furoate 16
+Chloramphenicol +              COVID -19 Vaccine 43                 Dimenhydrinate 2
+    Dexamethasone 39
+                               Cryoprecipitate, pathogen-           Dinoprostone 29
+Chlorhexidine 39, 42              reduced 32                        Dithranol 42
+Chloride 3, 32, 33, 39         Cyclopentolate hydrochloride         Docetaxel 34
+Chlorine base compound            38                                Dolutegravir 14, 50
+    43, 50
+
+
+
+                              Document No. EFDA/GDL/067                 Version No. 007           53
+Ethiopian Essential Medicines List
+
+
+
+Dopamine hydrochloride 6         F                                   Glibenclamide 27
+Dorzolamide 38                                                       Gliclazide 27, 50
+Doxorubicin 35                   F-75 45, 50                         Glimperide 27
+Doxycycline xiii, 11, 16         F-100 45, 50                        Glucagon 28
+Doxylamine + Vitamin B6          Famotidine 1, 50                    Glucose 3, 32, 33
+     (pyridoxine) 2              Fentanyl 18, 23                     Glucose anhydrase 32
+Dutasteride 37, 50               Ferrous salt 30                     Glutaral 43, 50
+                                 Fexinidazol 50                      Glycerin 2, 38
+                                 Fexinidazole 16                     Glyceryl trinitrate 6
+E
+                                 Filgrastim (G-CSF) 33               Glycopyrronium 51
+                                 Finastride 51                       Goserelin 37
+Efavirenz 14, 51
+                                 Fluconazole 13, 38                  Griseofulvin 13
+Efavirenz + Emtricitabine +
+                                 Flucytosine 13                      Guaifenesin 7
+     Tenofovir 51
+                                 Fludarabine 35
+Emtricitabine + Tenofovir 51
+                                 Fludrocortisone 27
+Enalapril 4, 5
+                                 Flumazenil 44                       H
+Enoxaparin 30
+                                 Fluorescein 45
+Entecavir 15                                                         Haloperidol 19, 22
+                                 Fluoride 40, 50
+EphedrneHydrocloride 51                                              Halothane 23, 51
+                                 Fluorouracil 35
+Epinephrine 6, 7, 26                                                 Heparin 30
+                                 Fluoxetine 19, 21
+Epirubicin 35                                                        Hepatitis B Immunoglobulin
+                                 Fluphenazine decanoate 22
+Ergometrine 29                                                           31
+                                 Flurbiprofen 39
+Erlotinib 36, 50                                                     Hepatitis B Vaccine 43
+                                 Folic Acid 25, 30
+Erythropoiesis-stimulating                                           Human Papillomavirus
+                                 Folinic acid 30
+     agents 30                                                           Vaccine quadrivalent 43
+                                 Folinic acid (calcium folinate/
+Estradiol 28, 29, 50                                                 Hydralazine 5
+                                     leucovorin calcium) 30
+Estradiol cypionate +                                                Hydrochlorothiazide 4, 5, 50
+                                 Fresh-frozen plasma 32, 50
+     medroxyprogesterone                                             Hydrochlorthiazide 6
+     acetate 28, 50              Furosemide 4, 6
+                                                                     Hydrocortisone 3, 7, 26, 27,
+Ethambutol 12                                                            37, 39, 40, 41
+Ethinylestradiol +                                                   Hydrocortisone + Framycetin
+                                 G
+     norethisterone 50                                                   + Cinchocaine +
+Ethinylestradiol +               Gabapentin 19                           Esculoside 3
+     Norethisterone 28           Gadobutrol 45                       Hydrocortisone acetate 39,
+Ethionamide 13                   Gadodiamide 45                          41
+Ethosuximide 19                  Ganciclovir 15, 38, 41              Hydrocortisone succinate 7
+Ethyl alcohol 42                 Gemcitabine 35                      Hydrogen Peroxide 39
+Etomidate 23                     Gentamicin xiii, 10                 Hydroquinone 42
+Etonogestrel-releasing           Gentian Violet 42                   Hydroxocobalamin (Vitamin
+     implant 29                                                          B12) 25, 30, 50
+                                 Glass ionomer cement 40, 50
+Etoposide 35                                                         Hydroxyurea
+                                 Glecaprevir + Pibrentasvir 15
+                                                                         (hydroxycarbamide) 35
+
+
+54           Document No. EFDA/GDL/067             Version No. 007
+                                                                Ethiopian Essential Medicines List
+
+
+
+Hyoscine butyl bromide 19       L                                   Malaria vaccine (RTS,S/AS01
+Hyoscine (Scopolamine) butyl                                           and R21) 43
+    bromide 1                   Labetalol 5                         Malaria vaccines 50
+Hyoscine (Scopolamine)          Lactated Ringer’s (Hartmann’s       Malaria vaccines (RTS,S/AS01
+    hydrobromide 1                  Solution) 33                       and R21) 50
+                                Lactulose 2, 19                     Mannitol 6, 38
+                                Lamivudine 14, 50                   Measles Vaccine, live
+I
+                                Lamotrigine 20                         attenuated 43
+                                L- Asparaginase 35                  Mebendazole 17
+Ibrutinib 36, 50
+                                Latanoprost 38                      Meclizine hydrochloride 19,
+Ibuprofen 18, 21, 24
+                                Lenalidomide 33                        50
+Ichthammol 42
+                                Leovonorgestrel 28                  Meclizine Hydrochloride +
+Ifosfamide 35
+                                Letrozole 29, 36, 50                   Vitamin B6 51
+Imatinib 36
+                                Levetiracetam 20, 50                medroxyprogesterone acetate
+Inactivated Poliomyelitis
+                                Levodopa + Carbidopa 21                28, 50
+    Vaccine (IPV) 43
+                                Levofloxacin 13                     Medroxyprogesterone acetate
+Indomethacin 24
+                                Levonorgestrel 28, 29                  28
+Influenza vaccine (seasonal)
+                                Levothyroxine 27                    Mefloquine hydrochloride 16
+    43
+                                Lidocaine 3, 5, 23, 39              Melarsoprol 16, 50
+Intermediate-acting insulin
+                                Linezolid xiii, 11, 13              Meloxicam 24, 50
+    28, 50
+                                Lipid emulsion 44                   Melphalan 35
+Iodine 26, 39, 43
+                                Liquid nitrogen 45                  Mercaptopurine 35
+Iohexol 45, 50
+                                Lisinopril 4, 5, 50, 51             Meropenem xiii, 10, 13
+Iopamidol 45
+                                Lisinopril + Amlodipine 5, 50       Mesna 37
+Ipratropium bromide 8
+                                Lithium Carbonate 22                Metformin 27
+Irinotecan 35
+                                Long-acting insulin analogues       Methadone Hydrochloride
+Iron sucrose 30
+                                    50                                 18, 22
+Isoflurane 23
+                                Long-Acting Insulin Analogues       Methotrexate 8, 25, 35, 42
+Isoniazid 12, 50
+                                    28                              Methyldopa 6
+Isosorbide dinitrate 6
+                                Loperamide 3, 19                    Methylphenidate 23
+Isotretinoin 42
+                                Lopinavir 14                        Methylprednisolone 4, 27,
+Itraconazole 14
+                                Lopinavir + Ritonavir 14               37, 39
+Ivermectin 17
+                                Lorazepam 20, 21                    Methyl salicylate 41
+
+                                Lugol’s solution 27                 Methyl thioninium chloride
+
+K                                                                      (methylene blue) 44
+                                                                    Methylthioninium chloride
+Kanamycine 51                   M                                      (methylene blue) 50
+Ketamine 23                                                         Metoclopramide
+                                Magnesium Hydroxide 50, 51             hydrochloride 2
+Ketoconazole 41
+                                Magnesium sulfate 7, 20, 29         Metoprolol 4, 5, 6
+                                Magnesium trisillicate 1            Metoprolol succinate 4, 6
+
+
+
+                               Document No. EFDA/GDL/067               Version No. 007            55
+Ethiopian Essential Medicines List
+
+
+
+Metoprolol tartrate 5, 6         Novel Oral Polio Vaccine           Pentavalent meningococcal
+Metronidazole xiii, 11, 16, 40       (nOPV2) 43                        conjugate vaccine
+Miconazole 14, 40, 41            Nystatin 14, 40                       (MenACV) 44, 50
+
+Midazolam 19, 20, 24                                                Permethrin 41
+
+Miltefosine 16                                                      Pethidine 18, 29
+                                 O
+Misoprostol 29                                                      Phenobarbital 20
+
+Mitomycin C 38                                                      Phenylephrine 3, 38, 45, 51
+                                 Octreotide 1
+Mometasone 40, 41                                                   Phenytoin sodium 20
+                                 Ofloxacin 38
+Mometasone furoate 41                                               Physostigmine 44
+                                 Olanzapine 22, 51
+Morphine 18, 24                                                     Phytomenadione 25, 31, 44
+                                 Omega-3 fatty acid 7
+Moxifloxacin 13, 38                                                 Pilocarpine 38, 40
+                                 Omeprazole 1
+Multiple micronutrient                                              Piperacillin + Tazobactam
+                                 Ondansetron 2, 19
+     powder 26, 50                                                     xiii, 9
+                                 Oral Cholera Vaccine (OCV)
+Mupirocin 40                                                        Piperazine 51
+                                     43, 50
+Mycophenolate Mofetil 33, 50                                        Platelets 32, 50
+                                 Oral Rehydration Salts 3
+                                                                    Pneumococcal conjugate
+                                 Oxaliplatin 36
+                                                                       vaccine (PCV) (13 Valent)
+                                 Oxygen 8, 24
+N                                                                      44
+                                 Oxytetracycline hydrochloride
+                                                                    Polyethylene glycol (PEG) 2
+Naloxone hydrochloride 44            39
+                                                                    Polymixin B sulfate 39, 40
+Naltrexone hydrochloride 22      Oxytetracycline Hydrochloride
+                                                                    Polymyxin B xiii, 11
+Natamycin 38                         + Hydrocortisone Acetate
+                                                                    Potassium 3, 32, 33, 44, 50
+                                     + Polymixin B sulfate 40
+Neomycin xiii, 10
+                                                                    Potassium chloride 3, 32, 33
+                                 Oxytocin 29
+Neostigmine 24
+                                                                    Potassium Chloride 33
+Nevirapine 14
+                                                                    Potassium ferric hexacyano-
+Nicotinamide 25, 50              P                                     ferrate (II) -2H2O (Prussian
+Nicotine Replacement                                                   blue) 44, 50
+     Therapy 22                  Paclitaxel 36                      Povidone Iodine 39, 43
+Nifedipine 5, 29                 P-aminosalicylate sodium 13        Pralidoxime chloride 44
+Nilotinib 36                     Pancuronium Bromide 51             Praziquantel 17
+Nitrofurantoin xiii, 11          Pantoprazole 1                     Prednisolone 8, 24, 26, 27,
+Nitroglycerine 6                 Paracetamol 18, 21                    37, 39
+Nitrous oxide 23                 Paromomycin 16, 40                 Prednisone 19
+Nivolumab 33, 50                 Paromomycin sulfate 16             Pretomanid 13, 50
+Norepinephrine 4, 6              Penicillamine 25, 44, 50           Primaquine phosphate 16
+Norethindrone 28                 Pentamidine 16, 17                 Procainamide 5, 50
+Norethisterone enantate 28       Pentavalent (Diphtheria,           Procaine-benzylpenicillin xiii,
+Norfloxacin xiii, 11                 Pertusis, Tetanus,                9, 50
+Normal human                         Haemophilus influenzae B,      Procarbazine 36
+     immunoglobulin 31               and Hepatitis B) Vaccine
+                                     43
+
+
+
+
+56          Document No. EFDA/GDL/067             Version No. 007
+                                                                   Ethiopian Essential Medicines List
+
+
+
+Promethazine Hydrochloride        S                                    Sumatriptan 21
+    51                                                                 Sun screen 42
+Proparacaine 39                   Sacubitril + Valsartan 4, 51         Suramin sodium 16
+Propofol 23                       Salbenazine 51                       Suxamethonium chloride 24
+Proporanolol 27                   Salbutamol 8
+
+Propranolol 1, 5, 21, 41          Salicylic acid 41, 42
+                                  Saline spray 40                      T
+PropylThiouracil 27
+Protamine sulfate 31, 44          Sertraline hydrocloride 51
+                                                                       Tacrolimus 34, 41
+Pyrazinamide 12                   Sevelamer 33
+                                                                       Tamoxifen 37
+Pyridoxine Hydrochloride 25       Sevelamir 51
+                                                                       Tamsulosin 37
+Pyrimethamine 17                  Sevoflurane 23, 51
+                                                                       Tenofovir 14, 15, 50, 51
+                                  Short acting insulin 28, 51
+                                                                       Terbinafine hydrochloride
+                                  Sildenafil citrate 7
+Q                                                                          14, 41
+                                  Silver diamine fluoride 40, 51
+                                                                       Tetanus Toxoid 44
+                                  Silver nitrate 40
+Quinine hydrochloride 16                                               Tetracaine Hydrochloride 39
+                                  Silver sulfadiazine 41
+                                                                       Tetracycline 38, 41
+                                  Simethicone 1, 50, 51
+                                                                       Thalidomide 34
+R                                 Snake Venom Antiserum
+                                                                       Thiamine Hydrochloride 25
+                                      Polyvalent 44
+                                                                       Thiopental sodium 23
+Rabies Vaccine (Human             Sodium 1, 3, 16, 22, 27, 32, 33,
+    Diploid Cell) 44                                                   Timolol Maleate* 38
+                                      39, 45, 50, 51
+Raltegravir 15                                                         Tinidazole 16
+                                  Sodium alginate 1
+Ranitidine 51                                                          Tiotropium 8
+                                  Sodium Bicarbonate 33, 45
+Ranolazine 6, 50                                                       Tobramycin 38
+                                  Sodium chloride 3, 32, 33
+Rasburicase 37, 51                                                     Tramadol hydrochloride 18
+                                  Sodium nitrite 45
+Ready to use therapeutic                                               Tranexamic acid 29, 31
+                                  Sodium stibogluconate 16
+    foods (RUTF) 45, 51                                                Trastuzumab 36
+                                  Sodium thiosulfate 45, 51
+Red blood cells 32, 51                                                 Triamcinolone acetonide 24,
+                                  Sodium Valproate 22
+ReSoMal 3, 32                                                              25, 27, 40
+                                  Sofosbuvir + Daclatasvir 15
+ReSoMal (Rehydration                                                   Triamcinolone Acetonide 41
+                                  Sofosbuvir + Ledipasvir 15
+    Solution for Malnutrition)                                         Triamcinolone hexacetonide
+                                  Sofosbuvir + Velpatasvir 15
+    3                                                                      25, 51
+                                  Spironolactone 4, 6
+Retinoic acid 42                                                       Trichloroacetic acid 42, 51
+                                  Streptokinase 7
+Rifabutin 12                                                           Triclabendazole 17, 51
+                                  Streptomycin 13
+Rifampicin 12, 13                                                      Trihexyphenidyl (benzhexol)
+                                  Succinylcholine 24
+Rifapentine 12, 51                                                         21
+                                  Sulfadiazine + Folinic Acid 17
+Risperidone 22                                                         Trisodium citrate dehydrate
+                                  Sulfamethoxazole +
+                                                                           32
+Ritonavir 14, 15, 51
+                                      Trimethoprim 17
+                                                                       Tropicamide 45, 51
+Rituximab 36
+                                  Sulfasalazine 4, 25
+                                                                       Tropicamide + Phenylephrine
+Rivaroxaban 31
+                                  Sulfur 41
+                                                                           45, 51
+Rotavirus Vaccine 44
+                                  Sulphamethoxazole +
+                                      Trimethoprim xiii, 11
+
+                                 Document No. EFDA/GDL/067                 Version No. 007           57
+Ethiopian Essential Medicines List
+
+
+
+
+U                                X
+
+
+Urea 42                          Xylometazoline 40
+
+
+
+V                                Y
+
+
+Valproic acid 20                 Yellow Fever Vaccine 44, 51
+Valsartan 4, 51
+Vancomycin xiii, 11
+                                 Z
+Vecuronium bromide 24
+Verapamil 5, 6
+                                 Zidovudine 14, 15
+Vinblastine 36
+                                 Zinc Oxide 42
+Vincristine 36
+                                 Zinc sulfate 3, 26
+Vinorelbine 36
+                                 Zoledronic acid 37
+Vitamin A 25, 26
+Vitamin B1 + B6 + B12 26
+Vitamin B2 26, 51
+Voriconazole 14
+
+
+
+W
+
+
+Warfarin 31
+Water for Injection 45
+Whole blood 32, 51
+
+
+
+
+58         Document No. EFDA/GDL/067             Version No. 007
+Note
+Note
+Design + Print | Mado Communication | JORU00630 | + 251912615248 | operationsatmado@gmail.com | 2024
+

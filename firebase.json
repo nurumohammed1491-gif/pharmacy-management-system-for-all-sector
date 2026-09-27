@@ -4,7 +4,23 @@
     "ignore": [
       "firebase.json",
       "**/.*",
-      "**/node_modules/**"
-    ]
+      "**/node_modules/**",
+      "pharmacy-android/**",
+      "functions/**",
+      "*.sh",
+      "*.bin",
+      "*.exe",
+      "*.apk",
+      "*.aab",
+      "*.keystore",
+      "*.jks"
+    ],
+    "site": "pharmacy-management-syst-7f274"
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "functions": {
+    "source": "functions"
   }
 }

@@ -1,0 +1,72 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return signedIn()
+        && get(
+          /databases/$(database)/documents/users/$(request.auth.uid)
+        ).data.role == "Admin";
+    }
+
+    match /users/{uid} {
+      allow read: if signedIn()
+        && (request.auth.uid == uid || isAdmin());
+
+      allow create: if signedIn()
+        && request.auth.uid == uid
+        && request.resource.data.role == "pharmacist";
+
+      allow update, delete: if isAdmin();
+    }
+
+    match /binCard/{docId} {
+      allow read, write: if signedIn();
+    }
+
+    match /dispensing/{docId} {
+      allow read, write: if signedIn();
+    }
+
+    match /expiredMedicines/{docId} {
+      allow read, write: if signedIn();
+    }
+
+    match /inventory/{docId} {
+      allow read, write: if signedIn();
+    }
+
+    match /medicines/{docId} {
+      allow read, write: if signedIn();
+    }
+
+    match /orders/{docId} {
+      allow read, write: if signedIn();
+    }
+
+    match /patients/{docId} {
+      allow read, write: if signedIn();
+    }
+
+    match /purchases/{docId} {
+      allow read, write: if signedIn();
+    }
+
+    match /stockAdjustments/{docId} {
+      allow read, write: if signedIn();
+    }
+
+    match /stockIssues/{docId} {
+      allow read, write: if signedIn();
+    }
+
+    match /suppliers/{docId} {
+      allow read, write: if signedIn();
+    }
+  }
+}

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data & Sync</title>
+  <link rel="stylesheet" href="style.css?v=16">
+  <style>
+    .sync-page {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    .sync-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .sync-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .sync-card {
+      padding: 20px;
+      border-radius: 12px;
+      background: var(--card-bg, #fff);
+      box-shadow: 0 2px 8px rgba(0,0,0,.12);
+      text-align: center;
+    }
+
+    .sync-card h3 {
+      margin: 0 0 10px;
+    }
+
+    .sync-count {
+      font-size: 30px;
+      font-weight: bold;
+    }
+
+    .sync-status {
+      padding: 16px;
+      border-radius: 10px;
+      margin: 15px 0;
+      background: #eee;
+    }
+
+    .online {
+      background: #dff5e3;
+      color: #176b2c;
+    }
+
+    .offline {
+      background: #fde2e2;
+      color: #9b1c1c;
+    }
+
+    button {
+      padding: 11px 18px;
+      border: 0;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    #syncNowBtn {
+      background: #1976d2;
+      color: white;
+    }
+
+    #backBtn {
+      background: #666;
+      color: white;
+    }
+
+    #syncMessage {
+      margin-top: 12px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="sync-page">
+
+  <div class="sync-header">
+    <h1>🔄 Data & Sync</h1>
+    <div>
+      <button id="syncNowBtn">🔄 Sync Now</button>
+      <button id="backBtn">← Back</button>
+    </div>
+  </div>
+
+  <div id="connectionStatus" class="sync-status">
+    Checking connection...
+  </div>
+
+  <div class="sync-grid">
+
+    <div class="sync-card">
+      <h3>💊 Medicines</h3>
+      <div id="medicineCount" class="sync-count">0</div>
+    </div>
+
+    <div class="sync-card">
+      <h3>📦 Inventory</h3>
+      <div id="inventoryCount" class="sync-count">0</div>
+    </div>
+
+    <div class="sync-card">
+      <h3>👥 Patients</h3>
+      <div id="patientCount" class="sync-count">0</div>
+    </div>
+
+    <div class="sync-card">
+      <h3>💉 Dispensing</h3>
+      <div id="dispensingCount" class="sync-count">0</div>
+    </div>
+
+  </div>
+
+  <div class="sync-status">
+    <strong>Last Sync:</strong>
+    <span id="lastSync">Not synced yet</span>
+    <div id="syncMessage"></div>
+  </div>
+
+</div>
+
+<script type="module" src="data-sync.js?v=1"></script>
+
+</body>
+</html>

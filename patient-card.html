@@ -1,32 +1,164 @@
 <!DOCTYPE html>
-<html lang="am">
-
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Patient Card</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient Card</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 15px;
+    }
+    input {
+      padding: 8px;
+      width: 100%;
+      max-width: 300px;
+      margin-top: 5px;
+    }
+    button {
+      padding: 8px 15px;
+      background: #0076a8;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 8px;
+      text-align: left;
+    }
+    #patientSummary {
+      border: 1px solid #0076a8;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 6px;
+      background: #f9f9f9;
+    }
+
+    /* ========================= PRINT SETTINGS ========================== */
+    @media print {
+      body {
+        margin: 10px;
+        background: white;
+      }
+      #patientSearch,
+      label[for="patientSearch"],
+      .no-print,
+      button {
+        display: none !important;
+      }
+      h2 {
+        margin-top: 15px;
+        font-size: 16pt;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      th, td {
+        border: 1px solid #000;
+        padding: 6px;
+        font-size: 10pt;
+      }
+      #patientSummary {
+        border: 1px solid #000;
+        padding: 10px;
+        margin-bottom: 20px;
+        background: transparent;
+        page-break-inside: avoid;
+      }
+      #patientCardBody {
+        display: none;
+      }
+      body.patient-selected #patientCardBody {
+        display: table-row-group;
+      }
+      body.patient-selected #patientCardBody tr:not(.selected-patient) {
+        display: none;
+      }
+      #dispensingHistoryBody {
+        display: table-row-group;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<h1>Patient Card</h1>
+  <div class="no-print" style="margin-bottom: 15px;">
+    <a href="dashboard.html" style="text-decoration: none; color: #0076a8; font-weight: bold;">← ወደ Dashboard ተመለስ</a>
+  </div>
 
-<table border="1">
+  <h2>Patient Card</h2>
+  
+  <!-- PATIENT SEARCH -->
+  <div class="no-print">
+    <label for="patientSearch">Search Patient</label><br>
+    <input type="text" id="patientSearch" placeholder="Patient ID / Card Number / Name" autocomplete="off">
+  </div>
+  <br>
 
-<tr>
-<th>Patient ID</th>
-<th>Patient Name</th>
-<th>Phone</th>
-<th>Service</th>
-<th>Date</th>
-</tr>
+  <!-- PATIENT TABLE -->
+  <table border="1">
+    <thead>
+      <tr>
+        <th>Patient ID</th>
+        <th>Patient Name</th>
+        <th>Service</th>
+        <th>Phone</th>
+        <th>Date</th>
+      </tr>
+    </thead>
+    <tbody id="patientCardBody">
+    </tbody>
+  </table>
 
-<tbody id="patientCardTable">
-</tbody>
+  <!-- PATIENT SUMMARY -->
+  <h2>Patient Summary</h2>
 
-</table>
+  <div id="patientSummary">
+    <p><strong>Patient ID:</strong> <span id="summaryPatientId">-</span></p>
+    <p><strong>Card Number:</strong> <span id="summaryCardNumber">-</span></p>
+    <p><strong>Patient Name:</strong> <span id="summaryPatientName">-</span></p>
+    <p><strong>Phone:</strong> <span id="summaryPhone">-</span></p>
+    <p><strong>Total Medicines:</strong> <span id="summaryTotalMedicines">0</span></p>
+    <p><strong>Total Quantity Dispensed:</strong> <span id="summaryTotalQuantity">0</span></p>
+    <p><strong>Last Dispensing Date:</strong> <span id="summaryLastDate">-</span></p>
+  </div>
 
-<script type="module" src="patient-card.js"></script>
+  <!-- PRINT BUTTON -->
+  <div class="no-print">
+    <button type="button" onclick="window.print()">🖨️ Print Patient Card</button>
+  </div>
+  <br>
 
+  <!-- DISPENSING HISTORY -->
+  <h2>Dispensing History</h2>
+
+  <table border="1">
+    <thead>
+      <tr>
+        <th>Patient ID</th>
+        <th>Patient Name</th>
+        <th>Service</th>
+        <th>Medicine Name</th>
+        <th>Batch Number</th>
+        <th>Quantity</th>
+        <th>Date</th>
+      </tr>
+    </thead>
+    <tbody id="dispensingHistoryBody">
+    </tbody>
+  </table>
+
+  <!-- JAVASCRIPT -->
+  <script type="module" src="patient-card.js"></script>
 </body>
 </html>

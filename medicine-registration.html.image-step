@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medicine Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Medicine Registration</h1>
+
+    <form id="medicineForm">
+
+        <label for="medicineName">Medicine Name:</label>
+        <input
+            type="text"
+            id="medicineName"
+            list="healthCenterMedicines"
+            placeholder="Search / Select medicine"
+            autocomplete="off"
+            required
+        >
+
+        <datalist id="healthCenterMedicines"></datalist>
+
+        <label for="batchNumber">Batch Number:</label>
+        <input
+            type="text"
+            id="batchNumber"
+            placeholder="Enter batch number"
+            required
+        >
+
+        <label for="quantity">Quantity:</label>
+        <input
+            type="number"
+            id="quantity"
+            placeholder="Enter quantity"
+            min="1"
+            required
+        >
+
+        <label for="dosageForm">Dosage Form:</label>
+        <select id="dosageForm" required>
+            <option value="">-- Select Dosage Form --</option>
+        </select>
+
+        <label for="strength">Strength:</label>
+        <select id="strength" required>
+            <option value="">-- Select Strength --</option>
+        </select>
+
+        <label for="unit">Unit:</label>
+        <input
+            type="text"
+            id="unit"
+            placeholder="e.g. Tab, Cap, Vial, Amp"
+            required
+        >
+
+        <label for="expiryDate">Expiry Date:</label>
+        <input
+            type="date"
+            id="expiryDate"
+            required
+        >
+
+        <button type="submit">Save Medicine</button>
+
+    </form>
+
+    <div style="text-align: center; margin-top: 15px;">
+
+        <a
+            href="medicine-list.html"
+            style="display: inline-block; width: auto; padding: 10px 20px; margin-right: 10px;"
+        >
+            View Medicine List
+        </a>
+
+        <a
+            href="dashboard.html"
+            style="display: inline-block; width: auto; padding: 10px 20px;"
+        >
+            Dashboard
+        </a>
+
+    </div>
+
+    <script>
+let dosageData = {};
+
+const medicineInput = document.getElementById("medicineName");
+const dosageForm = document.getElementById("dosageForm");
+const strength = document.getElementById("strength");
+const unit = document.getElementById("unit");
+
+async function loadMedicineData() {
+  try {
+    const response = await fetch("./health-center-medicine-data.json?v=1");
+    if (!response.ok) throw new Error("HTTP " + response.status);
+
+    dosageData = await response.json();
+
+    const datalist = document.getElementById("healthCenterMedicines");
+    datalist.innerHTML = "";
+
+    Object.keys(dosageData).forEach(name => {
+      const option = document.createElement("option");
+      option.value = name;
+      datalist.appendChild(option);
+    });
+
+    console.log("Medicine data loaded:", Object.keys(dosageData).length);
+  } catch (error) {
+    console.error("Medicine data loading failed:", error);
+  }
+}
+
+function normalizeName(value) {
+  return String(value || "")
+    .trim()
+    .replace(/\s+/g, " ")
+    .toLowerCase();
+}
+
+function findMedicineName(value) {
+  const target = normalizeName(value);
+
+  return Object.keys(dosageData).find(
+    name => normalizeName(name) === target
+  ) || "";
+}
+
+function updateDosageForms() {
+  const selectedName = findMedicineName(medicineInput.value);
+
+  dosageForm.innerHTML =
+    '<option value="">-- Select Dosage Form --</option>';
+
+  strength.innerHTML =
+    '<option value="">-- Select Strength --</option>';
+
+  if (!selectedName) return;
+
+  medicineInput.value = selectedName;
+
+  const forms = dosageData[selectedName] || {};
+  const formNames = Object.keys(forms);
+
+  formNames.forEach(form => {
+    const option = document.createElement("option");
+    option.value = form;
+    option.textContent = form;
+    dosageForm.appendChild(option);
+  });
+
+  if (formNames.length === 1) {
+    dosageForm.value = formNames[0];
+    updateStrengths();
+  }
+}
+
+function updateStrengths() {
+  const name = findMedicineName(medicineInput.value);
+  const form = dosageForm.value;
+
+  strength.innerHTML =
+    '<option value="">-- Select Strength --</option>';
+
+  if (!name || !form) return;
+
+  const strengths = dosageData[name][form] || [];
+
+  strengths.forEach(value => {
+    const option = document.createElement("option");
+    option.value = value;
+    option.textContent = value;
+    strength.appendChild(option);
+  });
+
+  if (strengths.length === 1) {
+    strength.value = strengths[0];
+  }
+
+  if (unit) {
+    unit.value = form;
+  }
+}
+
+medicineInput.addEventListener("input", updateDosageForms);
+medicineInput.addEventListener("change", updateDosageForms);
+medicineInput.addEventListener("blur", updateDosageForms);
+
+dosageForm.addEventListener("change", updateStrengths);
+
+loadMedicineData();
+</script>
+
+<script type="module" src="medicine.js?v=20260907"></script>
+
+</body>
+</html>

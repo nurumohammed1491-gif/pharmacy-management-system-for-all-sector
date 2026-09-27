@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Issue / Outflow</title>
+
+<link rel="stylesheet" href="style.css?v=issue20260913b">
+
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+
+<style>
+body{
+  background:#f5f7fa;
+}
+
+.issue-container{
+  max-width:1200px;
+  margin:20px auto;
+  padding:15px;
+}
+
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-bottom:20px;
+}
+
+.header-actions,
+.action-row,
+.tabs{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+}
+
+.header a,
+.action-btn{
+  padding:10px 15px;
+  color:white;
+  text-decoration:none;
+  border-radius:6px;
+  border:0;
+  cursor:pointer;
+}
+
+.home-btn{background:#555;}
+.inventory-btn{background:#1976d2;}
+.bin-btn{background:#388e3c;}
+
+.tabs{
+  background:white;
+  padding:8px;
+  border-radius:10px;
+  margin-bottom:20px;
+  box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.tab-btn{
+  flex:1;
+  min-width:130px;
+  padding:12px 15px;
+  border:0;
+  border-radius:7px;
+  cursor:pointer;
+  background:#eeeeee;
+  font-weight:bold;
+}
+
+.tab-btn.active{
+  background:#1976d2;
+  color:white;
+}
+
+.section{
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  margin-bottom:20px;
+  box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.section.hidden{
+  display:none;
+}
+
+.form-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:15px;
+}
+
+label{
+  display:block;
+  font-weight:bold;
+  margin-bottom:6px;
+}
+
+input,
+select,
+textarea{
+  width:100%;
+  padding:10px;
+  box-sizing:border-box;
+}
+
+button{
+  cursor:pointer;
+  padding:9px 14px;
+  border-radius:5px;
+  border:1px solid #ccc;
+}
+
+.primary{
+  background:#1976d2;
+  color:white;
+  border:0;
+}
+
+.success{
+  background:#2e7d32;
+  color:white;
+  border:0;
+}
+
+.warning{
+  background:#f57c00;
+  color:white;
+  border:0;
+}
+
+.danger{
+  background:#d32f2f;
+  color:white;
+  border:0;
+}
+
+.secondary{
+  background:#555;
+  color:white;
+  border:0;
+}
+
+.message{
+  display:none;
+  padding:12px;
+  margin-bottom:15px;
+  border-radius:6px;
+  font-weight:bold;
+  white-space:pre-line;
+}
+
+.summary-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:15px;
+}
+
+.summary-card{
+  padding:15px;
+  background:#f5f5f5;
+  border-radius:8px;
+}
+
+.summary-number{
+  font-size:25px;
+  margin-top:5px;
+}
+
+.table-wrap{
+  overflow-x:auto;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+  min-width:950px;
+}
+
+th,
+td{
+  border:1px solid #ddd;
+  padding:9px;
+  text-align:left;
+}
+
+th{
+  background:#eeeeee;
+}
+
+.status{
+  display:inline-block;
+  padding:5px 8px;
+  border-radius:5px;
+  font-weight:bold;
+}
+
+.status-pending{
+  background:#fff3cd;
+  color:#856404;
+}
+
+.status-picked{
+  background:#d1ecf1;
+  color:#0c5460;
+}
+
+.status-issued{
+  background:#d4edda;
+  color:#155724;
+}
+
+.empty{
+  text-align:center;
+  padding:25px;
+}
+
+.small{
+  font-size:13px;
+  color:#666;
+}
+
+@media print{
+  body{
+    background:white;
+  }
+
+  form,
+  .tabs,
+  .header-actions,
+  .action-row,
+  #issueMessage,
+  input[type="search"],
+  a,
+  button{
+    display:none !important;
+  }
+
+  .section{
+    box-shadow:none !important;
+  }
+
+  .section.hidden{
+    display:none !important;
+  }
+
+  #issueHistorySection{
+    display:block !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="issue-container">
+
+  <div class="header">
+    <h1>📦 Issue / Outflow</h1>
+
+    <div class="header-actions">
+      <a href="index.html" class="home-btn">🏠 Home</a>
+      <a href="inventory.html" class="inventory-btn">📦 Inventory</a>
+      <a href="bin-card.html" class="bin-btn">📋 Bin Card</a>
+    </div>
+  </div>
+
+  <div id="issueMessage" class="message"></div>
+
+  <!-- TABS -->
+  <div class="tabs">
+    <button class="tab-btn active" data-tab="orderSection">📝 Order</button>
+    <button class="tab-btn" data-tab="pickListSection">📋 Pick List</button>
+    <button class="tab-btn" data-tab="issueSection">➖ Issue</button>
+    <button class="tab-btn" data-tab="issueHistorySection">📜 Issue History</button>
+  </div>
+
+  <!-- ================= ORDER ================= -->
+  <section id="orderSection" class="section">
+
+    <h2>📝 Medicine Order</h2>
+
+    <p class="small">
+      የሚወጣውን መድኃኒት እና መጠን እዚህ ያስመዝግቡ።
+    </p>
+
+    <form id="orderForm">
+
+      <div class="form-grid">
+
+        <div>
+          <label>Medicine / Batch</label>
+          <select id="orderInventoryId" required>
+            <option value="">Medicine / Batch ይምረጡ...</option>
+          </select>
+
+          <small id="orderAvailableStock" class="small">
+            Available Stock: -
+          </small>
+        </div>
+
+        <div>
+          <label>Order Quantity</label>
+          <input
+            id="orderQuantity"
+            type="number"
+            min="1"
+            step="1"
+            required
+          >
+        </div>
+
+        <div>
+          <label>Requested By / Department</label>
+          <select id="orderDepartment" required>
+            <option value="">Department / Ward ይምረጡ...</option>
+            <option value="OPD">OPD</option>
+            <option value="MCH">MCH</option>
+            <option value="ART">ART</option>
+            <option value="TB">TB</option>
+            <option value="Laboratory">Laboratory</option>
+            <option value="Emergency">Emergency</option>
+            <option value="Inpatient Ward">Inpatient Ward</option>
+            <option value="Outpatient Department">Outpatient Department</option>
+            <option value="Injection Room">Injection Room</option>
+            <option value="Dressing Room">Dressing Room</option>
+            <option value="Delivery Room">Delivery Room</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div id="orderOtherDepartmentBox" style="display:none;">
+          <label>Other Department / Ward</label>
+          <input
+            id="orderOtherDepartment"
+            type="text"
+            placeholder="Department / Ward name"
+          >
+        </div>
+
+        <div>
+          <label>Order Date</label>
+          <input id="orderDate" type="date" required>
+        </div>
+
+        <div>
+          <label>Remark</label>
+          <input
+            id="orderRemark"
+            type="text"
+            placeholder="Optional remark"
+          >
+        </div>
+
+      </div>
+
+      <div class="action-row" style="margin-top:20px;">
+        <button type="submit" class="primary">
+          📝 Save Order
+        </button>
+
+        <button type="button" id="clearOrderBtn">
+          Clear
+        </button>
+      </div>
+
+    </form>
+
+    <hr style="margin:25px 0;">
+
+    <h3>📋 Recent Orders</h3>
+
+    <input
+      id="orderSearch"
+      type="search"
+      placeholder="🔎 Search medicine, batch, department..."
+      style="margin-bottom:15px;"
+    >
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Medicine</th>
+            <th>Batch</th>
+            <th>Qty</th>
+            <th>Unit</th>
+            <th>Department</th>
+            <th>Status</th>
+            <th>Reference</th>
+          </tr>
+        </thead>
+
+        <tbody id="orderTableBody">
+          <tr>
+            <td colspan="8" class="empty">Loading...</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </section>
+
+  <!-- ================= PICK LIST ================= -->
+  <section id="pickListSection" class="section hidden">
+
+    <h2>📋 Pick List</h2>
+
+    <p class="small">
+      Pending Order ይምረጡ፣ መድኃኒቱን ከStock ለIssue ያዘጋጁ።
+    </p>
+
+    <div class="summary-grid" style="margin-bottom:20px;">
+
+      <div class="summary-card">
+        <strong>Pending Orders</strong>
+        <div id="pendingOrderCount" class="summary-number">0</div>
+      </div>
+
+      <div class="summary-card">
+        <strong>Picked Orders</strong>
+        <div id="pickedOrderCount" class="summary-number">0</div>
+      </div>
+
+      <div class="summary-card">
+        <strong>Total Ordered Qty</strong>
+        <div id="totalOrderedQty" class="summary-number">0</div>
+      </div>
+
+    </div>
+
+    <input
+      id="pickSearch"
+      type="search"
+      placeholder="🔎 Search pick list..."
+      style="margin-bottom:15px;"
+    >
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Medicine</th>
+            <th>Batch</th>
+            <th>Qty</th>
+            <th>Unit</th>
+            <th>Department</th>
+            <th>Status</th>
+            <th>Reference</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+
+        <tbody id="pickTableBody">
+          <tr>
+            <td colspan="9" class="empty">Loading...</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </section>
+
+  <!-- ================= ISSUE ================= -->
+  <section id="issueSection" class="section hidden">
+
+    <h2>➖ Issue Stock</h2>
+
+    <div
+      id="selectedOrderInfo"
+      style="
+        display:none;
+        padding:12px;
+        margin-bottom:15px;
+        background:#e3f2fd;
+        border-radius:7px;
+      "
+    ></div>
+
+    <form id="issueForm">
+
+      <div class="form-grid">
+
+        <div>
+          <label>Medicine Name</label>
+
+          <select id="issueInventoryId" required>
+            <option value="">Medicine / Batch ይምረጡ...</option>
+          </select>
+        </div>
+
+        <div>
+          <label>Issue Quantity</label>
+
+          <input
+            id="issueQuantity"
+            type="number"
+            min="1"
+            step="1"
+            required
+          >
+
+          <small id="availableStock" class="small">
+            Available Stock: -
+          </small>
+        </div>
+
+        <div>
+          <label>Issued To — Department / Ward</label>
+
+          <select id="issueDepartment" required>
+            <option value="">Department / Ward ይምረጡ...</option>
+            <option value="OPD">OPD</option>
+            <option value="MCH">MCH</option>
+            <option value="ART">ART</option>
+            <option value="TB">TB</option>
+            <option value="Laboratory">Laboratory</option>
+            <option value="Emergency">Emergency</option>
+            <option value="Inpatient Ward">Inpatient Ward</option>
+            <option value="Outpatient Department">Outpatient Department</option>
+            <option value="Injection Room">Injection Room</option>
+            <option value="Dressing Room">Dressing Room</option>
+            <option value="Delivery Room">Delivery Room</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div id="otherDepartmentBox" style="display:none;">
+          <label>Other Department / Ward</label>
+
+          <input
+            id="otherDepartment"
+            type="text"
+            placeholder="Department / Ward name"
+          >
+        </div>
+
+        <div>
+          <label>Date</label>
+
+          <input
+            id="issueDate"
+            type="date"
+            required
+          >
+        </div>
+
+        <div>
+          <label>Remark</label>
+
+          <input
+            id="issueRemark"
+            type="text"
+            placeholder="Optional remark"
+          >
+        </div>
+
+      </div>
+
+      <div class="action-row" style="margin-top:20px;">
+
+        <button
+          id="saveIssueBtn"
+          type="submit"
+          class="danger"
+        >
+          ➖ Issue / Save
+        </button>
+
+        <button
+          id="clearIssueBtn"
+          type="button"
+        >
+          Clear
+        </button>
+
+      </div>
+
+    </form>
+
+    <div class="summary-grid" style="margin-top:25px;">
+
+      <div class="summary-card">
+        <strong>Total Issues</strong>
+        <div id="totalIssues" class="summary-number">0</div>
+      </div>
+
+      <div class="summary-card">
+        <strong>Total Quantity Issued</strong>
+        <div id="totalIssuedQty" class="summary-number">0</div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= ISSUE HISTORY ================= -->
+  <section id="issueHistorySection" class="section hidden">
+
+    <div
+      style="
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        gap:10px;
+        flex-wrap:wrap;
+        margin-bottom:15px;
+      "
+    >
+
+      <h2>📜 Issue History</h2>
+
+      <div class="action-row">
+
+        <button id="exportIssueExcelBtn" class="success">
+          📥 Excel
+        </button>
+
+        <button id="printIssueBtn" class="secondary">
+          🖨️ Print / PDF
+        </button>
+
+      </div>
+
+    </div>
+
+    <input
+      id="issueSearch"
+      type="search"
+      placeholder="🔎 Search medicine, batch, department..."
+      style="margin-bottom:15px;"
+    >
+
+    <div class="table-wrap">
+
+      <table>
+
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Medicine</th>
+            <th>Batch</th>
+            <th>Issued</th>
+            <th>Unit</th>
+            <th>Issued To</th>
+            <th>Balance</th>
+            <th>Remark</th>
+            <th>Reference</th>
+          </tr>
+        </thead>
+
+        <tbody id="issueTableBody">
+
+          <tr>
+            <td colspan="9" class="empty">
+              Loading...
+            </td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+  </section>
+
+</div>
+
+<script type="module" src="issue.js?v=issue20260913b"></script>
+
+</body>
+</html>

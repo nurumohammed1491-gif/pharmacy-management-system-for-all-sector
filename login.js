@@ -1,58 +1,88 @@
-import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
-import { getAuth, signInWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-auth.js";
+import { auth, db } from "./firebase.js";
 
-// 1. የ Firebase Config መረጃዎን እዚህ ይተኩ
-const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT.firebaseapp.com",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_PROJECT.appspot.com",
-  messagingSenderId: "YOUR_SENDER_ID",
-  appId: "YOUR_APP_ID"
-};
+import {
+  signInWithEmailAndPassword
+} from "https://www.gstatic.com/firebasejs/12.1.0/firebase-auth.js";
 
-// 2. Firebase ማስጀመር
-const app = initializeApp(firebaseConfig);
-const auth = getAuth(app);
+import {
+  doc,
+  getDoc,
+  setDoc
+} from "https://www.gstatic.com/firebasejs/12.1.0/firebase-firestore.js";
 
-const loginForm = document.getElementById('loginForm');
-const message = document.getElementById('message');
+const loginForm = document.getElementById("loginForm");
+const message = document.getElementById("message");
 
-// 3. Submit ሲደረግ የሚሰራ ኤቨንት
-loginForm.addEventListener('submit', (e) => {
-  e.preventDefault(); // ገጹ እንዳይደሰስ (Reload እንዳያደርግ) ይከለክላል
+if (loginForm) {
+  loginForm.addEventListener("submit", async (e) => {
+    e.preventDefault();
 
-  const email = document.getElementById('email').value.trim();
-  const password = document.getElementById('password').value;
+    const email = document.getElementById("email").value.trim();
+    const password = document.getElementById("password").value;
 
-  message.style.color = "blue";
-  message.textContent = "በማረጋገጥ ላይ...";
+    if (message) {
+      message.style.color = "blue";
+      message.textContent = "በማረጋገጥ ላይ...";
+    }
 
-  // 4. በ Firebase Login ማድረግ
-  signInWithEmailAndPassword(auth, email, password)
-    .then((userCredential) => {
-      message.style.color = "green";
-      message.textContent = "በስኬት ገብተዋል!";
-      
-      // Login ከተሳካ በኋላ ወደ ሌላ ገጽ እንዲወስደው (ለምሳሌ dashboard.html)
-      setTimeout(() => {
-        window.location.href = "dashboard.html"; 
-      }, 1000);
-    })
-    .catch((error) => {
-      console.error("Error Code:", error.code);
-      console.error("Error Message:", error.message);
-      message.style.color = "red";
-      
-      if (
-        error.code === 'auth/invalid-credential' || 
-        error.code === 'auth/user-not-found' || 
-        error.code === 'auth/wrong-password'
-      ) {
-        message.textContent = "የተሳሳተ ኢሜይል ወይም የይለፍ ቃል አስገብተዋል።";
+    try {
+      const userCredential = await signInWithEmailAndPassword(
+        auth,
+        email,
+        password
+      );
+
+      const user = userCredential.user;
+
+      console.log("LOGIN SUCCESS:", user.uid);
+
+      const userRef = doc(db, "users", user.uid);
+      const userDoc = await getDoc(userRef);
+
+      if (!userDoc.exists()) {
+        await setDoc(userRef, {
+          role: "pharmacist",
+          email: user.email || "",
+          createdAt: new Date().toISOString()
+        });
+
+        console.log("USER DOCUMENT CREATED:", user.uid);
+        localStorage.setItem("userRole", "pharmacist");
       } else {
-        message.textContent = "ስህተት፡ " + error.message;
+        const role = String(userDoc.data().role || "pharmacist").toLowerCase();
+        localStorage.setItem("userRole", role);
+        console.log("USER ROLE:", role);
       }
-    });
-});
 
+      if (message) {
+        message.style.color = "green";
+        message.textContent = "በስኬት ገብተዋል!";
+      }
+
+      setTimeout(() => {
+        window.location.href = "dashboard.html";
+      }, 800);
+
+    } catch (error) {
+      console.error("LOGIN ERROR:", error);
+      console.error("CODE:", error.code);
+      console.error("MESSAGE:", error.message);
+
+      if (message) {
+        message.style.color = "red";
+
+        if (
+          error.code === "auth/invalid-credential" ||
+          error.code === "auth/user-not-found" ||
+          error.code === "auth/wrong-password"
+        ) {
+          message.textContent =
+            "የተሳሳተ ኢሜይል ወይም የይለፍ ቃል አስገብተዋል።";
+        } else {
+          message.textContent =
+            "ስህተት፡ " + error.message;
+        }
+      }
+    }
+  });
+}

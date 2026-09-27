@@ -2,33 +2,118 @@
 <html lang="am">
 <head>
   <meta charset="UTF-8">
-  <title>Medicine Dispensing</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dispense Medicine | Pharmacy Management</title>
+  <link rel="stylesheet" href="print.style.css">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; background: #f4f7f6; padding: 20px; }
+    .container { max-width: 600px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    h2 { color: #0076a8; margin-bottom: 15px; text-align: center; }
+    .form-group { margin-bottom: 15px; }
+    .form-group label { display: block; margin-bottom: 5px; font-weight: bold; }
+    .form-group input, .form-group select { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; }
+    .btn-submit { background: #0076a8; color: white; border: none; padding: 12px; width: 100%; font-size: 16px; border-radius: 4px; cursor: pointer; }
+    .btn-print { background: #2e7d32; color: white; border: none; padding: 10px 15px; border-radius: 4px; cursor: pointer; margin-top: 15px; width: 100%; font-size: 16px; }
+    .receipt-box { display: none; margin-top: 25px; border: 1px dashed #0076a8; padding: 15px; border-radius: 6px; }
+  </style>
 </head>
-
 <body>
 
-<h1>Medicine Dispensing</h1>
+  <div class="container print-container">
+    <div class="no-print">
+      <a href="dashboard.html" style="text-decoration: none; color: #0076a8; font-weight: bold;">← ወደ Dashboard ተመለስ</a>
+      <h2 style="margin-top: 10px;">የመድኃኒት ማደያ ቅጽ (Dispense Form)</h2>
+    </div>
 
-<form id="dispenseForm">
+    <!-- Screen Form -->
+    <form id="dispenseForm" class="no-print">
 
-<label>Patient Name</label>
-<input type="text" id="patientName" required>
+    <div class="form-group">
+        <label for="patientSelect">ታካሚ ይምረጡ</label>
+        <select id="patientSelect" required>
+            <option value="">ታካሚ ይምረጡ...</option>
+        </select>
+    </div>
 
-<label>Medicine Name</label>
-<input type="text" id="medicineName" required><label>Batch Number</label>
-<input type="text" id="medicineBatch">
+    <div
+        id="patientInfo"
+        class="patient-info"
+        style="display:none; margin:10px 0; padding:12px; border-radius:8px;"
+    ></div>
 
-<label>Service Date</label>
-<input type="date" id="serviceDate">
+    <div class="form-group">
+        <label for="medicineSelect">መድኃኒት ምረጥ</label>
+        <select id="medicineSelect" required>
+            <option value="">መድኃኒት ይምረጡ...</option>
+        </select>
+    </div>
 
-<label>Quantity</label>
-<input type="number" id="dispenseQuantity" required>
+    <div class="form-group">
+        <label for="serviceType">Service</label>
+        <select id="serviceType" required>
+            <option value="">Service ይምረጡ...</option>
+            <option value="OPD">OPD</option>
+            <option value="MCH">MCH</option>
+            <option value="ART">ART</option>
+            <option value="TB">TB</option>
+            <option value="Pharmacy">Pharmacy</option>
+        </select>
+    </div>
 
-<button type="submit">Save Dispensing</button>
+    <div class="form-group">
+        <label for="quantity">ብዛት (Quantity)</label>
+        <input
+            type="number"
+            id="quantity"
+            min="1"
+            value="1"
+            required
+        >
+    </div>
+
+    <button type="submit" class="btn-submit">
+        መድኃኒት ስጥ (Dispense)
+    </button>
 
 </form>
 
-<script type="module" src="dispensing.js"></script>
+<!-- Printable Receipt Area -->
+    <div id="receiptBox" class="receipt-box">
+      <div class="print-header">
+        <h2>የፋርማሲ ደረሰኝ (Pharmacy Receipt)</h2>
+        <p id="receiptDate" style="font-size: 12px; color: #555;"></p>
+      </div>
+
+      <p><strong>የታካሚው ስም፦</strong> <span id="rPatientName"></span></p>
+<p><strong>Patient ID፦</strong> <span id="rPatientId"></span></p>
+<p><strong>Card Number፦</strong> <span id="rCardNumber"></span></p>
+<p><strong>Service፦</strong> <span id="rService"></span></p>
+
+      <table class="print-table">
+        <thead>
+          <tr>
+            <th>የመድኃኒት ስም</th>
+            <th>ብዛት</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td id="rMedName">-</td>
+            <td id="rQty">-</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="print-footer">
+        <p>የሰጠው ፋርማሲስት፦ ____________</p>
+        <p>ፊርማ፦ ____________</p>
+      </div>
+
+      <button onclick="window.print()" class="btn-print no-print">🖨️ ደረሰኝ አትም (Print Receipt)</button>
+    </div>
+  </div>
+
+  <script type="module" src="./dispensing.js"></script>
 </body>
 </html>

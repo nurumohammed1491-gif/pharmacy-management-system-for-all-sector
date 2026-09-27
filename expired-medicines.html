@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expired Medicines</title>
+  <link rel="stylesheet" href="style.css?v=expired1">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Expired Medicines</h1>
+    <p>Registration and management of expired medicines</p>
+
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin:15px 0;">
+      <div class="card">
+        <strong>Total Expired Medicines</strong>
+        <h2 id="expiredMedicineCount">0</h2>
+      </div>
+
+      <div class="card">
+        <strong>Total Expired Quantity</strong>
+        <h2 id="expiredQuantity">0</h2>
+      </div>
+
+      <div class="card">
+        <strong>Total Expired Value</strong>
+        <h2 id="expiredValue">0.00</h2>
+      </div>
+    </div>
+
+    <section>
+      <h2>Register Expired Medicine</h2>
+
+      <form id="expiredForm">
+        <input type="hidden" id="expiredId">
+
+        <label>Medicine Name</label>
+        <input id="expiredMedicineName" required>
+
+        <label>Batch No.</label>
+        <input id="expiredBatch" required>
+
+        <label>Expiry Date</label>
+        <input type="date" id="expiredDate" required>
+
+        <label>Quantity</label>
+        <input type="number" id="expiredQty" min="0" step="any" required>
+
+        <label>Unit</label>
+        <input id="expiredUnit" placeholder="tablet, capsule, bottle...">
+
+        <label>Unit Price</label>
+        <input type="number" id="expiredUnitPrice" min="0" step="0.01">
+
+        <label>Total Value</label>
+        <input type="number" id="expiredTotalValue" readonly>
+
+        <label>Remark / Reason</label>
+        <textarea id="expiredRemark" placeholder="Reason for expiry / disposal remark"></textarea>
+
+        <br>
+
+        <button type="submit" id="saveExpiredBtn">Save</button>
+        <button type="button" id="cancelExpiredBtn">Cancel</button>
+      </form>
+    </section>
+
+    <hr>
+
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin:15px 0;">
+      <input
+        id="expiredSearch"
+        placeholder="Search medicine, batch..."
+        style="flex:1;min-width:220px;"
+      >
+
+      <button id="exportExpiredBtn">Export Excel</button>
+      <button id="printExpiredBtn">Print Report</button>
+      <button onclick="location.href='inventory.html'">Inventory</button>
+      <button onclick="location.href='index.html'">Home</button>
+    </div>
+
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr>
+            <th>Medicine Name</th>
+            <th>Batch No.</th>
+            <th>Expiry Date</th>
+            <th>Quantity</th>
+            <th>Unit</th>
+            <th>Unit Price</th>
+   <th>Total Value</th>
+            <th>Remark</th>
+            <th>Registered Date</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+
+        <tbody id="expiredTableBody"></tbody>
+      </table>
+    </div>
+
+    <p id="expiredStatus"></p>
+  </div>
+
+  <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+  <script type="module" src="expired-medicines.js?v=1"></script>
+
+</body>
+</html>

@@ -1,69 +1,155 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-<title>Pharmacy Report</title>
-<button onclick="generatePDF()">Export PDF</button>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Pharmacy Report</title>
+
+  <link rel="stylesheet" href="style.css?v=40002">
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 </head>
 
 <body>
 
-<h1>Pharmacy Report</h1>
+  <h1>Pharmacy Report</h1>
+
+  <div class="no-print">
+
+    <label>
+      Start Date
+    </label>
+
+    <input
+      type="date"
+      id="startDate"
+    >
+
+    <label>
+      End Date
+    </label>
+
+    <input
+      type="date"
+      id="endDate"
+    >
+
+    <button id="filterBtn">
+      Apply Filter
+    </button>
+
+    <button id="exportExcelBtn">📥 Export Excel</button>
+    <button onclick="window.print()">
+      🖨️ Print / PDF
+    </button>
+
+  </div>
 
 
-<h3>Total Medicines</h3>
-<p id="reportMedicines">0</p>
+  <hr>
 
 
-<h3>Total Patients</h3>
-<p id="reportPatients">0</p>
+  <h2>Summary</h2>
 
-<h3>Dispensing History</h3>
+  <p>
+    <strong>Total Medicines:</strong>
+    <span id="reportMedicines">0</span>
+  </p>
 
-<table border="1">
+  <p>
+    <strong>Total Patients:</strong>
+    <span id="reportPatients">0</span>
+  </p>
 
-<thead>
-<tr>
-<th>Patient Name</th>
-<th>Medicine Name</th>
-<th>Batch Number</th>
-<th>Quantity</th>
-<th>Date</th>
-</tr>
-</thead>
+  <p>
+    <strong>Total Stock:</strong>
+    <span id="reportStockTotal">0</span>
+  </p>
 
-<tbody id="reportDispensingList">
+  <p>
+    <strong>Total Dispensing:</strong>
+    <span id="reportDispensing">0</span>
+  </p>
 
-</tbody>
-
-</table>
-
-<h3>Total Dispensing</h3>
-<p id="reportDispensing">0</p>
-
-
-<h3>Expired Medicines</h3>
-<p id="reportExpired">0</p>
-
-
-<h3>Stock Summary</h3>
-
-<table border="1">
-
-<tr>
-<th>Medicine</th>
-<th>Quantity</th>
-</tr>
-
-<tbody id="reportStock">
-
-</tbody>
-
-</table>
+  <p>
+    <strong>Expired Medicines:</strong>
+    <span id="reportExpired">0</span>
+  </p>
+  <p>
+    <strong>Expiring Soon:</strong>
+    <span id="reportExpiringSoon">0</span>
+  </p>
 
 
-<script type="module" src="report.js"></script>
+  <h2>Dispensing History</h2>
+
+  <table border="1">
+
+    <thead>
+
+      <tr>
+
+        <th>Patient ID</th>
+
+        <th>Card Number</th>
+
+        <th>Patient Name</th>
+        <th>Service</th>
+
+        <th>Medicine Name</th>
+
+        <th>Batch Number</th>
+
+        <th>Quantity</th>
+
+        <th>Date</th>
+
+      </tr>
+
+    </thead>
+
+    <tbody id="reportDispensingList">
+
+    </tbody>
+
+  </table>
+
+
+  <h2>Stock Summary</h2>
+
+  <table border="1">
+
+    <thead>
+
+      <tr>
+
+        <th>Medicine</th>
+
+        <th>Batch Number</th>
+
+        <th>Quantity</th>
+
+        <th>Unit</th>
+
+        <th>Expiry Date</th>
+        <th>Status</th>
+
+      </tr>
+
+    </thead>
+
+    <tbody id="reportStock">
+
+    </tbody>
+
+  </table>
+
+
+  <script
+    type="module"
+    src="report.js?v=60001"
+  ></script>
 
 </body>
 

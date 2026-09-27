@@ -44,9 +44,6 @@ function displayMedicines() {
     let expiryDate = new Date(medicine.expiry);
     let today = new Date();
     let days = Math.ceil((expiryDate - today) / (1000 * 60 * 60 * 24));
-    if (days <= 30) {
-      alert("Warning: " + medicine.name + " expiry is near!");
-    }
 
     // Status Cell (Low Stock check)
     let statusCell = row.insertCell(4);
@@ -164,25 +161,8 @@ if (dispensingForm) {
 }
 
 // --- 6. User Login & Logout ---
-let loginForm = document.getElementById("loginForm");
-if (loginForm) {
-  loginForm.addEventListener("submit", function (event) {
-    event.preventDefault();
-
-    let username = document.getElementById("username").value;
-    let password = document.getElementById("password").value;
-    let role = document.getElementById("role").value;
-
-    localStorage.setItem("userRole", role);
-
-    if (username === "admin" && password === "1234") {
-      alert("Login successful!");
-      window.location.href = "index.html";
-    } else {
-      alert("Wrong username or password!");
-    }
-  });
-}
+// Firebase Authentication is handled by login.js.
+// The old hard-coded admin/1234 login has been removed.
 
 function logout() {
   localStorage.removeItem("userRole");

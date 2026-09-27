@@ -1,55 +1,187 @@
 <!DOCTYPE html>
-<html>
+<html lang="am">
+
 <head>
-  <title>Patient List</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Patient List - Pharmacy Management</title>
+
+  <link rel="stylesheet" href="style.css?v=18">
+
+  <style>
+    .patient-summary {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin: 20px 0;
+    }
+
+    .summary-card {
+      min-width: 150px;
+      padding: 15px;
+      border-radius: 10px;
+      text-align: center;
+      background: #f4f4f4;
+      border: 1px solid #ddd;
+    }
+
+    .summary-card strong {
+      display: block;
+      font-size: 24px;
+      margin-top: 5px;
+    }
+
+    .section-title {
+      margin-top: 30px;
+      padding: 12px;
+      background: #f1f1f1;
+      border-radius: 8px;
+    }
+
+    .chronic-table-wrapper {
+      overflow-x: auto;
+    }
+
+    .chronic-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .chronic-table th,
+    .chronic-table td {
+      padding: 8px;
+      border: 1px solid #ddd;
+    }
+
+    .chronic-badge {
+      display: inline-block;
+      padding: 4px 8px;
+      border-radius: 5px;
+      background: #eee;
+    }
+  </style>
 </head>
 
 <body>
 
-<h1>Patient List</h1>
+  <h1>Patient List</h1>
 
-<table border="1">
-  <thead>
-    <tr>
-      <th>Patient Name</th>
-      <th>Phone</th>
-      <th>Patient ID</th>
-      <th>Service Type</th>
-    </tr>
-  </thead>
+  <div style="text-align:center; margin-bottom:20px;">
+    <a href="patient-registration.html">+ Add New Patient</a>
+    &nbsp;&nbsp;
+    <a href="dashboard.html">Dashboard</a>
+  </div>
 
-  <tbody id="patientTable">
-  </tbody>
-</table>
+  <!-- SUMMARY -->
 
-<br>
+  <div class="patient-summary">
 
-<a href="patient-registration.html">Add New Patient</a><br>
-<a href="index.html">Back to Home</a>
+    <div class="summary-card">
+      Total Patients
+      <strong id="totalPatients">0</strong>
+    </div>
 
-<script type="module">
-import { db } from "./firebase.js";
-import { collection, getDocs } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+    <div class="summary-card">
+      Chronic Disease Patients
+      <strong id="totalChronicPatients">0</strong>
+    </div>
 
-const table = document.getElementById("patientTable");
+  </div>
 
-const querySnapshot = await getDocs(collection(db, "patients"));
+  <!-- SEARCH -->
 
-querySnapshot.forEach((doc) => {
-  const patient = doc.data();
+  <div style="text-align:center; margin-bottom:20px;">
 
-  table.innerHTML += `
-    <tr>
-      <td>${patient.name}</td>
-      <td>${patient.phone}</td>
-      <td>${patient.cardNumber}</td>
-      <td>Patient Service</td>
-    </tr>
-  `;
-});
-</script>
+    <input
+      type="text"
+      id="patientSearch"
+      placeholder="Search patient name, phone or ID..."
+      style="padding:10px; width:90%; max-width:400px;"
+    >
+
+  </div>
+
+  <!-- ALL PATIENTS -->
+
+  <h2 class="section-title">
+    All Patients
+  </h2>
+
+  <div style="overflow-x:auto;">
+
+    <table>
+
+      <thead>
+
+        <tr>
+          <th>Patient Name</th>
+          <th>Phone</th>
+          <th>Patient ID</th>
+          <th>Card Number</th>
+          <th>Service Type</th>
+          <th>Chronic Disease</th>
+          <th>Appointment Date</th>
+          <th>Registration Date</th>
+          <th>Action</th>
+        </tr>
+
+      </thead>
+
+      <tbody id="patientTable">
+
+        <tr>
+          <td colspan="9">
+            Loading patients...
+          </td>
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+  <!-- CHRONIC DISEASE PATIENTS -->
+
+  <h2 class="section-title">
+    Chronic Disease Patients
+  </h2>
+
+  <div class="chronic-table-wrapper">
+
+    <table class="chronic-table">
+
+      <thead>
+
+        <tr>
+          <th>Patient Name</th>
+          <th>Patient ID</th>
+          <th>Card Number</th>
+          <th>Chronic Disease</th>
+          <th>Phone</th>
+          <th>Service</th>
+          <th>Date</th>
+        </tr>
+
+      </thead>
+
+      <tbody id="chronicPatientTable">
+
+        <tr>
+          <td colspan="7">
+            No Chronic Disease Patients
+          </td>
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+  <script type="module" src="patient-list.js?v=20260913"></script>
 
 </body>
 </html>
-

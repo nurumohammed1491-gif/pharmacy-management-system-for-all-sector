@@ -1,32 +1,133 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Stock Status</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Stock Status</title>
+
+  <link rel="stylesheet" href="style.css?v=stockstatus1">
+
+  <style>
+    .stock-status-page {
+      max-width: 1200px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    .stock-status-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+
+    .stock-status-header h2 {
+      margin: 0;
+    }
+
+    .stock-table-wrap {
+      overflow-x: auto;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,.08);
+    }
+
+    .stock-status-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 700px;
+    }
+
+    .stock-status-table th,
+    .stock-status-table td {
+      padding: 12px;
+      border-bottom: 1px solid #ddd;
+      text-align: left;
+    }
+
+    .stock-status-table th {
+      background: #1976d2;
+      color: white;
+    }
+
+    .stock-status-table tr:hover {
+      background: #f5f5f5;
+    }
+
+    .low-stock {
+      color: #f57c00;
+      font-weight: bold;
+    }
+
+    .out-stock {
+      color: #c62828;
+      font-weight: bold;
+    }
+
+    .available {
+      color: #2e7d32;
+      font-weight: bold;
+    }
+
+    .back-button {
+      display: inline-block;
+      padding: 9px 14px;
+      background: #607d8b;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+    .back-button:hover {
+      opacity: .9;
+    }
+  </style>
 </head>
 
 <body>
 
-<h2>Medicine Stock Status</h2>
+  <main class="stock-status-page">
 
-<table border="1">
-<thead>
-<tr>
-<th>Name</th>
-<th>Batch</th>
-<th>Quantity</th>
-<th>Status</th>
-</tr>
-</thead>
+    <div class="stock-status-header">
+      <h2>📦 Medicine Stock Status</h2>
 
-<tbody id="stockTable">
+      <a href="index.html" class="back-button">
+        🏠 Home
+      </a>
+    </div>
 
-</tbody>
+    <div class="stock-table-wrap">
 
-</table>
+      <table class="stock-status-table">
 
+        <thead>
+          <tr>
+            <th>Medicine</th>
+            <th>Batch No.</th>
+            <th>Quantity</th>
+            <th>Unit</th>
+            <th>Stock Status</th>
+          </tr>
+        </thead>
 
-<script type="module" src="stock-status.js"></script>
+        <tbody id="stockTable">
+          <tr>
+            <td colspan="5">
+              Loading stock...
+            </td>
+          </tr>
+        </tbody>
+
+      </table>
+
+    </div>
+
+  </main>
+
+  <script type="module" src="stock-status.js?v=20260920-stockfix1"></script>
 
 </body>
 </html>

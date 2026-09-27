@@ -1,0 +1,534 @@
+import { db } from "./firebase.js";
+
+import {
+  collection,
+  getDocs
+} from "https://www.gstatic.com/firebasejs/12.1.0/firebase-firestore.js";
+
+
+const patientTable =
+  document.getElementById("patientCardBody");
+
+const dispensingTable =
+  document.getElementById("dispensingHistoryBody");
+
+const patientSearch =
+  document.getElementById("patientSearch");
+
+
+// =========================
+// SUMMARY ELEMENTS
+// =========================
+
+const summaryPatientId =
+  document.getElementById("summaryPatientId");
+
+const summaryCardNumber =
+  document.getElementById("summaryCardNumber");
+
+const summaryPatientName =
+  document.getElementById("summaryPatientName");
+
+const summaryPhone =
+  document.getElementById("summaryPhone");
+
+const summaryTotalMedicines =
+  document.getElementById("summaryTotalMedicines");
+
+const summaryTotalQuantity =
+  document.getElementById("summaryTotalQuantity");
+
+const summaryLastDate =
+  document.getElementById("summaryLastDate");
+
+
+let patients = [];
+let dispensingRecords = [];
+
+
+// =========================
+// LOAD DATA
+// =========================
+
+async function loadData() {
+
+  try {
+
+    const patientsSnapshot =
+      await getDocs(
+        collection(db, "patients")
+      );
+
+
+    const dispensingSnapshot =
+      await getDocs(
+        collection(db, "dispensing")
+      );
+
+
+    patients = [];
+    dispensingRecords = [];
+
+
+    // =========================
+    // LOAD PATIENTS
+    // =========================
+
+    patientsSnapshot.forEach((doc) => {
+
+      patients.push({
+        id: doc.id,
+        ...doc.data()
+      });
+
+    });
+
+
+    // =========================
+    // LOAD DISPENSING
+    // =========================
+
+    dispensingSnapshot.forEach((doc) => {
+
+      dispensingRecords.push({
+        id: doc.id,
+        ...doc.data()
+      });
+
+    });
+
+
+    displayPatients();
+
+
+  } catch (error) {
+
+    console.error(
+      "Patient Card error:",
+      error
+    );
+
+
+    patientTable.innerHTML = `
+      <tr>
+        <td colspan="5">
+          Error loading data:
+          ${error.message}
+        </td>
+      </tr>
+    `;
+
+  }
+
+}
+
+
+// =========================
+// DISPLAY PATIENTS
+// =========================
+
+function displayPatients(searchValue = "") {
+
+  patientTable.innerHTML = "";
+
+
+  const search =
+    String(searchValue || "")
+      .trim()
+      .toLowerCase();
+
+
+  const filteredPatients =
+    patients.filter((patient) => {
+
+      const patientId =
+        String(
+          patient.patientId || ""
+        )
+          .trim()
+          .toLowerCase();
+
+
+      const cardNumber =
+        String(
+          patient.cardNumber || ""
+        )
+          .trim()
+          .toLowerCase();
+
+
+      const name =
+        String(
+          patient.name ||
+          patient.patientName ||
+          ""
+        )
+          .trim()
+          .toLowerCase();
+
+
+      return (
+        patientId.includes(search) ||
+        cardNumber.includes(search) ||
+        name.includes(search)
+      );
+
+    });
+
+
+  if (filteredPatients.length === 0) {
+
+    patientTable.innerHTML = `
+      <tr>
+        <td colspan="5">
+          No patient found.
+        </td>
+      </tr>
+    `;
+
+    return;
+
+  }
+
+
+  filteredPatients.forEach((patient) => {
+
+    const patientId =
+      patient.patientId ||
+      "-";
+
+
+    const cardNumber =
+      patient.cardNumber ||
+      "-";
+
+
+    const name =
+      patient.name ||
+      patient.patientName ||
+      "-";
+
+
+    const phone =
+      patient.phone ||
+      "-";
+
+
+    const service =
+      patient.service ||
+      "Pharmacy";
+
+
+    const date =
+      patient.date ||
+      patient.appointmentDate ||
+      "-";
+
+
+    const row =
+      document.createElement("tr");
+
+
+    row.innerHTML = `
+
+      <td>${patientId}</td>
+
+      <td>${name}</td>
+
+      <td>${service}</td>
+
+      <td>${phone}</td>
+
+      <td>${date}</td>
+
+    `;
+
+
+    row.style.cursor = "pointer";
+
+
+    // =========================
+    // SHOW PATIENT HISTORY
+    // =========================
+
+    row.addEventListener(
+      "click",
+      () => {
+
+        showPatientHistory(
+          patientId,
+          name,
+          cardNumber,
+          phone
+        );
+
+      }
+    );
+
+
+    patientTable.appendChild(row);
+
+  });
+
+}
+
+
+// =========================
+// PATIENT SEARCH
+// =========================
+
+if (patientSearch) {
+
+  patientSearch.addEventListener(
+    "input",
+    () => {
+
+      displayPatients(
+        patientSearch.value
+      );
+
+    }
+  );
+
+}
+
+
+// =========================
+// SHOW PATIENT HISTORY
+// =========================
+
+function showPatientHistory(
+  patientId,
+  patientName,
+  cardNumber,
+  phone
+) {
+
+  dispensingTable.innerHTML = "";
+
+
+  // =========================
+  // UPDATE PATIENT SUMMARY
+  // =========================
+
+  summaryPatientId.textContent =
+    patientId || "-";
+
+
+  summaryCardNumber.textContent =
+    cardNumber || "-";
+
+
+  summaryPatientName.textContent =
+    patientName || "-";
+
+
+  summaryPhone.textContent =
+    phone || "-";
+
+
+  // =========================
+  // MATCH BY PATIENT ID
+  // =========================
+
+  const history =
+    dispensingRecords.filter(
+      (record) => {
+
+        const recordPatientId =
+          String(
+            record.patientId || ""
+          )
+            .trim()
+            .toLowerCase();
+
+
+        const currentPatientId =
+          String(
+            patientId || ""
+          )
+            .trim()
+            .toLowerCase();
+
+
+        return (
+          recordPatientId ===
+          currentPatientId
+        );
+
+      }
+    );
+
+
+  // =========================
+  // TOTAL QUANTITY
+  // =========================
+
+  const totalQuantity =
+    history.reduce(
+      (total, record) => {
+
+        return (
+          total +
+          (Number(record.quantity) || 0)
+        );
+
+      },
+      0
+    );
+
+
+  // =========================
+  // UNIQUE MEDICINES
+  // =========================
+
+  const medicines =
+    new Set(
+      history.map(
+        (record) =>
+          String(
+            record.medicineName || ""
+          )
+            .trim()
+            .toLowerCase()
+      )
+    );
+
+
+  const totalMedicines =
+    [...medicines].filter(
+      (medicine) => medicine !== ""
+    ).length;
+
+
+  // =========================
+  // LAST DISPENSING DATE
+  // =========================
+
+  let lastDate = "-";
+
+
+  if (history.length > 0) {
+
+    const sortedHistory =
+      [...history].sort(
+        (a, b) =>
+          String(b.date || "")
+            .localeCompare(
+              String(a.date || "")
+            )
+      );
+
+
+    lastDate =
+      sortedHistory[0].date || "-";
+
+  }
+
+
+  summaryTotalMedicines.textContent =
+    totalMedicines;
+
+
+  summaryTotalQuantity.textContent =
+    totalQuantity;
+
+
+  summaryLastDate.textContent =
+    lastDate;
+
+
+  // =========================
+  // NO HISTORY
+  // =========================
+
+  if (history.length === 0) {
+
+    dispensingTable.innerHTML = `
+      <tr>
+
+        <td colspan="6">
+
+          No dispensing history for
+
+          <strong>
+            ${patientName}
+          </strong>
+
+          <br>
+
+          Patient ID:
+
+          <strong>
+            ${patientId}
+          </strong>
+
+          <br>
+
+          Card Number:
+
+          <strong>
+            ${cardNumber}
+          </strong>
+
+        </td>
+
+      </tr>
+    `;
+
+    return;
+
+  }
+
+
+  // =========================
+  // DISPLAY HISTORY
+  // =========================
+
+  history.forEach((record) => {
+
+    const row =
+      document.createElement("tr");
+
+
+    row.innerHTML = `
+
+      <td>
+        ${record.patientId || patientId || "-"}
+      </td>
+
+      <td>
+        ${record.patientName || patientName || "-"}
+      </td>
+
+      <td>
+        ${record.medicineName || "-"}
+      </td>
+
+      <td>
+        ${record.batchNumber || "-"}
+      </td>
+
+      <td>
+        ${record.quantity ?? 0}
+      </td>
+
+      <td>
+        ${record.date || "-"}
+      </td>
+
+    `;
+
+
+    dispensingTable.appendChild(row);
+
+  });
+
+}
+
+
+// =========================
+// START
+// =========================
+
+loadData();

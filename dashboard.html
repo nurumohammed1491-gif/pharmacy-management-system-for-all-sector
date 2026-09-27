@@ -1,78 +1,263 @@
 <!DOCTYPE html>
-<html>
+<html lang="am">
 <head>
-  <title>Pharmacy Dashboard</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pharmacy Dashboard</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7f6;
+  color: #333;
+}
+
+.navbar {
+  background: #ffffff;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.nav-links {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #0076a8;
+  font-weight: bold;
+}
+
+.user-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+#networkStatus {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.btn-logout {
+  background: #d32f2f;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.header-banner {
+  background: #0076a8;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  border-top: 4px solid #0076a8;
+}
+
+.card.yellow {
+  border-top-color: #fbc02d;
+}
+
+.card.green {
+  border-top-color: #388e3c;
+}
+
+.card.red {
+  border-top-color: #d32f2f;
+}
+
+.card-icon {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.card-title {
+  font-size: 14px;
+  color: #555;
+  font-weight: bold;
+}
+
+.card-value {
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 8px;
+  color: #333;
+}
+
+.charts-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+  padding: 0 20px 20px;
+}
+
+.chart-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.chart-title {
+  font-size: 17px;
+  font-weight: bold;
+  color: #0076a8;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.chart-wrapper {
+  position: relative;
+  width: 100%;
+  height: 320px;
+}
+
+.chart-wrapper canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.chart-empty {
+  text-align: center;
+  color: #777;
+  padding: 30px 10px;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 10px;
+  }
+
+  .nav-links {
+    gap: 10px;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+  }
+
+  .grid-container {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .charts-container {
+    padding: 0 12px 12px;
+    grid-template-columns: 1fr;
+  }
+
+  .chart-wrapper {
+    height: 280px;
+  }
+}
+</style>
 </head>
 
 <body>
 
-<h1>Pharmacy Dashboard</h1>
+<div class="navbar">
+  <div class="nav-links">
+    <a href="dashboard.html">🏠 Dashboard</a>
+    <a href="medicine-list.html">💊 Medicines</a>
+    <a href="patient-list.html">👤 Patients</a>
+    <a href="dispensing.html">💉 Dispensing</a>
+    <a href="patient-card.html">📄 Patient Card</a>
+    <a href="report.html">📊 Reports</a>
+  </div>
 
-<h2>Total Medicines</h2>
-<p id="totalMedicines">0</p>
-<h2>Total Stock</h2>
-<p id="totalStock">0</p>
+  <div class="user-section">
+    <span id="networkStatus">🟢 Online</span>
+    <button id="logoutBtn" class="btn-logout">Logout</button>
+  </div>
+</div>
 
-<h2>Total Patients</h2>
-<p id="totalPatients">0</p>
-<h2>Upcoming Appointments</h2>
-<p id="upcomingAppointments">0</p>
-<h2>Low Stock Medicines</h2>
-<p id="lowStock">0</p>
+<div class="header-banner">
+  Pharmacy Dashboard
+</div>
 
-<h2>Expired Medicines</h2>
-<p id="expiredMedicines">0</p>
+<div class="grid-container">
 
-<h2>Total Dispensing</h2>
-<p id="totalDispensing">0</p>
+  <div class="card">
+    <div class="card-icon">💊</div>
+    <div class="card-title">Total Medicines</div>
+    <div class="card-value" id="totalMedicinesCount">0</div>
+  </div>
 
+  <div class="card yellow">
+    <div class="card-icon">⚠️</div>
+    <div class="card-title">Low Stock</div>
+    <div class="card-value" id="lowStockCount">0</div>
+  </div>
 
-<h2>Stock Movement Chart</h2>
+  <div class="card green">
+    <div class="card-icon">📦</div>
+    <div class="card-title">Total Stock</div>
+    <div class="card-value" id="totalStockCount">0</div>
+  </div>
 
-<canvas id="stockChart"></canvas>
+  <div class="card red">
+    <div class="card-icon">❌</div>
+    <div class="card-title">Expired Medicines</div>
+    <div class="card-value" id="expiredCount">0</div>
+  </div>
 
+</div>
 
-<h2>Quick Access</h2>
+<div class="charts-container">
 
-<a href="medicine-registration.html">Add Medicine</a>
-<br>
+  <div class="chart-card">
+    <div class="chart-title">📊 Medicine Stock Quantity</div>
 
-<a href="medicine-list.html">Medicine List</a>
-<br>
+    <div class="chart-wrapper">
+      <canvas id="stockChart"></canvas>
+    </div>
+  </div>
 
-<a href="medicine-search.html">Medicine Search</a>
-<br>
+  <div class="chart-card">
+    <div class="chart-title">📅 Medicine Expiry Status</div>
 
-<a href="patient-registration.html">Patient Registration</a>
-<br>
+    <div class="chart-wrapper">
+      <canvas id="expiryChart"></canvas>
+    </div>
+  </div>
 
-<a href="patient-list.html">Patient List</a>
-<br>
+</div>
 
-<a href="patient-card.html">Patient Card</a>
-<br>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
-<a href="patient-history.html">Patient History</a>
-<br>
-
-<a href="dispensing.html">Medicine Dispensing</a>
-<br>
-
-<a href="dispensing-list.html">Dispensing List</a>
-<br>
-
-<a href="stock-status.html">Stock Status</a>
-<br>
-
-<a href="expiry-alert.html">Expiry Alert</a>
-<br>
-
-<a href="report.html">Report</a>
-
-<br>
-<a href="appointment-reminder.html">Appointment Reminder</a>
-<script type="module" src="dashboard.js"></script>
+<script type="module" src="./dashboard.js?v=chart1"></script>
 
 </body>
 </html>

@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html>
+<html lang="am">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Patient Registration</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=18">
 </head>
-
 <body>
 
   <h1>Patient Registration</h1>
@@ -17,21 +18,58 @@
     <label>Phone Number</label>
     <input type="text" id="phoneNumber">
 
+    <label>Age</label>
+    <input type="number" id="patientAge" min="0" max="150" placeholder="Enter patient's age">
+
+    <label>Kebele</label>
+    <input type="text" id="kebele" placeholder="Enter Kebele">
+
     <label>Patient ID</label>
-    <input type="text" id="patientId" required>
+    <input type="text" id="patientId" required
+      placeholder="Enter institution Patient ID">
+
+    <label>Card Number</label>
+    <input type="text" id="cardNumber" required
+      placeholder="Enter patient's medical card number">
 
     <label>Service Type</label>
-    <input type="text" id="serviceType">
+    <input type="text" id="serviceType" placeholder="OPD / MCH / ART / TB / Pharmacy">
 
     <label>Appointment Date</label>
     <input type="date" id="appointmentDate">
+
+    <hr>
+
+    <h3>Chronic Disease</h3>
+
+    <label style="display:flex; align-items:center; gap:8px;">
+      <input type="checkbox" id="chronicDisease" style="width:auto;">
+      Chronic Disease Patient
+    </label>
+
+    <label>Chronic Disease Name</label>
+    <input
+      type="text"
+      id="chronicDiseaseName"
+      placeholder="Example: Diabetes, Hypertension"
+      disabled
+    >
+
+    <br>
 
     <button type="submit">Save Patient</button>
 
   </form>
 
-  <script src="script.js"></script>
-  <script type="module" src="patient.js"></script>
+  <br>
+
+  <div style="text-align:center;">
+    <a href="patient-list.html">Patient List</a>
+    &nbsp; | &nbsp;
+    <a href="dashboard.html">Dashboard</a>
+  </div>
+
+  <script type="module" src="patient.js?v=4"></script>
 
 </body>
 </html>

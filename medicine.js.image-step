@@ -1,0 +1,662 @@
+console.log("MEDICINE.JS STARTED");
+
+import { db } from "./firebase.js";
+
+import {
+  collection,
+  onSnapshot,
+  addDoc,
+  deleteDoc,
+  updateDoc,
+    doc,
+    serverTimestamp
+} from "https://www.gstatic.com/firebasejs/12.1.0/firebase-firestore.js";
+
+const table = document.getElementById("medicineTableBody");
+const searchInput = document.getElementById("medicineSearch");
+const stockFilter = document.getElementById("stockFilter");
+const addForm = document.getElementById("medicineForm");
+
+let medicinesList = [];
+
+/* =========================
+   EXPIRY STATUS
+========================= */
+
+function getExpiryStatus(expiryDate) {
+  if (!expiryDate) {
+    return {
+      text: "No Expiry",
+      className: "status-good"
+    };
+  }
+
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+
+  const expiry = new Date(expiryDate);
+  expiry.setHours(0, 0, 0, 0);
+
+  if (isNaN(expiry.getTime())) {
+    return {
+      text: "No Expiry",
+      className: "status-good"
+    };
+  }
+
+  const days = Math.ceil(
+    (expiry - today) / (1000 * 60 * 60 * 24)
+  );
+
+  if (days < 0) {
+    return {
+      text: "❌ Expired",
+      className: "status-expired"
+    };
+  }
+
+  if (days <= 90) {
+    return {
+      text: "⚠️ Expiring Soon",
+      className: "status-warning"
+    };
+  }
+
+  return {
+    text: "🟢 Good",
+    className: "status-good"
+  };
+}
+
+
+/* =========================
+   STOCK STATUS
+========================= */
+
+function getStockStatus(quantity) {
+  const qty = Number(quantity) || 0;
+
+  if (qty <= 0) {
+    return {
+      text: "Out of Stock",
+      filter: "out-of-stock",
+      className: "stock-out"
+    };
+  }
+
+  if (qty <= 10) {
+    return {
+      text: "Low Stock",
+      filter: "low-stock",
+      className: "stock-low"
+    };
+  }
+
+  return {
+    text: "Good",
+    filter: "good",
+    className: "stock-good"
+  };
+}
+
+
+/* =========================
+   LOAD MEDICINES
+========================= */
+
+function initMedicineList() {
+
+  onSnapshot(
+    collection(db, "medicines"),
+
+    (snapshot) => {
+
+      medicinesList = [];
+
+      snapshot.forEach((medDoc) => {
+
+        medicinesList.push({
+          id: medDoc.id,
+          ...medDoc.data()
+        });
+
+      });
+
+      displayMedicines(medicinesList);
+
+    },
+
+    (error) => {
+
+      console.error("Medicine loading error:", error);
+
+      if (table) {
+
+        table.innerHTML = `
+          <tr>
+            <td colspan="8"
+                style="color:red; text-align:center; padding:20px;">
+              ❌ የመድኃኒት መረጃ መጫን አልተቻለም
+              <br>
+              <small>${error.message}</small>
+            </td>
+          </tr>
+        `;
+
+      }
+
+    }
+  );
+}
+
+
+/* =========================
+   DISPLAY MEDICINES
+========================= */
+function displayMedicines(list) {
+  if (!table) return;
+
+  table.innerHTML = "";
+
+  if (!list || list.length === 0) {
+    table.innerHTML = `
+      <tr>
+        <td colspan="8" style="text-align:center; padding:25px;">
+          📦 ምንም የተመዘገበ መድኃኒት አልተገኘም።
+        </td>
+      </tr>
+    `;
+    return;
+  }
+
+  list.forEach((med) => {
+    const row = document.createElement("tr");
+
+    const name =
+      med.name ||
+      med.medicineName ||
+      "-";
+
+    const batch =
+      med.batch ||
+      med.batchNumber ||
+      "-";
+
+    const quantity = Number(med.quantity) || 0;
+
+    const unit = med.unit || "-";
+
+    const expiryDate =
+      med.expiryDate ||
+      med.expiry ||
+      "";
+
+    const expiryStatus = getExpiryStatus(expiryDate);
+
+    let quantityHTML = `<span class="quantity-good">${quantity}</span>`;
+
+    if (quantity <= 0) {
+      quantityHTML = `<span class="quantity-out">0</span>`;
+    } else if (quantity <= 10) {
+      quantityHTML = `<span class="quantity-low">${quantity}</span>`;
+    }
+
+    const expiryHTML = expiryDate || "-";
+
+    row.innerHTML = `
+      <td class="medicine-name-cell">
+        <strong>${name}</strong>
+      </td>
+
+      <td>
+        <span class="batch-cell">${batch}</span>
+      </td>
+
+      <td class="quantity-cell">
+        ${quantityHTML}
+      </td>
+
+      <td>${unit}</td>
+
+      <td>${expiryHTML}</td>
+
+      <td>
+        <span class="medicine-status ${expiryStatus.className}">
+          ${expiryStatus.text}
+        </span>
+      </td>
+
+      <td>
+        <button
+          type="button"
+          class="action-btn deleteMed"
+          data-id="${med.id}">
+          🗑️ Delete
+        </button>
+      </td>
+
+      <td>
+        <button
+          type="button"
+          class="action-btn editMed"
+          data-id="${med.id}">
+          ✏️ Edit
+        </button>
+      </td>
+    `;
+
+    table.appendChild(row);
+  });
+}
+
+
+/* =========================
+   EDIT MEDICINE
+========================= */
+
+async function editMedicine(id) {
+
+  const med =
+    medicinesList.find(
+      (item) => item.id === id
+    );
+
+  if (!med) return;
+
+
+  const name =
+    prompt(
+      "Medicine Name:",
+      med.name ||
+      med.medicineName ||
+      ""
+    );
+
+  if (name === null) return;
+
+
+  const batch =
+    prompt(
+      "Batch Number:",
+      med.batch ||
+      med.batchNumber ||
+      ""
+    );
+
+  if (batch === null) return;
+
+
+  const quantityStr =
+    prompt(
+      "Quantity:",
+      med.quantity || 0
+    );
+
+  if (quantityStr === null) return;
+
+
+  const unit =
+    prompt(
+      "Unit:",
+      med.unit || ""
+    );
+
+  if (unit === null) return;
+
+
+  const expiryDate =
+    prompt(
+      "Expiry Date (YYYY-MM-DD):",
+      med.expiryDate ||
+      med.expiry ||
+      ""
+    );
+
+  if (expiryDate === null) return;
+
+
+  try {
+
+    await updateDoc(
+      doc(db, "medicines", id),
+      {
+
+        name:
+          name.trim(),
+
+        medicineName:
+          name.trim(),
+
+        batch:
+          batch.trim(),
+
+        batchNumber:
+          batch.trim(),
+
+        quantity:
+          Number(quantityStr) || 0,
+
+        unit:
+          unit.trim(),
+
+        expiryDate:
+          expiryDate.trim()
+
+      }
+    );
+
+
+    alert(
+      "የመድኃኒቱ መረጃ በትክክል ተስተካክሏል!"
+    );
+
+
+  } catch (error) {
+
+    console.error(
+      "Edit medicine error:",
+      error
+    );
+
+    alert(
+      "ማስተካከል አልተቻለም: " +
+      error.message
+    );
+
+  }
+
+}
+
+
+/* =========================
+   DELETE MEDICINE
+========================= */
+
+async function deleteMedicine(id) {
+
+  if (
+    !confirm(
+      "እርግጠኛ ነዎት? ይህን መድኃኒት ከስቶክ መሰረዝ ይፈልጋሉ?"
+    )
+  ) {
+
+    return;
+
+  }
+
+
+  try {
+
+    await deleteDoc(
+      doc(db, "medicines", id)
+    );
+
+    alert(
+      "መድኃኒቱ ተሰርዟል!"
+    );
+
+
+  } catch (error) {
+
+    console.error(
+      "Delete medicine error:",
+      error
+    );
+
+    alert(
+      "መሰረዝ አልተቻለም: " +
+      error.message
+    );
+
+  }
+
+}
+
+
+/* =========================
+   EDIT / DELETE BUTTON CLICKS
+========================= */
+
+if (table) {
+  table.addEventListener("click", async (event) => {
+
+    const deleteButton = event.target.closest(".deleteMed");
+    const editButton = event.target.closest(".editMed");
+
+    if (deleteButton) {
+      const id = deleteButton.dataset.id;
+
+      if (!id) {
+        alert("Medicine ID not found.");
+        return;
+      }
+
+      await deleteMedicine(id);
+      return;
+    }
+
+    if (editButton) {
+      const id = editButton.dataset.id;
+
+      if (!id) {
+        alert("Medicine ID not found.");
+        return;
+      }
+
+      await editMedicine(id);
+      return;
+    }
+
+  });
+}
+
+/* =========================
+   FILTER MEDICINES
+========================= */
+
+function filterMedicines() {
+
+  const searchValue =
+    searchInput
+      ? searchInput.value
+          .trim()
+          .toLowerCase()
+      : "";
+
+  const stockValue =
+    stockFilter
+      ? stockFilter.value
+      : "all";
+
+
+  const filtered =
+    medicinesList.filter((med) => {
+
+      const name =
+        String(
+          med.name ||
+          med.medicineName ||
+          ""
+        ).toLowerCase();
+
+      const batch =
+        String(
+          med.batch ||
+          med.batchNumber ||
+          ""
+        ).toLowerCase();
+
+      const category =
+        String(
+          med.category ||
+          ""
+        ).toLowerCase();
+
+      const quantity =
+        Number(med.quantity) || 0;
+
+      const stockStatus =
+        getStockStatus(quantity);
+
+
+      const matchesSearch =
+        !searchValue ||
+        name.includes(searchValue) ||
+        batch.includes(searchValue) ||
+        category.includes(searchValue);
+
+
+      const matchesStock =
+        stockValue === "all" ||
+        stockStatus.filter === stockValue;
+
+
+      return (
+        matchesSearch &&
+        matchesStock
+      );
+
+    });
+
+
+  displayMedicines(filtered);
+
+}
+
+
+/* =========================
+   SEARCH
+========================= */
+
+if (searchInput) {
+
+  searchInput.addEventListener(
+    "input",
+    filterMedicines
+  );
+
+}
+
+
+/* =========================
+   STOCK FILTER
+========================= */
+
+if (stockFilter) {
+
+  stockFilter.addEventListener(
+    "change",
+    filterMedicines
+  );
+
+}
+
+
+/* =========================
+   INITIALIZE
+========================= */
+
+
+// =====================================================
+// MEDICINE REGISTRATION - FIRESTORE + OFFLINE SUPPORT
+// =====================================================
+if (addForm) {
+  addForm.addEventListener("submit", async function (event) {
+    event.preventDefault();
+
+    const medicineName =
+      document.getElementById("medicineName")?.value.trim();
+
+    const batchNumber =
+      document.getElementById("batchNumber")?.value.trim();
+
+    const quantity =
+      Number(document.getElementById("quantity")?.value);
+
+    const dosageForm =
+      document.getElementById("dosageForm")?.value.trim();
+
+    const strength =
+      document.getElementById("strength")?.value.trim();
+
+    const unit =
+      document.getElementById("unit")?.value.trim();
+
+    const expiryDate =
+      document.getElementById("expiryDate")?.value;
+
+    if (
+      !medicineName ||
+      !batchNumber ||
+      !quantity ||
+      quantity < 1 ||
+      !dosageForm ||
+      !strength ||
+      !unit ||
+      !expiryDate
+    ) {
+      alert("Please fill all required medicine information.");
+      return;
+    }
+
+    const saveButton = addForm.querySelector('button[type="submit"]');
+
+    if (saveButton) {
+      saveButton.disabled = true;
+      saveButton.textContent = "Saving...";
+    }
+
+    try {
+      await addDoc(collection(db, "medicines"), {
+        name: medicineName,
+        medicineName: medicineName,
+        batch: batchNumber,
+        batchNumber: batchNumber,
+        quantity: quantity,
+        dosageForm: dosageForm,
+        strength: strength,
+        unit: unit,
+        expiry: expiryDate,
+        expiryDate: expiryDate,
+        createdAt: serverTimestamp()
+      });
+
+      /*
+       * Firestore persistentLocalCache automatically keeps
+       * the write locally when offline and synchronizes it
+       * with Firestore when internet returns.
+       */
+      if (navigator.onLine) {
+        alert("Medicine saved successfully.");
+      } else {
+        alert("Medicine saved offline. It will sync automatically when internet returns.");
+      }
+
+      addForm.reset();
+
+      // Restore unit field if the registration page uses it
+      const unitField = document.getElementById("unit");
+      if (unitField) {
+        unitField.value = "";
+      }
+
+    } catch (error) {
+      console.error("Medicine save error:", error);
+
+      alert(
+        "SAVE ERROR\\n\\n" +
+        "Code: " + (error?.code || "none") + "\\n" +
+        "Name: " + (error?.name || "none") + "\\n" +
+        "Message: " + (error?.message || "Unknown error")
+      );
+
+    } finally {
+      if (saveButton) {
+        saveButton.disabled = false;
+        saveButton.textContent = "Save Medicine";
+      }
+    }
+  });
+}
+
+initMedicineList();

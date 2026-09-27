@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Raw Medicine Data</h2>
+<pre id="result">Loading...</pre>
+
+<script type="module">
+import { db } from "./firebase.js";
+import {
+  collection,
+  getDocs
+} from "https://www.gstatic.com/firebasejs/12.1.0/firebase-firestore.js";
+
+const result = document.getElementById("result");
+
+try {
+  const snapshot = await getDocs(collection(db, "medicines"));
+
+  let output = "TOTAL: " + snapshot.size + "\n\n";
+
+  snapshot.forEach((doc) => {
+
+    output +=
+      "ID: " + doc.id + "\n" +
+      JSON.stringify(doc.data(), null, 2) +
+      "\n==============================\n";
+
+  });
+
+  result.textContent = output;
+
+} catch (error) {
+  result.textContent = "ERROR:\n" + error.message;
+}
+</script>
+</body>
+</html>

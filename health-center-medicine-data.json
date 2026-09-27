@@ -1,0 +1,2647 @@
+{
+  "Hyoscine (Scopolamine)": {
+    "Injection": [
+      "0.4mg/ml",
+      "0.6mg/ml in 1ml ampoule"
+    ]
+  },
+  "Chlorpromazine Hydrochloride": {
+    "Drops": [
+      "25mg/ml",
+      "25mg/ml in 10ml",
+      "40mg/ml in 10ml and"
+    ],
+    "Injection": [
+      "25mg/ml",
+      "25mg/2ml",
+      "50mg/2ml in 1ml",
+      "25mg/ml in 1ml and 2ml ampoule"
+    ],
+    "Syrup": [
+      "25mg/5ml"
+    ],
+    "Tablet": [
+      "25mg",
+      "100mg (film/sugar coated)",
+      "50mg",
+      "100mg"
+    ]
+  },
+  "Dimenhydrinate": {
+    "Tablet": [
+      "50mg"
+    ]
+  },
+  "Meclizine Hydrochloride": {
+    "Tablet": [
+      "12.5mg",
+      "25mg"
+    ]
+  },
+  "Metoclopramide Hydrochloride": {
+    "Drops": [
+      "0.2mg/drop"
+    ],
+    "Injection": [
+      "5mg/ml",
+      "5mg/2ml in 2ml ampoule"
+    ],
+    "Syrup": [
+      "5mg/5ml"
+    ],
+    "Tablet": [
+      "10mg"
+    ]
+  },
+  "Promethazine Hydrochloride": {
+    "Elixir": [
+      "5mg/5ml"
+    ],
+    "Injection": [
+      "25mg/ml",
+      "25mg/2ml in 1ml and",
+      "25mg/ml in 1ml and 2ml ampoules"
+    ],
+    "Suppository": [
+      "25mg",
+      "50mg"
+    ],
+    "Tablet": [
+      "10mg",
+      "25mg (film/sugar coated )",
+      "25mg"
+    ]
+  },
+  "Bisacodyl": {
+    "Suppository": [
+      "5mg",
+      "10mg"
+    ],
+    "Tablet": [
+      "5mg",
+      "10mg"
+    ]
+  },
+  "Cascara Sagrada": {
+    "Tablet": [
+      "125mg"
+    ]
+  },
+  "Castor Oil": {
+    "Liquid": [
+      "30ml",
+      "60ml"
+    ]
+  },
+  "Glycerin": {
+    "Suppository": [
+      "1g",
+      "1.36g",
+      "2g",
+      "2.76g"
+    ]
+  },
+  "Lactulose": {
+    "Enema": [
+      "(300ml Lactulose +700ml Water)"
+    ],
+    "Syrup": [
+      "3.5mg/5ml"
+    ]
+  },
+  "Liquid Paraffin": {
+    "Liquid": []
+  },
+  "Magnesium Sulphate": {
+    "Oral powder in Sachet": [],
+    "Injection": [
+      "50% in 20ml",
+      "2%",
+      "5%",
+      "10%",
+      "20%"
+    ]
+  },
+  "Psyllium": {
+    "Powder": []
+  },
+  "Senna": {
+    "Tablet (total sennosides)": [
+      "7.5mg"
+    ]
+  },
+  "Oral Rehydration Salt": {
+    "Powder": [
+      "each sachet for 1 litre contains:",
+      "each sachet for l litre contains:"
+    ]
+  },
+  "Zinc Sulphate": {
+    "Tablet (dispersible)": [
+      "10mg",
+      "20mg"
+    ]
+  },
+  "Activated Charcoal": {
+    "Tablet": [
+      "125mg",
+      "250mg"
+    ],
+    "Powder": [
+      "for reconstitution",
+      "15gm/120ml",
+      "25gm"
+    ],
+    "Gel": [
+      "300ml"
+    ]
+  },
+  "Simethicone": {
+    "Tablet (chewable)": [
+      "60mg",
+      "80mg",
+      "95mg"
+    ],
+    "Capsule": [
+      "95 mg",
+      "125 mg"
+    ]
+  },
+  "Bismuth Subgallate Compound*": {
+    "Ointment": [
+      "2.25% +0.875% +1.875% +10.75%"
+    ]
+  },
+  "Bismuth Subgallate Compound *": {
+    "Ointment": [
+      "2.25% + 0.875% + 1.875% +10.75% +"
+    ]
+  },
+  "Lidocaine + Aluminium": {
+    "Ointment": [
+      "50mg+35mg +180mg+2.5mg"
+    ]
+  },
+  "Lignocaine +Tribenoside": {
+    "Suppository": [
+      "40mg+400mg"
+    ]
+  },
+  "Prednisolone Caproate": {
+    "Ointment": [
+      "0.19%+0.5%+0.5%+1%"
+    ]
+  },
+  "Amlodipine": {
+    "Tablet": [
+      "2.5 mg",
+      "5 mg",
+      "10mg"
+    ]
+  },
+  "Atenolol": {
+    "Tablet": [
+      "50mg",
+      "100mg"
+    ]
+  },
+  "Enalapril Maleate": {
+    "Tablet": [
+      "2.5mg",
+      "5mg",
+      "10mg",
+      "20mg",
+      "40mg"
+    ]
+  },
+  "Hydralazine": {
+    "Injection": [
+      "20mg/ml in 1ml ampoule"
+    ],
+    "Tablet": [
+      "25mg",
+      "50 mg"
+    ]
+  },
+  "Hydrochlorothiazide": {
+    "Tablet": [
+      "25mg"
+    ]
+  },
+  "Methyldopa": {
+    "Tablet": [
+      "250mg",
+      "500mg"
+    ]
+  },
+  "Nifedipine": {
+    "Capsule": [
+      "5mg",
+      "10mg",
+      "20mg",
+      "30mg (m/r)"
+    ],
+    "Tablet": [
+      "10mg",
+      "20mg",
+      "30mg",
+      "40mg"
+    ]
+  },
+  "Propranolol": {
+    "Tablet": [
+      "10mg",
+      "40mg"
+    ]
+  },
+  "Frusemide": {
+    "Elixir": [
+      "10mg/ml"
+    ],
+    "Injection": [
+      "10mg/ml in 2ml ampoule"
+    ],
+    "Tablet": [
+      "40mg",
+      "80mg"
+    ]
+  },
+  "Spironolactone": {
+    "Tablet": [
+      "25mg",
+      "100mg"
+    ],
+    "Syrup": [
+      "5mg",
+      "10mg",
+      "25mg",
+      "50mg",
+      "100mg/5ml"
+    ]
+  },
+  "Adrenaline (Epinephrine)": {
+    "Injection": [
+      "0.1%",
+      "1:1000 1mg/ml",
+      "0.1% in 1ml ampoule; 1:1000 1mg/ml",
+      "0.1% in 1ml ampoule"
+    ]
+  },
+  "Phenylephrine Hydrochloride": {
+    "Injection": [
+      "10mg/ml in 1ml ampoule"
+    ]
+  },
+  "Bromhexine Hydrochloride": {
+    "Elixir": [
+      "4mg/5ml"
+    ]
+  },
+  "carbocisteine": {
+    "Syrup 2%": [
+      "5%"
+    ]
+  },
+  "Codeine Phosphate": {
+    "Linctus": [
+      "15mg/5ml"
+    ]
+  },
+  "Dexchlorpheniramine": {
+    "Syrup": [
+      "2mg/5ml",
+      "2mg + 100mg + 20mg/5ml"
+    ],
+    "Tablet": [
+      "2mg",
+      "4mg",
+      "6mg"
+    ]
+  },
+  "Dextromethorphan-": {
+    "Drops": [
+      "15mg/ml"
+    ],
+    "Tablet": [
+      "15mg"
+    ],
+    "Syrup": [
+      "0.3gm +7.6gm/100ml"
+    ]
+  },
+  "Diphenhydramine": {
+    "Syrup": [
+      "12.5mg +60mg +130mg/5ml"
+    ]
+  },
+  "Guaifenesin": {
+    "Capsule": [
+      "200mg"
+    ],
+    "Syrup": [
+      "100mg/5ml"
+    ],
+    "Tablet": [
+      "100mg",
+      "200mg"
+    ]
+  },
+  "Aminophylline": {
+    "Injection": [
+      "250mg/10ml",
+      "in 10ml and 20 ml"
+    ],
+    "Tablet": [
+      "100mg",
+      "200mg",
+      "(m/r)",
+      "100 mg",
+      "225mg",
+      "350mg"
+    ]
+  },
+  "Ephedrine Sulphate": {
+    "Injection": [
+      "50mg/ml"
+    ],
+    "Solution (Nose drops)": [
+      "1%"
+    ]
+  },
+  "Ephedrine + Theophylline": {
+    "Elixir": [
+      "6mg + 30mg in each 5ml"
+    ],
+    "Syrup": [
+      "2.24% + 0.30%"
+    ],
+    "Tablet": [
+      "11mg + 120mg"
+    ]
+  },
+  "Salbutamol (Albuterol)": {
+    "Oral Inhalation (aerosol)": [
+      "0.1mg/dose"
+    ],
+    "Syrup": [
+      "2mg/5ml"
+    ],
+    "Tablet": [
+      "2mg",
+      "4mg",
+      "4mg(s/r)"
+    ]
+  },
+  "Sodium Cromoglycate": {
+    "Capsules with inhaler": [
+      "20mg"
+    ]
+  },
+  "Theophylline (Anhydrous": {
+    "Elixir": [
+      "33mg in each 15ml"
+    ]
+  },
+  "Theophylline+ Guaifenesin": {
+    "Capsule": [
+      "150mg + 90mg; 300mg + 180mg"
+    ],
+    "Elixir": [
+      "150mg + 90mg/15ml"
+    ],
+    "Tablet": [
+      "150mg + 90mg"
+    ]
+  },
+  "Acetylsalicylic Acid": {
+    "Tablet": [
+      "100mg (soluble)",
+      "250mg + 250mg + 65mg",
+      "300mg",
+      "324mg (microfined)",
+      "500mg",
+      "75mg",
+      "81mg",
+      "100mg (enteric coated)"
+    ]
+  },
+  "Diclofenac Sodium": {
+    "Capsule (S/R)": [
+      "75 mg"
+    ],
+    "Injection": [
+      "25mg/ml in 3ml ampoule",
+      "75mg/ml"
+    ],
+    "Tablet (e/c)": [
+      "25mg",
+      "50mg",
+      "75mg(s/r)",
+      "100mg(s/r)"
+    ],
+    "Suppository": [
+      "12.5mg",
+      "25mg",
+      "50mg",
+      "100mg"
+    ],
+    "Gel": [
+      "1%",
+      "3%"
+    ],
+    "Eye drops": [
+      "0.1%"
+    ]
+  },
+  "Diclofenac Sodium +Misoprostol": {
+    "Tablet": [
+      "75mg+200mcg",
+      "50mg +200mcg"
+    ]
+  },
+  "Ibuprofen": {
+    "Capsule": [
+      "300mg"
+    ],
+    "Tablet": [
+      "200mg",
+      "400mg (enteric coated, optional)"
+    ],
+    "Syrup": [
+      "100mg/5ml"
+    ]
+  },
+  "Paracetamol": {
+    "Drops": [
+      "100mg/ml"
+    ],
+    "Suppository": [
+      "125mg",
+      "250mg"
+    ],
+    "Syrup": [
+      "120mg/5ml",
+      "250mg/5ml"
+    ],
+    "Tablet": [
+      "100mg",
+      "500mg"
+    ],
+    "Injection": [
+      "1gm in 100ml"
+    ]
+  },
+  "Paracetamol + Pseudoephedrine": {
+    "Tablet": [
+      "325mg + 15mg +1mg"
+    ]
+  },
+  "Tramadol Hydrochloride": {
+    "Injection": [
+      "50mg/ml"
+    ]
+  },
+  "Ergotamine Tartrate": {
+    "Injection": [
+      "0.25mg/ml in 1ml ampoule"
+    ],
+    "Tablet": [
+      "1mg",
+      "2mg (sublingual)"
+    ]
+  },
+  "Ergotamine Tartrate+ Caffeineβ": {
+    "Tablet 1mg + 100mg": [],
+    "Suppository": [
+      "2mg + 100mg"
+    ]
+  },
+  "Chlordiazepoxide": {
+    "Tablet": [
+      "5mg",
+      "10mg",
+      "25mg"
+    ]
+  },
+  "Diazepam": {
+    "Injection": [
+      "5mg/ml in 2ml ampoule"
+    ],
+    "Suppository": [
+      "5mg",
+      "10mg"
+    ],
+    "Syrup": [
+      "2mg/5ml"
+    ],
+    "Tablet": [
+      "2mg",
+      "5mg",
+      "10mg"
+    ]
+  },
+  "Promethazine": {
+    "Tablet": [
+      "25mg"
+    ]
+  },
+  "Amitriptyline": {
+    "Tablet": [
+      "10mg",
+      "25mg",
+      "50mg"
+    ]
+  },
+  "Clomipramine Hydrochloride": {
+    "Capsule": [
+      "10mg",
+      "25mg",
+      "50mg"
+    ]
+  },
+  "Fluoxetine": {
+    "Capsule": [
+      "20mg"
+    ]
+  },
+  "Imipramine": {
+    "Tablet": [
+      "10mg",
+      "25mg"
+    ]
+  },
+  "Carbamazepine": {
+    "Syrup": [
+      "100mg/5ml"
+    ],
+    "Tablet": [
+      "100mg",
+      "200mg"
+    ]
+  },
+  "Clonazepam": {
+    "Injection": [
+      "1mg/ml in 1ml ampoule"
+    ],
+    "Tablet": [
+      "0.5mg",
+      "1mg",
+      "2mg"
+    ]
+  },
+  "Diphenylhydantoin (Phenytoin)": {
+    "Capsule": [
+      "50mg",
+      "100mg"
+    ],
+    "Powder": [
+      "for injection (sodium)",
+      "250mg/vial"
+    ],
+    "Tablet": [
+      "50mg",
+      "100mg"
+    ],
+    "Injection": [
+      "50mg/ml in 5ml vial (Sodium Salt)"
+    ]
+  },
+  "Phenobarbitone (Phenobarbital)": {
+    "Injection (sodium)": [
+      "25mg/ml",
+      "100mg/ml"
+    ],
+    "Tablet": [
+      "15mg",
+      "30mg",
+      "60mg",
+      "100mg"
+    ],
+    "Elixir": [
+      "20mg/5ml"
+    ]
+  },
+  "Sodium Valproate": {
+    "Syrup": [
+      "200mg/5ml"
+    ],
+    "Tablet": [
+      "200mg",
+      "500mg"
+    ]
+  },
+  "Fluphenazine Decanoate": {
+    "Injection (Depot. Oily)": [
+      "25mg/ml in 1ml and 2ml"
+    ]
+  },
+  "Fluphenazine Hydrochloride": {
+    "Tablet": [
+      "1mg"
+    ]
+  },
+  "Haloperidol": {
+    "Injection": [
+      "5mg/ml in 1ml ampoule"
+    ],
+    "Tablet": [
+      "1 mg",
+      "2mg",
+      "5mg"
+    ]
+  },
+  "Olanzapine": {
+    "Tablet": [
+      "5mg"
+    ]
+  },
+  "Benzhexol": {
+    "Tablet": [
+      "2mg",
+      "5mg"
+    ]
+  },
+  "Bupivacaine": {
+    "Injection": [
+      "0.2%",
+      "0.5%"
+    ]
+  },
+  "Ethyl Chloride": {
+    "Spray": [
+      "50ml"
+    ]
+  },
+  "Lidocaine Hydrochloride": {
+    "Cartridges": [
+      "2% in 1.8ml"
+    ],
+    "Injection": [
+      "0.5%",
+      "1%",
+      "2%",
+      "5%",
+      "1%+1:200",
+      "000 in 20ml vial",
+      "2% + 1: 1000 IU"
+    ],
+    "Ointment": [
+      "5% in 10gm"
+    ],
+    "Spray": [
+      "2%",
+      "4%",
+      "10% in 80g"
+    ]
+  },
+  "Tetracaine Hydrochloride": {
+    "Injection": [
+      "0.5%",
+      "2%",
+      "4% in 2ml vial"
+    ],
+    "Eye drops": [
+      "0.5%"
+    ]
+  },
+  "Acemetacin": {
+    "Capsule": [
+      "30mg",
+      "60mg",
+      "90mg",
+      "(D/R)"
+    ]
+  },
+  "Acetylsalicylic Acid +Caffeine": {
+    "Tablet": [
+      "250mg +65mg +250mg"
+    ]
+  },
+  "Indomethacin": {
+    "Syrup": [
+      "25mg/5ml",
+      "100mg/5ml"
+    ],
+    "Capsule": [
+      "25mg",
+      "50mg",
+      "75mg"
+    ],
+    "Suppository": [
+      "100mg"
+    ],
+    "Tablet": [
+      "25mg (enteric coated, optional)"
+    ]
+  },
+  "Sulphasalazine": {
+    "Tablet (e/c)": [
+      "500mg"
+    ]
+  },
+  "Allopurinol": {
+    "Tablet": [
+      "100mg"
+    ]
+  },
+  "Baclofen": {
+    "Tablet": [
+      "5mg",
+      "10mg"
+    ]
+  },
+  "Dantrolene Sodium": {
+    "Tablet": [
+      "25mg",
+      "50mg"
+    ]
+  },
+  "Amoxicillin": {
+    "Capsule": [
+      "250mg",
+      "500mg"
+    ],
+    "Syrup": [
+      "125mg/5ml",
+      "250mg/5ml"
+    ],
+    "Tablet": [
+      "500mg"
+    ]
+  },
+  "Amoxicillin + Clavulanic Acid": {
+    "Oral suspension": [
+      "125mg/5ml +31.25mg/5ml"
+    ],
+    "Tablet (chewable)": [
+      "125mg + 31.25mg"
+    ],
+    "Capsule": [
+      "500mg +125mg",
+      "875mg +125mg"
+    ]
+  },
+  "Ampicillin": {
+    "Capsule": [
+      "250mg",
+      "500mg"
+    ],
+    "Oral Suspension": [
+      "125mg/5ml",
+      "250mg/5ml"
+    ]
+  },
+  "Cloxacillin Sodium": {
+    "Capsule": [
+      "250mg",
+      "500mg"
+    ],
+    "Syrup": [
+      "125mg",
+      "250mg in each 5ml"
+    ]
+  },
+  "Penicillin G, Benzathine": {
+    "Injection": [
+      "0.6",
+      "1.2",
+      "2.4 million IU in vial"
+    ]
+  },
+  "Phenoxymethyl Penicillin": {
+    "Oral Suspension": [
+      "125mg/5ml",
+      "50",
+      "000 IU/ml"
+    ],
+    "Tablet": [
+      "125mg",
+      "250mg",
+      "500",
+      "000IU"
+    ]
+  },
+  "Phenoxymethyl Penicillin,": {
+    "Suspension": [
+      "195mg/5ml"
+    ]
+  },
+  "Procaine Pencillin, Fortified": {
+    "Injection (Buffered)": [
+      "4",
+      "000",
+      "000 IU"
+    ]
+  },
+  "Sultamicillin (Ampicillin-": {
+    "Tablet": [
+      "375mg",
+      "750mg"
+    ]
+  },
+  "Ceftriaxone": {
+    "Injection": [
+      "0.25g",
+      "0.5g",
+      "1g",
+      "2g in vial"
+    ]
+  },
+  "Cephalexin": {
+    "Capsule": [
+      "250mg",
+      "500mg"
+    ],
+    "Syrup": [
+      "125mg/5ml"
+    ]
+  },
+  "Chloramphenicol": {
+    "Capsule": [
+      "250mg"
+    ],
+    "Oral suspension": [
+      "125 mg/5ml"
+    ],
+    "Injection": [
+      "(sodium succinate)",
+      "1g in vial"
+    ],
+    "Solution (ear drops)": [
+      "1%",
+      "2%",
+      "5%"
+    ]
+  },
+  "Ciprofloxacin": {
+    "Tablet (as hydrochloride)": [
+      "250mg",
+      "500mg",
+      "1000mg"
+    ],
+    "Capsule": [
+      "500mg",
+      "1000mg"
+    ]
+  },
+  "Doxycycline": {
+    "Capsule": [
+      "100mg"
+    ],
+    "Tablet": [
+      "100mg"
+    ]
+  },
+  "Erythromycin": {
+    "Capsule": [
+      "250mg"
+    ],
+    "Oral suspension": [
+      "125mg/5ml",
+      "200mg/5ml"
+    ],
+    "Tablet": [
+      "(stearate)",
+      "250mg",
+      "500mg"
+    ]
+  },
+  "Gentamicin": {
+    "Injection": [
+      "40mg/ml",
+      "80 mg/ 2ml"
+    ],
+    "Solution (ear drops)": [
+      "0.3%"
+    ]
+  },
+  "Metronidazole": {
+    "Tablet/Capsule": [
+      "250mg"
+    ],
+    "Cream": [
+      "0.75%",
+      "1%"
+    ],
+    "Suspension (Oral)": [
+      "125mg/5ml",
+      "200mg/5ml"
+    ],
+    "Syrup": [
+      "4% W/V",
+      "250mg/5ml"
+    ],
+    "Oral Suspension": [
+      "125mg/5ml",
+      "200mg/5ml"
+    ],
+    "Tablet": [
+      "250mg",
+      "(vaginal)",
+      "500mg"
+    ],
+    "Gel": [
+      "1%"
+    ],
+    "Lotion": [
+      "1%"
+    ]
+  },
+  "Norfloxacin": {
+    "Tablet": [
+      "400mg"
+    ]
+  },
+  "Spectinomycin": {
+    "Injection": [
+      "2g in vial"
+    ]
+  },
+  "Sulphamethoxazole": {
+    "Injection": [
+      "400mg + 80 mg /5 ml"
+    ],
+    "Tablet": [
+      "(Pediatric)",
+      "100mg + 20mg (Dispersible)",
+      "(Adult)",
+      "400mg +80mg",
+      "800 mg +160mg"
+    ]
+  },
+  "Tetracycline Hydrochloride": {
+    "Capsule": [
+      "250mg",
+      "500mg"
+    ],
+    "Tablet": [
+      "250mg",
+      "500mg (coated)"
+    ]
+  },
+  "Ethambutol": {
+    "Tablet": [
+      "100mg",
+      "400mg"
+    ]
+  },
+  "Ethambutol +Isoniazide": {
+    "Tablet": [
+      "400mg+150mg"
+    ]
+  },
+  "Isoniazide": {
+    "Injection": [
+      "100mg/ml in 10ml ampoule"
+    ],
+    "Tablet": [
+      "100mg",
+      "300mg"
+    ]
+  },
+  "Pyrazinamide": {
+    "Tablet": [
+      "400mg",
+      "500mg",
+      "750mg"
+    ]
+  },
+  "Rifampicin": {
+    "Capsule": [
+      "150mg",
+      "300mg",
+      "600mg"
+    ],
+    "Powder": [
+      "for injection",
+      "300mg",
+      "600mg in vial"
+    ],
+    "Syrup": [
+      "20mg/5ml"
+    ]
+  },
+  "Rifampicin + Isoniazide": {
+    "Capsule": [
+      "150mg +100mg"
+    ],
+    "Tablet": [
+      "60mg +30mg",
+      "150mg +100mg"
+    ]
+  },
+  "Rifampicin +Isoniazide": {
+    "Tablet (Dispersible)": [
+      "60mg +30mg +150mg"
+    ],
+    "Tablet": [
+      "150mg +75mg +400mg +275mg"
+    ]
+  },
+  "Streptomycin Sulphate": {
+    "Powder for injection": [
+      "1gm",
+      "5gm base"
+    ]
+  },
+  "Clofazimine": {
+    "Capsule": [
+      "50mg",
+      "100mg"
+    ]
+  },
+  "Dapsone": {
+    "Injection": [
+      "20% in 50ml ampoule"
+    ],
+    "Tablet": [
+      "25mg",
+      "50mg",
+      "100mg"
+    ]
+  },
+  "Amphotericin B": {
+    "Lozenges": [
+      "10mg"
+    ]
+  },
+  "Clotrimazole": {
+    "Powder": [
+      "1%"
+    ],
+    "Cream (Vaginal)": [
+      "1%"
+    ],
+    "Tablet": [
+      "(Vaginal)",
+      "100mg",
+      "500mg"
+    ],
+    "Troches": [
+      "10mg"
+    ],
+    "Drops": [
+      "100ml"
+    ],
+    "Spray": [
+      "100ml"
+    ],
+    "Solution (ear drops)": [
+      "1%"
+    ],
+    "Cream": [
+      "1%"
+    ],
+    "Solution": [
+      "1%"
+    ],
+    "Ointment": [
+      "1%"
+    ]
+  },
+  "Fluconazole": {
+    "Capsule /Tablet": [
+      "50 mg",
+      "100mg",
+      "200mg"
+    ],
+    "Oral suspension": [
+      "50 mg/5ml",
+      "200mg/5ml"
+    ]
+  },
+  "Griseofulvin": {
+    "Tablet": [
+      "125mg",
+      "250mg",
+      "500mg"
+    ],
+    "Suspension": [
+      "125mg/5ml"
+    ]
+  },
+  "Ketoconazole": {
+    "Tablet": [
+      "200mg"
+    ],
+    "Syrup": [
+      "20mg/5ml"
+    ],
+    "Cream": [
+      "2%"
+    ],
+    "Lotion": [
+      "2%"
+    ],
+    "Shampoo": [
+      "2%"
+    ],
+    "Ointment": [
+      "2%"
+    ]
+  },
+  "Miconazole": {
+    "Oral Gel": [
+      "25mg/ml"
+    ],
+    "Tablet": [
+      "250mg"
+    ]
+  },
+  "Nystatin": {
+    "Tablet": [
+      "500",
+      "000 IU"
+    ],
+    "Oral suspension": [
+      "100",
+      "000 units/ml"
+    ],
+    "Cream (vaginal)": [
+      "100",
+      "000 IU"
+    ],
+    "Pessary": [
+      "(ovules)",
+      "100",
+      "000 IU"
+    ],
+    "Pastilles": [
+      "100.000 Units"
+    ],
+    "Suspension": [
+      "100",
+      "000Units/ml"
+    ],
+    "Cream": [
+      "100",
+      "000 IU/gm",
+      "Tube- 50gm",
+      "000IU/g"
+    ],
+    "Ointment": [
+      "100",
+      "000IU/g"
+    ],
+    "Powder": [
+      "100",
+      "000IU/g"
+    ],
+    "Lotion": [
+      "1%",
+      "5%"
+    ]
+  },
+  "Abacavir Sulphate": {
+    "Tablet": [
+      "60mg",
+      "300mg",
+      "60mg +30mg +60mg"
+    ]
+  },
+  "Abacavir Sulphate +Lamivudine": {
+    "Tablet": [
+      "60mg +30mg"
+    ]
+  },
+  "Didanosine": {
+    "Tablet 25mg": [
+      "150mg"
+    ],
+    "Capsule": [
+      "(delayed release)",
+      "250mg",
+      "400mg"
+    ]
+  },
+  "Efavirenz": {
+    "Capsule": [
+      "50mg",
+      "100mg",
+      "200mg"
+    ],
+    "Tablet": [
+      "50mg",
+      "200mg",
+      "600mg"
+    ]
+  },
+  "Efavirenz +Emitricitabine": {
+    "Tablet": [
+      "600mg +200mg +300mg"
+    ]
+  },
+  "Emtricitabine": {
+    "Capsule": [
+      "200mg"
+    ]
+  },
+  "Emitricitabine +Tenofovir": {
+    "Tablet": [
+      "200mg +300mg"
+    ]
+  },
+  "Lamivudine": {
+    "Tablet": [
+      "150mg"
+    ]
+  },
+  "Lamivudine +Stavudine": {
+    "Tablet": [
+      "150mg +30mg"
+    ]
+  },
+  "Lamivudine + Zidovudine": {
+    "Tablet": [
+      "150mg +300mg",
+      "30mg + 60mg"
+    ]
+  },
+  "Lamivudine +Zidovudine": {
+    "Tablet": [
+      "150mg +300mg +200mg;"
+    ]
+  },
+  "Lamivudine +Nevirapine": {
+    "Tablet": [
+      "150mg +200mg +30mg;"
+    ]
+  },
+  "Nevirapine": {
+    "Tablet": [
+      "200mg"
+    ],
+    "Oral suspension": [
+      "50mg/5ml"
+    ]
+  },
+  "Stavudine": {
+    "Capsule": [
+      "15mg",
+      "20mg",
+      "30mg"
+    ],
+    "Powder": [
+      "for oral solution",
+      "1mg/ml"
+    ]
+  },
+  "Tenofovir": {
+    "Tablet": [
+      "300mg"
+    ]
+  },
+  "Tenofovir +Lamivudine": {
+    "Tablet": [
+      "300mg +300mg"
+    ]
+  },
+  "Tenofovir + Lamivudine": {
+    "Tablet": [
+      "300mg +300mg +600mg"
+    ]
+  },
+  "Zalcitabine": {
+    "Tablet": [
+      "375mcg",
+      "750mcg"
+    ]
+  },
+  "Zidovudine/Azidothymidine": {
+    "Capsule": [
+      "100mg",
+      "250mg"
+    ],
+    "Syrup": [
+      "50mg/5ml"
+    ],
+    "Tablet": [
+      "300mg"
+    ]
+  },
+  "Acyclovir": {
+    "Tablet": [
+      "200mg",
+      "400mg"
+    ],
+    "Cream": [
+      "5% 2gm",
+      "2gm 5%"
+    ],
+    "Ointment": [
+      "5%"
+    ],
+    "Eye ointment": [
+      "3%"
+    ]
+  },
+  "Artemether": {
+    "Oral Suspension": [
+      "40mg/0.5ml",
+      "80mg/ml"
+    ],
+    "Injection": [
+      "20mg/ml",
+      "40mg/ml",
+      "80mg/ml"
+    ],
+    "Suppository": [
+      "40mg"
+    ]
+  },
+  "Artesunate": {
+    "Tablet": [
+      "100mg",
+      "200mg"
+    ],
+    "Injection": [
+      "60mg/vial"
+    ]
+  },
+  "Artemether + Lumefantrine": {
+    "Tablet": [
+      "20mg +120mg (Dipersable)"
+    ]
+  },
+  "Chloroquine Phosphate": {
+    "Tablet": [
+      "250mg",
+      "500mg(equivalent to, 150mg, base"
+    ],
+    "Syrup": [
+      "50mg base/5ml"
+    ],
+    "Injection": [
+      "50mg/ml (equivalent to 40mg/ml base)",
+      "150mg base in 5ml ampoule"
+    ]
+  },
+  "Dihydroartemisinin": {
+    "Tablet": [
+      "60mg",
+      "40mg + 320mg"
+    ]
+  },
+  "Mefloquine Hydrochloride": {
+    "Tablet": [
+      "250mg"
+    ]
+  },
+  "Primaquine Phosphate": {
+    "Tablet": [
+      "7.5mg base",
+      "15mg base"
+    ]
+  },
+  "Quinine Dihydrochloride": {
+    "Injection": [
+      "300mg/ml in 1ml ampoule"
+    ],
+    "Tablet": [
+      "300mg",
+      "600mg"
+    ]
+  },
+  "Proguanil Hydrochloride": {
+    "Tablet": [
+      "100mg (scored)"
+    ]
+  },
+  "Diloxanide Furoate": {
+    "Tablet": [
+      "500mg"
+    ]
+  },
+  "Tinidazole": {
+    "Tablet": [
+      "250mg",
+      "500mg",
+      "500m"
+    ]
+  },
+  "Amphotricin B": {
+    "Lozenges": [
+      "10mg"
+    ],
+    "Oral suspension": [
+      "100mg/ml"
+    ]
+  },
+  "Hexadecylphosphocholine": {
+    "Capsule": [
+      "10mg",
+      "50 mg"
+    ]
+  },
+  "Pentamidine Isethionate": {
+    "Powder for injection": [
+      "200mg",
+      "300mg/vial"
+    ]
+  },
+  "Sodium Stibugluconate": {
+    "Injection": [
+      "100mg/ml"
+    ]
+  },
+  "Diethylcarbamazine Citrate": {
+    "Tablet": [
+      "50mg"
+    ]
+  },
+  "Ivermectin": {
+    "Tablet": [
+      "3mg",
+      "6mg (scored)"
+    ]
+  },
+  "Primaquine": {
+    "Tablet": [
+      "15mg"
+    ]
+  },
+  "Metrifonate": {
+    "Tablet": [
+      "100mg"
+    ]
+  },
+  "Praziquantel": {
+    "Tablet": [
+      "600mg"
+    ]
+  },
+  "Albendazole": {
+    "Oral Suspension": [
+      "100mg/5ml"
+    ],
+    "Tablet": [
+      "200mg",
+      "400mg"
+    ]
+  },
+  "Levamisole": {
+    "Tablet": [
+      "40mg"
+    ]
+  },
+  "Mebendazole": {
+    "Oral Suspension": [
+      "100mg/5ml"
+    ],
+    "Tablet": [
+      "100mg",
+      "500mg"
+    ]
+  },
+  "Niclosamide": {
+    "Tablet (chewable)": [
+      "500mg"
+    ]
+  },
+  "Piperazine": {
+    "Elixir(Citrate)": [
+      "500mg",
+      "622.5mg",
+      "706mg"
+    ],
+    "Tablet": [
+      "(Adipate)",
+      "300mg"
+    ]
+  },
+  "Pyrantel Pamoate": {
+    "Oral Suspension": [
+      "250mg base/5ml"
+    ],
+    "Tablet": [
+      "125mg base"
+    ]
+  },
+  "Thiabendazole": {
+    "Oral Suspension": [
+      "500mg/5ml"
+    ],
+    "Tablet": [
+      "500mg"
+    ]
+  },
+  "Dexamethasone": {
+    "Tablet": [
+      "0.5mg",
+      "0.75mg",
+      "1mg",
+      "2mg",
+      "4mg"
+    ]
+  },
+  "Hydrocortisone": {
+    "Injection (Sodium Succinate)": [
+      "50mg/ml in",
+      "50mg/ml"
+    ],
+    "Powder": [
+      "for Injection",
+      "25mg/ampoule"
+    ],
+    "Tablet": [
+      "(Acetate)",
+      "5mg",
+      "10mg"
+    ]
+  },
+  "Prednisolone": {
+    "Tablet": [
+      "1mg",
+      "3.5mg",
+      "5mg",
+      "10mg"
+    ]
+  },
+  "Glibenclamide": {
+    "Tablet": [
+      "5mg"
+    ]
+  },
+  "Insulin Soluble/Neutral (HPB)*": {
+    "Injection": [
+      "100u/ml"
+    ]
+  },
+  "Insulin Zinc Suspension": {
+    "Injection": [
+      "100U/ml"
+    ]
+  },
+  "Isophane/NPH Insulin (HPB)*": {
+    "Injection": [
+      "100u/ml"
+    ]
+  },
+  "Metformin": {
+    "Tablet": [
+      "500mg",
+      "850mg"
+    ]
+  },
+  "Drospirenone +Ethinyl Estradiol": {
+    "Tablet (Film Coated)": [
+      "3mg +0.03mg"
+    ]
+  },
+  "Levonorgestrel D-Norgestrel)": {
+    "Tablet": [
+      "0.15mg + 0.03mg; 0.25mg + 0.05mg"
+    ]
+  },
+  "Ethynodiol Diacetate": {
+    "Tablet": [
+      "0.5mg"
+    ]
+  },
+  "Etonogestrel": {
+    "Implant (Subdermal)": [
+      "68 mg/capsule"
+    ]
+  },
+  "Levonorgestrel (D-Norgestrel)": {
+    "Implant Capsule (Subdermal)": [
+      "108mg/capsule"
+    ],
+    "Tablet": [
+      "0.03mg",
+      "0.75mg"
+    ]
+  },
+  "Medroxyprogesterone Acetate": {
+    "Injection (aqueous suspension)": [
+      "150mg/ml in"
+    ]
+  },
+  "Norethindrone (Norethisterone)": {
+    "Tablet": [
+      "0.35mg"
+    ]
+  },
+  "Norethindrone Enanthate": {
+    "Injection (Oily)": [
+      "200mg/ml ampoule"
+    ]
+  },
+  "Menfegol": {
+    "Tablet": [
+      "(foaming)",
+      "60mg"
+    ]
+  },
+  "Nonoxinol, Octoxinol": {
+    "Creams": [
+      "Foams",
+      "Gels"
+    ]
+  },
+  "Ergometrine Maleate": {
+    "Injection": [
+      "0.25 mg/ml",
+      "0.5 mg/ml"
+    ],
+    "Tablet": [
+      "0.25mg",
+      "0.5mg"
+    ]
+  },
+  "Isoconazole": {
+    "Tablet(vaginal)": [
+      "300mg",
+      "600mg"
+    ],
+    "Cream": [
+      "1%",
+      "2%"
+    ]
+  },
+  "Methylergometrine Maleate": {
+    "Injection": [
+      "0.2mg/ml"
+    ],
+    "Tablet": [
+      "0.12mg"
+    ]
+  },
+  "Miconazole Nitrate": {
+    "Tablet (vaginal)": [
+      "200mg",
+      "400mg"
+    ],
+    "Cream": [
+      "(Vaginal)",
+      "2%"
+    ],
+    "Lotion": [
+      "2%"
+    ],
+    "Tincture": [
+      "2%"
+    ]
+  },
+  "Mifeprostone": {
+    "Tablet": [
+      "200mg"
+    ]
+  },
+  "Misoprostol": {
+    "Tablet": [
+      "100mcg",
+      "200mcg",
+      "400mcg",
+      "800mcg"
+    ]
+  },
+  "Oxytocin": {
+    "Injection": [
+      "1unit/ml",
+      "5unit/ml 10unit/ml"
+    ]
+  },
+  "Oxytocin + Ergometerine- Maleate": {
+    "Injection": [
+      "5Units +500mcg/ml"
+    ]
+  },
+  "Phytomenadione (Vitamin K1)": {
+    "Injection": [
+      "1mg/0.5ml",
+      "10mg/ml in 1ml ampoule"
+    ]
+  },
+  "Calcium Folinate": {
+    "Injection": [
+      "3mg/ml",
+      "7.5mg/ml",
+      "10mg/ml"
+    ]
+  },
+  "Cyanocobalamin(Vitamin B12)": {
+    "Injection": [
+      "100mcg/ml",
+      "1000mcg/ml in"
+    ]
+  },
+  "Ferrous Salt ∞": {
+    "Capsule": [
+      "Drop",
+      "Tablet (enteric coated)"
+    ]
+  },
+  "Ferrous Salt ∞ + Folic Acid": {
+    "Capsule": [
+      "Tablet"
+    ]
+  },
+  "Folinic Acid": {
+    "Tablet": [
+      "15 mg"
+    ]
+  },
+  "Iron Complex": {
+    "Injection": [
+      "50mg/ml in 2ml ampoule"
+    ]
+  },
+  "Iron Gluconate +Manganese-": {
+    "Oral solution": [
+      "5mg+1.33mg+0.77mg"
+    ]
+  },
+  "Albumin, Salt-free": {
+    "Solution": [
+      "20% in 100ml"
+    ]
+  },
+  "Dextran (MW 40,000)": {
+    "Solution": [
+      "10% w/v in 5% Dextrose"
+    ]
+  },
+  "Dextran (MW 70,000)": {
+    "Solution": [
+      "6% w/v in 5% Dextrose"
+    ]
+  },
+  "Calcium Gluconate (Levulinate)": {
+    "Injection": [
+      "10% in 10ml ampoule"
+    ]
+  },
+  "Dextrose": {
+    "Injection": [
+      "5% in 500ml",
+      "1000ml",
+      "10% in 500ml"
+    ]
+  },
+  "Dextrose in Normal Saline": {
+    "Injection": [
+      "5% in 500ml",
+      "1000ml;"
+    ]
+  },
+  "Lactated Ringer’s (Hartmann’s": {
+    "Injectable solution": [
+      "each 1000ml contains:"
+    ]
+  },
+  "Potassium Chloride": {
+    "Injection": [
+      "150mg/ml in 10ml ampoule"
+    ]
+  },
+  "Ringer’s Injection": {
+    "Injectable solution": [
+      "each 1000ml contains:"
+    ]
+  },
+  "Sdium Chloride": {
+    "Injection 0.9% (Normal Saline)": [
+      "10ml",
+      "20ml"
+    ],
+    "Injection": [
+      "30%- 30mg in 10ml"
+    ]
+  },
+  "Ascorbic Acid (Vitamin C )": {
+    "Drops": [
+      "200mg/ml"
+    ],
+    "Injection": [
+      "50mg/ml in 2ml ampoule"
+    ],
+    "Tablet": [
+      "100mg",
+      "500mg",
+      "1g"
+    ]
+  },
+  "Calciferol (Ergocalciferol": {
+    "Injection": [
+      "300",
+      "000units/ml in 2ml ampoule"
+    ],
+    "Tablet": [
+      "(strong)",
+      "1.25mg (50, 000 units)"
+    ]
+  },
+  "Cholecalciferol (Vitamin D3)": {
+    "Capsule": [
+      "250mcg"
+    ],
+    "Injection": [
+      "(oily)",
+      "300",
+      "000 IU/ml"
+    ]
+  },
+  "Cyanocobalamine (vitamin B12)": {
+    "Injection": [
+      "100mcg/ml",
+      "1000mcg/ml in"
+    ]
+  },
+  "Folic Acid": {
+    "Injection": [
+      "5mg/ml in 1ml ampoule."
+    ],
+    "Tablet": [
+      "200mcg",
+      "1mg",
+      "5mg"
+    ]
+  },
+  "Nicotinamide": {
+    "Injection": [
+      "5mg/ml",
+      "100mg/ml in 1ml ampoule"
+    ],
+    "Tablet": [
+      "100mg"
+    ]
+  },
+  "Nicotinic Acid": {
+    "Injection": [
+      "50mg/ml in 1ml ampoule"
+    ],
+    "Tablet": [
+      "50mg"
+    ]
+  },
+  "Pyridoxine Hydrochloride": {
+    "Injection": [
+      "50mg/ml in 2ml ampoule",
+      "150mg/ml"
+    ]
+  },
+  "Thiamine Hydrochloride": {
+    "Injection": [
+      "50mg/ml in 2ml ampoule"
+    ]
+  },
+  "Vitamin A": {
+    "Capsule": [
+      "25",
+      "000IU",
+      "50",
+      "100"
+    ],
+    "Tablet": [
+      "50",
+      "000IU",
+      "100",
+      "200"
+    ],
+    "Injection": [
+      "under 200",
+      "000IU/ml"
+    ]
+  },
+  "Vitamin E (Tocopherol)": {
+    "Injection": [
+      "50mg/ml in 2ml ampoule"
+    ],
+    "Tablet": [
+      "100mg; 100mg (Chewable)"
+    ]
+  },
+  "Vitamin A+D": {
+    "Capsule": [
+      "4",
+      "000 IU + 400 IU"
+    ]
+  },
+  "Cetirizine": {
+    "Oral solution": [
+      "1mg/ml"
+    ],
+    "Tablet": [
+      "5mg",
+      "10mg"
+    ]
+  },
+  "Chlorpheniramine Maleate": {
+    "Syrup": [
+      "2mg/5ml"
+    ],
+    "Tablet": [
+      "2mg",
+      "4mg",
+      "6mg"
+    ]
+  },
+  "Dexchlorpheniramine Maleate": {
+    "Tablet": [
+      "2mg",
+      "4mg",
+      "6mg"
+    ],
+    "Syrup": [
+      "2mg/5ml"
+    ]
+  },
+  "Diphenhydramine Hydrochloride": {
+    "Capsule": [
+      "25mg",
+      "50mg"
+    ],
+    "Elixir": [
+      "12.5mg/5ml"
+    ],
+    "Injection": [
+      "50mg/ml in 1ml ampoule"
+    ]
+  },
+  "Loratadine": {
+    "Syrup": [
+      "5mg/5ml"
+    ],
+    "Tablet": [
+      "10mg"
+    ]
+  },
+  "Pheniramine Aminosalicylate": {
+    "Tablet": [
+      "50mg",
+      "75mg"
+    ]
+  },
+  "Chloroamphenicol": {
+    "Eye ointment": [
+      "1%",
+      "5%"
+    ],
+    "Eye": [
+      "drops",
+      "0.4%",
+      "0.5%",
+      "1%",
+      "5%"
+    ]
+  },
+  "Gentamycin": {
+    "Eye drops": [
+      "0.3%"
+    ],
+    "Cream": [
+      "0.1%"
+    ],
+    "Ointment": [
+      "0.3%"
+    ]
+  },
+  "Oxytetracycline Hydrochloride": {
+    "Eye ointment": [
+      "0.5%"
+    ],
+    "Eye drops": [
+      "5mg +15mg + 10",
+      "000U/ml"
+    ],
+    "Ear drop": [
+      "5mg +15mg+10.000U/ml"
+    ]
+  },
+  "Tetracycline": {
+    "Eye ointment": [
+      "1%"
+    ],
+    "Eye": [
+      "drops",
+      "1%"
+    ],
+    "Ointment": [
+      "3%"
+    ]
+  },
+  "Oxymetazoline Hydrochloride": {
+    "Eye drops": [
+      "0.025%",
+      "0.05%"
+    ],
+    "Jelly": []
+  },
+  "Tetrahydrozoline Hydrochloride": {
+    "Eye drops": [
+      "0.05%"
+    ]
+  },
+  "Bupivacaine Hydrochloride": {
+    "Injection": [
+      "0.5%",
+      "0.75%",
+      "in 10ml vial"
+    ]
+  },
+  "Artificial tear(Carboxylmethyl": {
+    "Drops": [
+      "Ointment"
+    ]
+  },
+  "Amyl-Meta-Cresol": {
+    "Lozenges": [
+      "0.6mg + 1.2mg"
+    ]
+  },
+  "Chlorhexidine Gluconate": {
+    "Oral Solution": [
+      "0.12%"
+    ],
+    "Solution": [
+      "1.5%+15%",
+      "0.3%+3%w/v"
+    ]
+  },
+  "Dequalinium Chloride": {
+    "Lozenge": [
+      "0.25mg"
+    ]
+  },
+  "Gentian Violet": {
+    "Solution": [
+      "1%",
+      "0.5%"
+    ]
+  },
+  "Hexetidine*": {
+    "Solution": [
+      "0.1%"
+    ]
+  },
+  "Hexidine": {
+    "Oral Solution": [
+      "0.1gm/100ml",
+      "0.2%"
+    ]
+  },
+  "Hydrogen Peroxide": {
+    "Solution": [
+      "1.5%",
+      "3%",
+      "6%"
+    ]
+  },
+  "Menthol + Eucalyptus Oil": {
+    "Inhalation": [
+      "2% +10% 7%"
+    ]
+  },
+  "Mometasone Furoate": {
+    "Intranasal spray": [
+      "0.05%"
+    ]
+  },
+  "Povidone-Iodine": {
+    "Solution": [
+      "1%"
+    ]
+  },
+  "Pseudoephedrine Hydrochloride": {
+    "Syrup": [
+      "30mg/ml"
+    ]
+  },
+  "Pseudoephedrine +Loratadine": {
+    "Tablet": [
+      "120mg +5mg"
+    ]
+  },
+  "Saline Solution": {
+    "Solution": [
+      "0.09%"
+    ]
+  },
+  "Thymol + Methylsalsilate": {
+    "Oral Solution": [
+      "0.639gm +0.6gm +27%"
+    ]
+  },
+  "Xylometazoline Hydrochloride": {
+    "Spray": [
+      "0.025%",
+      "0.05%"
+    ],
+    "Solution": [
+      "(Nose drops)",
+      "0.05%",
+      "0.1%"
+    ]
+  },
+  "Acetic Acid": {
+    "Solution (ear drops)": [
+      "2%"
+    ]
+  },
+  "Oxytetracycline": {
+    "Ear drop": [
+      "0.5%"
+    ]
+  },
+  "Benzoic Acid +Salicylic Acid": {
+    "Ointment": [
+      "6% +3%",
+      "12% +6%"
+    ]
+  },
+  "Benzyl Benzoate": {
+    "Lotion": [
+      "25%"
+    ]
+  },
+  "Gamabenzene Hexachloride": {
+    "Cream": [
+      "1%"
+    ]
+  },
+  "Malathion": {
+    "Shampoo": [
+      "1%"
+    ]
+  },
+  "Salicylic Acid": {
+    "Ointment": [
+      "2%",
+      "5%",
+      "10%"
+    ]
+  },
+  "Selenium Sulphide": {
+    "Suspension": [
+      "2.5%"
+    ]
+  },
+  "Silver Sulphadiazine": {
+    "Cream": [
+      "1%"
+    ]
+  },
+  "Sulphur": {
+    "Ointment": [
+      "5%",
+      "10%"
+    ]
+  },
+  "Zinc Undecenoate": {
+    "Ointment": [
+      "20% +5%"
+    ],
+    "Powder": [
+      "(aerosol)",
+      "20% +2%"
+    ]
+  },
+  "Dexamethasone NaPO": {
+    "4       Cream": [
+      "0.1%"
+    ]
+  },
+  "Fluocortolone Pivalate": {
+    "Cream": [
+      "1mg +20mg/1gm"
+    ]
+  },
+  "Hydrocortisone Acetate": {
+    "Cream": [
+      "Ointment",
+      "1%"
+    ]
+  },
+  "Methyl Predinosolone": {
+    "Ointment": [
+      "Cream",
+      "0.1%"
+    ]
+  },
+  "Clioquinol + Hydrocortisone": {
+    "Cream": [
+      "Ointment",
+      "3% +0.5%",
+      "3% +1%"
+    ]
+  },
+  "Clotrimazole + Hydrocortisone": {
+    "Cream": [
+      "Ointment",
+      "1% +1%"
+    ]
+  },
+  "Dexamethasone Acetate": {
+    "Cream": [
+      "0.4mg +100mg"
+    ]
+  },
+  "Adapalene": {
+    "Gel": [
+      "0.1%"
+    ]
+  },
+  "Azelaic Acid": {
+    "Cream": [
+      "20%"
+    ]
+  },
+  "Benzoyl Peroxide": {
+    "Gel": [
+      "2.5%",
+      "5%",
+      "10%"
+    ],
+    "Solution": [
+      "2.5%",
+      "5%",
+      "10%"
+    ]
+  },
+  "Camphor": {
+    "Cream": [
+      "Lotion",
+      "Solution"
+    ]
+  },
+  "Coal Tar + Salicylic Acid": {
+    "Ointment": [
+      "2%+5%",
+      "2%+10%"
+    ]
+  },
+  "Glutaraldehyde": {
+    "Solution": [
+      "10%",
+      "2%"
+    ]
+  },
+  "Podophyllin": {
+    "Solution": [
+      "25%"
+    ]
+  },
+  "Salicylic Acid + Lactic Acid": {
+    "Tincture": [
+      "2gm+0.5gm+0.2gm/10gm"
+    ]
+  },
+  "Silver Nitrate +Potassium": {
+    "Ointment": [
+      "95% +5%"
+    ]
+  },
+  "Ichthammol": {
+    "Ointment": [
+      "10%",
+      "20%"
+    ]
+  },
+  "Zinc Oxide": {
+    "Lotion": [
+      "15%"
+    ],
+    "Ointment": [
+      "15%"
+    ]
+  },
+  "Zinc Oxide +Talc": {
+    "Paste": [
+      "15% +25%"
+    ]
+  },
+  "Calamine": {
+    "Lotion": [
+      "5%"
+    ]
+  },
+  "Calamine + Zinc Oxide": {
+    "Cream": [
+      "4%+3%"
+    ],
+    "Lotion": [
+      "15%+5%"
+    ]
+  },
+  "Crotamiton": {
+    "Cream": [
+      "10%"
+    ],
+    "Lotion": [
+      "10%"
+    ]
+  },
+  "Ethyl Alcohol": {
+    "Solution": [
+      "70%"
+    ]
+  },
+  "Iodine": {
+    "Solution": [
+      "2%"
+    ]
+  },
+  "Potassium Permanganate": {
+    "Tablet (for solution)": [
+      "50mg",
+      "120mg",
+      "200mg"
+    ]
+  },
+  "Povidone Iodine": {
+    "Solution": [
+      "4%",
+      "7.5%",
+      "10%"
+    ]
+  },
+  "Aminacrine(Aminoacridine)": {
+    "Cream": [
+      "0.0695% +2%"
+    ]
+  },
+  "Urea": {
+    "Cream": [
+      "10%",
+      "15%",
+      "20%",
+      "40%"
+    ]
+  },
+  "Acetylcysteine": {
+    "Injection": [
+      "200mg/ml in 10ml ampoule"
+    ]
+  },
+  "Apomorphine Hydrochloride": {
+    "Injection": [
+      "3mg/ml in 1ml ampoule"
+    ]
+  },
+  "Atropine Sulphate": {
+    "Injection": [
+      "1mg/ml in 1ml ampoule"
+    ]
+  },
+  "Calcium Gluconate, Levulinate or": {
+    "Injection": [
+      "10% in 10ml ampoule"
+    ]
+  },
+  "Desferrioxamine Mesylate": {
+    "Powder for injection": [
+      "0.5g in vial"
+    ]
+  },
+  "Digoxin Immune Fab (Ovine)": {
+    "Powder for injection": [
+      "40mg"
+    ]
+  },
+  "Dimercaprol": {
+    "Injection": [
+      "5% in 2ml ampoule"
+    ]
+  },
+  "Flumazenil": {
+    "Injection": [
+      "0.1mg/ml in 5ml ampoule"
+    ]
+  },
+  "Ipecac": {
+    "Syrup": [
+      "7% powdered Ipecac"
+    ]
+  },
+  "Methionine": {
+    "Tablet": [
+      "250mg"
+    ]
+  },
+  "Methylene Blue": {
+    "Injection": [
+      "1% in 10ml ampoule"
+    ]
+  },
+  "Naloxone Hydrochloride": {
+    "Injection": [
+      "0.02mg/ml in 2ml ampoule"
+    ]
+  },
+  "Penicillamine": {
+    "Capsule": [
+      "250mg"
+    ]
+  },
+  "Physostigmine Salicylate": {
+    "Injection": [
+      "1mg/ml in 1ml and 2ml ampoule"
+    ]
+  },
+  "Phytomenadione (Vitamin K)": {
+    "Injection": [
+      "10mg/ml in 1ml ampoule"
+    ]
+  },
+  "Pralidoxime Chloride": {
+    "Powder for injection": [
+      "1g/vial"
+    ],
+    "Tablet": [
+      "500mg"
+    ]
+  },
+  "Protamine Sulphate": {
+    "Injection": [
+      "10mg/ml in 5ml ampoule;"
+    ]
+  },
+  "Sodium Calcium Edetate": {
+    "Injection": [
+      "200mg/ml in 5ml ampoule"
+    ]
+  },
+  "Sodium Nitrite": {
+    "Injection": [
+      "3% (30mg/ml)"
+    ]
+  },
+  "Sodium Polystyrene Sulphonate": {
+    "Powder": [
+      "15gm"
+    ]
+  },
+  "Sodium Thiosulphate": {
+    "Injection": [
+      "10% in 50ml ampoule"
+    ]
+  },
+  "Universal Antidote": {
+    "Powder": [
+      "2parts+1part+1part"
+    ]
+  },
+  "BCG Vaccine": {
+    "Injection": [
+      "500",
+      "000organisms/ml in0.05ml & 0.1ml"
+    ]
+  },
+  "Diphtheria Antitoxin": {
+    "Injection": [
+      "2000units/ml in 5ml"
+    ]
+  },
+  "Diphtheria and Tetanus Toxoid": {
+    "Injection": [
+      "0.5ml"
+    ]
+  },
+  "Diphtheria, Tetanus Toxoid and": {
+    "Injection": [
+      "0.5ml"
+    ]
+  },
+  "Gas Gangrene Antitoxin, mixed": {
+    "Injection": [
+      "25",
+      "000 units in 20ml"
+    ]
+  },
+  "Haemophilus Influenzae": {
+    "Injection": [
+      "0.5ml"
+    ]
+  },
+  "Hepatitis B Vaccine, inactivated": {
+    "Injection": [
+      "16.5% in 2ml and 10ml"
+    ]
+  },
+  "Hepatitis B Vaccine": {
+    "Injection": [
+      "0.5ml"
+    ]
+  },
+  "Human Antirabies": {
+    "Injection": [
+      "150IU/ml in 2ml"
+    ]
+  },
+  "Influenza Virus Vaccine": {
+    "Injection": [
+      "0.5ml"
+    ]
+  },
+  "Measles Virus Vaccine": {
+    "Injection": [
+      "0.5ml"
+    ]
+  },
+  "Meningococcal": {
+    "Injection": [
+      "0.5ml"
+    ]
+  },
+  "Pentavalent(Diphtheria, Pertusis,": {
+    "Injection": [
+      "0.5 ml"
+    ]
+  },
+  "Pneumoccocal Polysaccharide": {
+    "Injection": [
+      "0.5ml"
+    ]
+  },
+  "Poliomyelitis Vaccine": {
+    "Oral": [
+      "0.5ml",
+      "10ml and 20ml"
+    ]
+  },
+  "Rabies Antiserum, Equine": {
+    "Injection": [
+      "200units in 5ml"
+    ]
+  },
+  "Rabies Vaccine": {
+    "Injection": [
+      "100ml in vial"
+    ]
+  },
+  "Rabies Vaccine Duck Embryo": {
+    "Injection": [
+      "100ml in vial"
+    ]
+  },
+  "Rabies (Human Diploid Cell)": {
+    "Injection": [
+      "2.5IU/ml"
+    ]
+  },
+  "Rota Virus Vaccine Monovalent": {
+    "Oral solution": [
+      "2ml"
+    ]
+  },
+  "Scorpion Venon Antisera": {
+    "Injection": [
+      "0.5ml"
+    ]
+  },
+  "Snake Venoum Antiserum": {
+    "Injection": [
+      "10ml"
+    ]
+  },
+  "Tetanus Antitoxin, Equine": {
+    "Injection": [
+      "1500Units",
+      "3000Units",
+      "20000Units"
+    ]
+  },
+  "Tetanus Immune Human": {
+    "Injection": [
+      "3000Units"
+    ]
+  },
+  "Tetanus Toxoid": {
+    "Injection": [
+      "0.5ml",
+      "1ml"
+    ]
+  },
+  "Aluminum Sulphate + Calcium": {
+    "Water treatment powder in the ratio of 23:1:1": []
+  },
+  "Anticoagulant Citrate (ACD": {
+    "Solution": [
+      "1.32gm +0.44gm +1.47gm"
+    ]
+  },
+  "Calcium Hypochlorite + Iron": {
+    "Water treatment Powder": []
+  },
+  "Formaldehyde": {
+    "Solution": [
+      "3%",
+      "8% (w/w or v/v)"
+    ]
+  },
+  "Halazone": {
+    "Tablet": [
+      "4mg"
+    ]
+  },
+  "Saccharin": {
+    "Tablet": []
+  },
+  "Sodium Dichloroisocyanurate": {
+    "Tablet": [
+      "67mg",
+      "75mg"
+    ]
+  }
+}

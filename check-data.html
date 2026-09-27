@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<body>
+<script type="module">
+import { db } from "./firebase.js";
+import {
+  collection,
+  getDocs
+} from "https://www.gstatic.com/firebasejs/12.1.0/firebase-firestore.js";
+
+const patients = await getDocs(collection(db, "patients"));
+const dispensing = await getDocs(collection(db, "dispensing"));
+
+console.log("PATIENTS:", patients.size);
+console.log("DISPENSING:", dispensing.size);
+
+patients.forEach(d => {
+  const x = d.data();
+  console.log("PATIENT:", d.id, x.patientId, x.cardNumber, x.name, x.service);
+});
+
+dispensing.forEach(d => {
+  const x = d.data();
+  console.log(
+    "DISPENSING:",
+    d.id,
+    x.patientId || "-",
+    x.patientCardNumber || "-",
+    x.patientName || "-",
+    x.quantity || 0,
+    x.date || "-"
+  );
+});
+</script>
+</body>
+</html>

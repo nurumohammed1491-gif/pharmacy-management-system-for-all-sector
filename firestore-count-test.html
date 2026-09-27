@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Firestore Count Test</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      line-height: 1.6;
+    }
+
+    h1 {
+      font-size: 22px;
+    }
+
+    .box {
+      padding: 15px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    .count {
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    button {
+      padding: 12px 18px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    #status {
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Firestore Collection Count Test</h1>
+
+<button id="testBtn">🔄 Test Firestore</button>
+
+<div class="box">
+  <strong>Medicines</strong>
+  <div id="medicinesCount" class="count">-</div>
+</div>
+
+<div class="box">
+  <strong>Inventory</strong>
+  <div id="inventoryCount" class="count">-</div>
+</div>
+
+<div class="box">
+  <strong>Bin Card</strong>
+  <div id="binCardCount" class="count">-</div>
+</div>
+
+<div class="box">
+  <strong>Status</strong>
+  <div id="status">Not tested yet.</div>
+</div>
+
+<script type="module">
+  import { db } from "./firebase.js";
+
+  import {
+    collection,
+    getDocs
+  } from "https://www.gstatic.com/firebasejs/12.1.0/firebase-firestore.js";
+
+  const medicinesCount =
+    document.getElementById("medicinesCount");
+
+  const inventoryCount =
+    document.getElementById("inventoryCount");
+
+  const binCardCount =
+    document.getElementById("binCardCount");
+
+  const status =
+    document.getElementById("status");
+
+  async function testFirestore() {
+    status.textContent = "Reading Firestore...";
+
+    try {
+      const medicinesSnapshot =
+        await getDocs(
+          collection(db, "medicines")
+        );
+
+      const inventorySnapshot =
+        await getDocs(
+          collection(db, "inventory")
+        );
+
+      const binCardSnapshot =
+        await getDocs(
+          collection(db, "binCard")
+        );
+
+      medicinesCount.textContent =
+        medicinesSnapshot.size;
+
+      inventoryCount.textContent =
+        inventorySnapshot.size;
+
+      binCardCount.textContent =
+        binCardSnapshot.size;
+
+      status.textContent =
+        "✅ Firestore read successful.\n\n" +
+        "Medicines: " +
+        medicinesSnapshot.size + "\n" +
+        "Inventory: " +
+        inventorySnapshot.size + "\n" +
+        "Bin Card: " +
+        binCardSnapshot.size;
+
+      console.log(
+        "FIRESTORE COUNT TEST:",
+        {
+          medicines: medicinesSnapshot.size,
+          inventory: inventorySnapshot.size,
+          binCard: binCardSnapshot.size
+        }
+      );
+
+    } catch (error) {
+      console.error(
+        "FIRESTORE COUNT TEST ERROR:",
+        error
+      );
+
+      status.textContent =
+        "❌ Firestore read failed.\n\n" +
+        "Code: " +
+        (error?.code || "none") +
+        "\n\nMessage: " +
+        (error?.message || error);
+    }
+  }
+
+  document
+    .getElementById("testBtn")
+    .addEventListener(
+      "click",
+      testFirestore
+    );
+
+  testFirestore();
+</script>
+
+</body>
+</html>

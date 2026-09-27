@@ -1,0 +1,4626 @@
+[
+  {
+    "genericName": "Aluminum hydroxide + S Magnesium hydroxide T + Sodium alginate + 5 Simethicone b",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Antacids and Antiflatulents",
+    "dosageFormStrength": "uspension: (125mg + 250mg + 100mg + 50mg)/5ml ablet (chewable): 200mg + 400mg + 100mg + 0mg e used as an alternative.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Aluminum hydroxide + T Magnesium trisillicate",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Antacids and Antiflatulents",
+    "dosageFormStrength": "ablet (chewable): 120mg + 250 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Simethicone T O",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Antacids and Antiflatulents",
+    "dosageFormStrength": "ablet (chewable): 80mg ral drop: 40mg/ml, 66.6mg/ml,",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Cimetidine I",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Antiulcer Medicines",
+    "dosageFormStrength": "njection: 100mg/ml in 2ml ampoule",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Famotidine T",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Antiulcer Medicines",
+    "dosageFormStrength": "ablet: 20mg, 40mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Omeprazole T P P",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Antiulcer Medicines",
+    "dosageFormStrength": "ablet/Capsule: 10 mg, 20 mg, 40mg owder for injection: 40 mg in vial owder for oral liquid: 20 mg, 40 mg sachets",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Octreotide I 5",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Medicines for Upper GI Bleeding",
+    "dosageFormStrength": "njection: 50mcg/ml, 100mcg/ml, 200mcg/ml, 00mcg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Omeprazole P",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Medicines for Upper GI Bleeding",
+    "dosageFormStrength": "owder for injection: 40 mg in vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Propranolol T",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Medicines for Upper GI Bleeding",
+    "dosageFormStrength": "ablet:10mg, 20mg, 40mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Pantoprazole I T",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Medicines for Upper GI Bleeding",
+    "dosageFormStrength": "njection: 40 mg/vial ablet: 20mg, 40 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Hyoscine (Scopolamine) I butyl bromide T S",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Antispasmodics",
+    "dosageFormStrength": "njection: 20mg/ml ablet: 10mg yrup: 5mg/5ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Hyoscine (Scopolamine) I hydrobromide T T S. No Generic name",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Antispasmodics",
+    "dosageFormStrength": "njection: 0.4mg/ml, 0.6mg/ml in 1ml ampoule ransdermal patches: 2.1mg/72 hours ablet: 0.6mg Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Aprepitant",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Antiemetic Medicines",
+    "dosageFormStrength": "Capsule: 80 mg, 125 mg, 165 mg Powder for oral suspension: 125 mg in sachet",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Chlorpromazine hydrochloride",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Antiemetic Medicines",
+    "dosageFormStrength": "Drops: 25mg/ml Tablet: 25mg, 100mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Dimenhydrinate",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Antiemetic Medicines",
+    "dosageFormStrength": "Tablet: 50mg Injection solution: 50mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Dexamethasone",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Antiemetic Medicines",
+    "dosageFormStrength": "Injection: 4mg/ml Oral liquid: 0.5 mg/5 ml, 2 mg/5 ml Oral solid:0.5 mg, 0.75 mg, 1.5 mg, 4 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Doxylamine + Vitamin B6 (pyridoxine)",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Antiemetic Medicines",
+    "dosageFormStrength": "Tablet: 10mg + 10mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Metoclopramide hydrochloride",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Antiemetic Medicines",
+    "dosageFormStrength": "Drops: 0.2mg/0.05ml Injection: 1mg/ml, 5mg/ml in 2ml ampoule Syrup: 5mg/5ml Tablet: 10mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ondansetron",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Antiemetic Medicines",
+    "dosageFormStrength": "Injection: 2 mg/ml in 2 ml Oral liquid: 4 mg base/5 ml Tablet: 4 mg, 8mg, 24mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Bisacodyl",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Cathartics and Laxatives",
+    "dosageFormStrength": "Suppository: 5mg, 10mg Tablet: 5mg, 10mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Castor oil",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Cathartics and Laxatives",
+    "dosageFormStrength": "Liquid (100%): 30ml, 60ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Glycerin",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Cathartics and Laxatives",
+    "dosageFormStrength": "Suppository: 1gm, 1.36gm, 2gm, 2.76gm",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Lactulose",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Cathartics and Laxatives",
+    "dosageFormStrength": "Enema: 300ml lactulose + + 700ml water Oral solution: 10g/15ml, 3.35gm/5ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Polyethylene glycol (PEG)",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Cathartics and Laxatives",
+    "dosageFormStrength": "Powder: 17gm per oral dose",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Document No. EFDA/GDL/067 S. No Generic name D",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Cathartics and Laxatives",
+    "dosageFormStrength": "Version No. 007 osage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Loperamide T",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Medicines Used in Diarrhea",
+    "dosageFormStrength": "ablet/Capsule: 2mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Oral Rehydration Salts P c G S C P C O G S P T",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Medicines Used in Diarrhea",
+    "dosageFormStrength": "owder for dilution, each sachet for 1 liter ontains: lucose: 75 mEq odium: 75 mEq or mmol/L hloride: 65 mEq or mmol/L otassium: 20 mEq or mmol/L itrate: 10 mmol/L smolarity: 245 mOsm/L lucose: 13.5 g/L odium chloride: 2.6 g/L otassium chloride: 1.5 g/L risodium citrate dihydrate: 2.9 g/L",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "ReSoMal (Rehydration F Solution for Malnutrition) G S P C T",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Medicines Used in Diarrhea",
+    "dosageFormStrength": "or each sachet for 2 liter contains lucose: 125 mmol/L odium: 45 mmol/L otassium: 40 mmol/L hloride: 70 mmol/L otal Osmolarity: 294mEq/liter",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Zinc sulfate T O r",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Medicines Used in Diarrhea",
+    "dosageFormStrength": "ablet (dispersible): 10mg,20mg ral liquid: 10mg/unit ehydration salts (co-packaged ORS/zinc)",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Betamethasone valerate O + Phenylephrine hydrochloride + Lidocaine hydrochloride",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Medicines Used for Hemorrhoids",
+    "dosageFormStrength": "intment/cream: 0.5mg + 1mg + 25mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Hydrocortisone + Sup Framycetin + Cinchocaine + Oin Esculoside S. No Generic name",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Medicines Used for Hemorrhoids",
+    "dosageFormStrength": "pository: 5mg + 10mg + 5mg + 10mg tment/cream: 15g/30g Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Azathioprine",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Medicines Used for Inflammatory Bowel Disease",
+    "dosageFormStrength": "Tablet: 25mg, 50mg Oral liquid: 10mg/ml Powder for injection (as sodium salt): 50mg, 100mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Budesonide",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Medicines Used for Inflammatory Bowel Disease",
+    "dosageFormStrength": "Tablet: 3mg, 6 mg, 9 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Methylprednisolone",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Medicines Used for Inflammatory Bowel Disease",
+    "dosageFormStrength": "Injection (as sodium succinate): 40mg/ml, 80mg/ ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Sulfasalazine",
+    "aware": "",
+    "category": "Gastrointestinal Medicines",
+    "subcategory": "Medicines Used for Inflammatory Bowel Disease",
+    "dosageFormStrength": "Tablet: 500mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Candesartan",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Medicines for Heart Failure",
+    "dosageFormStrength": "Tablet: 4mg, 8mg, 16mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Captopril",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Medicines for Heart Failure",
+    "dosageFormStrength": "Tablet: 12.5mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Dapagliflozin",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Medicines for Heart Failure",
+    "dosageFormStrength": "Tablet: 5mg, 10mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Digoxin",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Medicines for Heart Failure",
+    "dosageFormStrength": "Elixir: 0.05mg/ml Injection: 0.25 mg/ml in 2ml ampoule Tablet:0.0625 mg, 0.125 mg, 0.25mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Enalapril",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Medicines for Heart Failure",
+    "dosageFormStrength": "Tablet: 2.5mg, 5mg, 10mg, 20mg Oral liquid (as hydrogen maleate): 1 mg per ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Furosemide",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Medicines for Heart Failure",
+    "dosageFormStrength": "Injection: 10 mg/ml in 2ml ampoule Oral liquid: 20 mg/5ml, 50 mg/5ml Tablet: 20mg, 40 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Hydrochlorothiazide",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Medicines for Heart Failure",
+    "dosageFormStrength": "Oral liquid: 50 mg/5ml Tablet: 25mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Metoprolol succinate",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Medicines for Heart Failure",
+    "dosageFormStrength": "Tablet: 25mg, 50mg,100mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Norepinephrine",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Medicines for Heart Failure",
+    "dosageFormStrength": "Injection: 1mg/1ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Sacubitril + Valsartan",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Medicines for Heart Failure",
+    "dosageFormStrength": "Tablet: 24mg + 26mg, 49mg + 51mg, 97mg + 103mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Spironolactone",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Medicines for Heart Failure",
+    "dosageFormStrength": "Tablet: 25mg Oral liquid: 5mg/5ml, 10mg/5ml, 25mg/5ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Document No. EFDA/GDL/067 S. No Generic name",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Medicines for Heart Failure",
+    "dosageFormStrength": "Version No. 007 Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Adenosine",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Antiarrhythmics",
+    "dosageFormStrength": "Injection: 3mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Amiodarone",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Antiarrhythmics",
+    "dosageFormStrength": "Tablet: 100mg, 200mg, 400mg Injection: 50mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Atropine",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Antiarrhythmics",
+    "dosageFormStrength": "Injection, 0.1mg/ml, 1mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Digoxin",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Antiarrhythmics",
+    "dosageFormStrength": "Elixir: 0.05mg/ml Injection: 0.25 mg/ml in 2mlampoule Tablet: 0.0625mg, 0.125mg, 0.25mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Lidocaine hydrochloride",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Antiarrhythmics",
+    "dosageFormStrength": "Injection: 5mg/ml, 10mg/ml, 20mg/ml in 20ml vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Metoprolol tartrate",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Antiarrhythmics",
+    "dosageFormStrength": "Injection: 1mg/ml,5mg/ml Tablet: 25mg, 50mg, 100mg alternatives",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Procainamide",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Antiarrhythmics",
+    "dosageFormStrength": "Injection: 100mg/ml, 500mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Verapamil",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Antiarrhythmics",
+    "dosageFormStrength": "Injection: 2.5mg/ml in 2ml ampoule Tablet: 40mg, 80mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Amlodipine",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Antihypertensives",
+    "dosageFormStrength": "Tablet: 2.5mg, 5mg, 10mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Candesartan",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Antihypertensives",
+    "dosageFormStrength": "Tablet: 8mg,16mg 1 inhibitors (ARBs) can be used as alternatives",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Carvedilol",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Antihypertensives",
+    "dosageFormStrength": "Tablet: 3.125mg, 6.25mg, 12.5mg, 25mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Enalapril",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Antihypertensives",
+    "dosageFormStrength": "Tablet: 2.5mg, 5mg,10mg, 20mg Oral liquid: 1 mg/mL (as hydrogen maleate)",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Hydralazine",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Antihypertensives",
+    "dosageFormStrength": "Injection: 20mg/ml in 1ml ampoule",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Hydrochlorothiazide",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Antihypertensives",
+    "dosageFormStrength": "Tablet: 25mg, 50mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Labetalol",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Antihypertensives",
+    "dosageFormStrength": "Injection: 5mg/ml, 100mg/20ml Tablet: 100mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Lisinopril + Amlodipine",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Antihypertensives",
+    "dosageFormStrength": "Tablet: 10 mg + 5 mg, 20 mg + 5 mg, 20 mg + 10 mg.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Lisinopril + Hydrochlorothiazide S. No Generic name",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Antihypertensives",
+    "dosageFormStrength": "Tablet: 10 mg + 12.5 mg, 20 mg + 12.5 mg, 20 mg + 25 mg. Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Metoprolol succinate",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Antihypertensives",
+    "dosageFormStrength": "Tablet: 25mg, 50mg, 100mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Methyldopa",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Antihypertensives",
+    "dosageFormStrength": "Tablet: 250mg, 500mg induced hypertension.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Furosemide",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Diuretics",
+    "dosageFormStrength": "Injection: 10mg/ml in 2ml ampoule Tablet: 40mg Oral liquid: 20 mg/5ml, 50mg/5ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Hydrochlorthiazide",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Diuretics",
+    "dosageFormStrength": "Tablet: 25mg, 50mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Mannitol",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Diuretics",
+    "dosageFormStrength": "Injection: 10%, 20%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Spironolactone",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Diuretics",
+    "dosageFormStrength": "Tablet: 25mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Glyceryl trinitrate (Nitroglycerine)",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Medicines Used for Angina/Ischemic Heart Disease",
+    "dosageFormStrength": "Tablet (sublingual): 0.3mg, 0.5mg Tablet (sustained release): 2.5mg Injection: 5mg/ml Spray: 400mcg/spray",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Metoprolol succinate",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Medicines Used for Angina/Ischemic Heart Disease",
+    "dosageFormStrength": "Table: 25mg, 50mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Metoprolol tartrate",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Medicines Used for Angina/Ischemic Heart Disease",
+    "dosageFormStrength": "Injection: 1mg/ml, 5mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ranolazine",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Medicines Used for Angina/Ischemic Heart Disease",
+    "dosageFormStrength": "Tablet: 375mg, 500mg, 750mg, 1000mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Verapamil",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Medicines Used for Angina/Ischemic Heart Disease",
+    "dosageFormStrength": "Tablet: 40mg, 80mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Adrenaline (Epinephrine)",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Medicine Used for Vascular Shock",
+    "dosageFormStrength": "Injection (as hydrochloride or hydrogen tartrate): 1 mg/ml in 1ml ampoule. Injection (as acid tartrate or hydrochloride): 100 micrograms/ml in 10 ml ampoule",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Dopamine hydrochloride",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Medicine Used for Vascular Shock",
+    "dosageFormStrength": "Injection: 40mg/ml in 5ml ampoule",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Noradrenaline (Norepinephrine)",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Medicine Used for Vascular Shock",
+    "dosageFormStrength": "Injection: 1mg/ml in 4ml ampoule",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Document No. EFDA/GDL/067 S. No Generic name D",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Medicine Used for Vascular Shock",
+    "dosageFormStrength": "Version No. 007 osage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Sildenafil citrate T S CV. 800 Lipid-lowering Agents",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Medicines Used for Pulmonary Hypertension",
+    "dosageFormStrength": "ablet: 25mg, 50mg, 100mg uspension: 10mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Atorvastatin T",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Medicines Used for Pulmonary Hypertension",
+    "dosageFormStrength": "ablet: 10mg, 20mg, 40mg, 80mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Omega-3 fatty acid C",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Medicines Used for Pulmonary Hypertension",
+    "dosageFormStrength": "apsule: 1gm",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Acetylsalicylic acid T (Aspirin) 3",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Antiplatelates",
+    "dosageFormStrength": "ablet (enteric coated): 75mg, 81mg, 100mg, 00mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Clopidogrel T",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "Antiplatelates",
+    "dosageFormStrength": "ablet: 75mg, 300mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Alteplase P",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "0. Thrombolytic Agents",
+    "dosageFormStrength": "owder for injection: 10mg, 20mg, 50mg in vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Streptokinase P",
+    "aware": "",
+    "category": "Cardiovascular Medicines",
+    "subcategory": "0. Thrombolytic Agents",
+    "dosageFormStrength": "owder for injection: 1.5 million IU in vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Codeine phosphate T",
+    "aware": "",
+    "category": "Respiratory Medicines",
+    "subcategory": "Antitussive/Expectorant",
+    "dosageFormStrength": "ablet: 15mg, 30mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Dextromethorphan S hydrobromide",
+    "aware": "",
+    "category": "Respiratory Medicines",
+    "subcategory": "Antitussive/Expectorant",
+    "dosageFormStrength": "yrup: 15mg/5ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Guaifenesin S",
+    "aware": "",
+    "category": "Respiratory Medicines",
+    "subcategory": "Antitussive/Expectorant",
+    "dosageFormStrength": "yrup: 100mg/5ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Adrenaline (Epinephrine) I m",
+    "aware": "",
+    "category": "Respiratory Medicines",
+    "subcategory": "Anti-asthmatic Medicines and Medicines for Chronic Obstructive Pulmonary",
+    "dosageFormStrength": "njection (as hydrochloride or hydrogen tartrate): 1 g/ml in 1 ml ampoule",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Aminophylline I",
+    "aware": "",
+    "category": "Respiratory Medicines",
+    "subcategory": "Anti-asthmatic Medicines and Medicines for Chronic Obstructive Pulmonary",
+    "dosageFormStrength": "njection: 250mg/10ml in 10ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Beclomethasone O dipropionate d",
+    "aware": "",
+    "category": "Respiratory Medicines",
+    "subcategory": "Anti-asthmatic Medicines and Medicines for Chronic Obstructive Pulmonary",
+    "dosageFormStrength": "ral Inhalation (aerosol): 50mcg/dose, 100mcg/ ose, 200mcg/dose",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Budesonide + Formoterol D 4",
+    "aware": "",
+    "category": "Respiratory Medicines",
+    "subcategory": "Anti-asthmatic Medicines and Medicines for Chronic Obstructive Pulmonary",
+    "dosageFormStrength": "ry powder inhaler: 80 mcg + 4.5 mcg, 160 mcg +.5 mcg, 320 mcg + 9mcg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Magnesium sulfate I",
+    "aware": "",
+    "category": "Respiratory Medicines",
+    "subcategory": "Anti-asthmatic Medicines and Medicines for Chronic Obstructive Pulmonary",
+    "dosageFormStrength": "njectable solution: 40mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Hydrocortisone succinate I P S. No Generic name",
+    "aware": "",
+    "category": "Respiratory Medicines",
+    "subcategory": "Anti-asthmatic Medicines and Medicines for Chronic Obstructive Pulmonary",
+    "dosageFormStrength": "njection: 40mg/ml, 80mg/2ml owder for injection: 100mg in a vial Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ipratropium bromide",
+    "aware": "",
+    "category": "Respiratory Medicines",
+    "subcategory": "Anti-asthmatic Medicines and Medicines for Chronic Obstructive Pulmonary",
+    "dosageFormStrength": "Aerosol: 20mcg/metered dose, 40mcg/metered dose inhalation",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Oxygen",
+    "aware": "",
+    "category": "Respiratory Medicines",
+    "subcategory": "Anti-asthmatic Medicines and Medicines for Chronic Obstructive Pulmonary",
+    "dosageFormStrength": "Inhalation (medical gas)",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Prednisolone",
+    "aware": "",
+    "category": "Respiratory Medicines",
+    "subcategory": "Anti-asthmatic Medicines and Medicines for Chronic Obstructive Pulmonary",
+    "dosageFormStrength": "Tablet: 5mg Syrup: 2.5mg/5ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Salbutamol",
+    "aware": "",
+    "category": "Respiratory Medicines",
+    "subcategory": "Anti-asthmatic Medicines and Medicines for Chronic Obstructive Pulmonary",
+    "dosageFormStrength": "Inhalation (aerosol): 0.1 mg (as sulfate) per dose Respirator solution for use in nebulizers: 5 mg/mL (as sulfate). Injection: 50 micrograms/mL (as sulfate) in 5 mL ampoule.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Tiotropium",
+    "aware": "",
+    "category": "Respiratory Medicines",
+    "subcategory": "Anti-asthmatic Medicines and Medicines for Chronic Obstructive Pulmonary",
+    "dosageFormStrength": "Powder for inhalation, capsule: 18mcg Inhalation solution: 1.25 mcg, 2.5 mcg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Azathioprine",
+    "aware": "",
+    "category": "Respiratory Medicines",
+    "subcategory": "Medicines for Sarcoidosis, Intersitital Lung disease",
+    "dosageFormStrength": "Tablet: 50mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Methotrexate",
+    "aware": "",
+    "category": "Respiratory Medicines",
+    "subcategory": "Medicines for Sarcoidosis, Intersitital Lung disease",
+    "dosageFormStrength": "Tablet: 2.5mg, 5mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Prednisolone",
+    "aware": "",
+    "category": "Respiratory Medicines",
+    "subcategory": "Medicines for Sarcoidosis, Intersitital Lung disease",
+    "dosageFormStrength": "Tablet: 5mg Syrup: 2.5mg/5ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Aminophylline",
+    "aware": "",
+    "category": "Respiratory Medicines",
+    "subcategory": "Medicines for Apnea of Prematurity",
+    "dosageFormStrength": "Injection: 25mg/ml in 10ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Caffeine citrate",
+    "aware": "",
+    "category": "Respiratory Medicines",
+    "subcategory": "Medicines for Apnea of Prematurity",
+    "dosageFormStrength": "Injection: 20 mg/ mL (equivalent to 10 mg caffeine base/ mL). Oral liquid: 20 mg/ mL (equivalent to 10 mg caffeine base/ mL).",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Amoxicillin",
+    "aware": "Access",
+    "category": "Anti-infectives",
+    "subcategory": "Penicillins",
+    "dosageFormStrength": "Capsule (as trihydrate): 250mg, 500mg Oral powder for suspension (as trihydrate): 125mg/5ml, 250mg/5ml. Tablet (dispersaible): 125mg, 250mg, 500mg (as trihydrate).",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Document No. EFDA/GDL/067 S. No Generic name",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Penicillins",
+    "dosageFormStrength": "Version No. 007 Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Amoxicillin + Clavulanic acid",
+    "aware": "Access",
+    "category": "Anti-infectives",
+    "subcategory": "Penicillins",
+    "dosageFormStrength": "Injection: 500mg (as sodium salt) + 100mg (as potassium salt), 1g (as sodium salt) + 200mg (as potassium salt) in vial. Tablet (as trihydrate): 250mg + 125mg, 500mg + 125mg, 875mg + 125 mg Tablet (dispersible): 200 mg (as trihydrate) + 28.5 mg (as potassium salt); 250 mg (as trihydrate) + 62.5 mg (as potassium salt). Oral suspension: 125mg (as trihydrate) + 31.25mg (as potassium salt)/5ml, 200mg + 28.5mg/5ml, 250mg (as trihydrate) + 62.5mg (as potassium salt)/5ml, 400mg + 57mg/5ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ampicillin",
+    "aware": "Access",
+    "category": "Anti-infectives",
+    "subcategory": "Penicillins",
+    "dosageFormStrength": "Injection (as sodium salt): 250mg, 500mg, 1g in vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ampicillin + Sulbactam",
+    "aware": "Watch",
+    "category": "Anti-infectives",
+    "subcategory": "Penicillins",
+    "dosageFormStrength": "Powder for injection: 1000mg + 500mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Benzathine benzylpenicillin In (Penicillin G, Benzathine)",
+    "aware": "Access",
+    "category": "Anti-infectives",
+    "subcategory": "Penicillins",
+    "dosageFormStrength": "jection: 0.6 MIU, 1.2 MIU, 2.4 MIU",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Benzylpenicillin (Penicillin G)",
+    "aware": "Access",
+    "category": "Anti-infectives",
+    "subcategory": "Penicillins",
+    "dosageFormStrength": "Powder for injection (sodium or potassium salt): 1 MIU, 5MIU, 10 MIU",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Cloxacillin",
+    "aware": "Access",
+    "category": "Anti-infectives",
+    "subcategory": "Penicillins",
+    "dosageFormStrength": "Capsule (as sodium salt): 250mg, 500mg, 1g Injection (as sodium salt): 250mg, 500mg in vial Suspension (as sodium salt): 125mg/5ml, 250mg/5ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Piperacillin + Tazobactam",
+    "aware": "Watch",
+    "category": "Anti-infectives",
+    "subcategory": "Penicillins",
+    "dosageFormStrength": "Powder for injection (as sodium salt): 2000mg + 250mg, 4000mg + 500mg in vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Procaine-benzylpenicillin",
+    "aware": "Access",
+    "category": "Anti-infectives",
+    "subcategory": "Penicillins",
+    "dosageFormStrength": "Powder for injection: 1 g (≈1 million IU), 3 g (≈3 million IU) in vial.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Cefalexin",
+    "aware": "Access",
+    "category": "Anti-infectives",
+    "subcategory": ".Cephalosporins",
+    "dosageFormStrength": "Capsule: 250mg, 500 mg Syrup (anhydrous): 125mg/5ml, 250mg/5ml Tablet (dispersible): 125mg, 250mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Cefazolin",
+    "aware": "Access",
+    "category": "Anti-infectives",
+    "subcategory": ".Cephalosporins",
+    "dosageFormStrength": "Powder for injection: 500mg, 1g, 2g",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Cefepime",
+    "aware": "Watch",
+    "category": "Anti-infectives",
+    "subcategory": ".Cephalosporins",
+    "dosageFormStrength": "Powder for injection: 0.5g, 1 g, 2g Infusion solution: 1g/50ml, 2g/100ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Cefixime S. No Generic name",
+    "aware": "Watch",
+    "category": "Anti-infectives",
+    "subcategory": ".Cephalosporins",
+    "dosageFormStrength": "Tablet (as trihydrate): 100mg, 200mg, 400mg Powder for suspension: 100/5ml, 200mg/5ml, 500mg/5ml Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Cefotaxime sodium",
+    "aware": "Watch",
+    "category": "Anti-infectives",
+    "subcategory": ".Cephalosporins",
+    "dosageFormStrength": "Injection: 250mg, 0.5g, 1g, 2g in vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ceftazidime",
+    "aware": "Watch",
+    "category": "Anti-infectives",
+    "subcategory": ".Cephalosporins",
+    "dosageFormStrength": "Injection (as pentahydrate): 250mg, 0.5g, 1g, 2g in vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ceftazidime + Avibactam",
+    "aware": "Reserve",
+    "category": "Anti-infectives",
+    "subcategory": ".Cephalosporins",
+    "dosageFormStrength": "Powder for injection: 2g + 0.5g in vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ceftriaxone",
+    "aware": "Watch",
+    "category": "Anti-infectives",
+    "subcategory": ".Cephalosporins",
+    "dosageFormStrength": "Injection (as sodium salt): 0.25g, 0.5g, 1g, 2g in vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Cefuroxime",
+    "aware": "Watch",
+    "category": "Anti-infectives",
+    "subcategory": ".Cephalosporins",
+    "dosageFormStrength": "Capsule/tablet: 125mg, 250mg Oral suspension: 125mg/ml Powder for injection (as sodium salt): 250 mg, 750 mg; 1.5 g in vial.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Azithromycin",
+    "aware": "Watch",
+    "category": "Anti-infectives",
+    "subcategory": "Macrolides",
+    "dosageFormStrength": "Powder for oral suspension (anhydrous): 200mg/5ml Tablet/capsule (anhydrous): 250mg, 500mg for the mass drug administration programs.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Clarithromycin",
+    "aware": "Watch",
+    "category": "Anti-infectives",
+    "subcategory": "Macrolides",
+    "dosageFormStrength": "Powder for oral suspension: 125mg/5ml, 250mg/5ml Tablet: 250mg, 500mg Powder for IV infusion: 500mg/vial pharyngitis in children",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Meropenem",
+    "aware": "Reserve",
+    "category": "Anti-infectives",
+    "subcategory": "Carbapenems",
+    "dosageFormStrength": "Powder for injection (as trihydrate): 500mg/vial, 1g/ vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Meropenem + Vaborbactam Powde",
+    "aware": "Reserve",
+    "category": "Anti-infectives",
+    "subcategory": "Carbapenems",
+    "dosageFormStrength": "r for injection: 1g + 1g in vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Amikacin",
+    "aware": "Watch",
+    "category": "Anti-infectives",
+    "subcategory": "Aminoglycosides",
+    "dosageFormStrength": "Injection (as sulfate): 50 mg/ml, 250 mg/ml in 2 ml vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Gentamicin",
+    "aware": "Access",
+    "category": "Anti-infectives",
+    "subcategory": "Aminoglycosides",
+    "dosageFormStrength": "Injection (as sulfate): 10mg/ml, 40mg/ml in 2ml vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Neomycin",
+    "aware": "Reserve",
+    "category": "Anti-infectives",
+    "subcategory": "Aminoglycosides",
+    "dosageFormStrength": "Tablet: 500mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Document No. EFDA/GDL/067 S. No Generic name",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Aminoglycosides",
+    "dosageFormStrength": "Version No. 007 Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ciprofloxacin",
+    "aware": "Watch",
+    "category": "Anti-infectives",
+    "subcategory": "Fluroquinolones",
+    "dosageFormStrength": "Solution for IV Infusion (as hyclate): 2mg/ml Tablet (as hydrochloride): 100mg, 250mg, 500mg Oral suspension (anhydrous): 250mg/5ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Norfloxacin",
+    "aware": "Watch",
+    "category": "Anti-infectives",
+    "subcategory": "Fluroquinolones",
+    "dosageFormStrength": "Tablet: 400mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Doxycycline",
+    "aware": "Access",
+    "category": "Anti-infectives",
+    "subcategory": "Tetracyclines",
+    "dosageFormStrength": "Tablet/capsule: 100mg Powder for oral liquid: 25 mg per 5 ml (as monohydrate), 50 mg/5 ml (calcium). Powder for injection: 100mg in vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Clindamycin",
+    "aware": "Watch",
+    "category": "Anti-infectives",
+    "subcategory": "Miscellaneous",
+    "dosageFormStrength": "Capsule (as hydrochloride): 75mg, 150mg Injection (as phosphate): 150mg/ml in ampoule Oral solution (as palmitate hydrochloride): 75mg/5ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Colistin",
+    "aware": "Reserve",
+    "category": "Anti-infectives",
+    "subcategory": "Miscellaneous",
+    "dosageFormStrength": "Powder for injection: 1M IU (as colistemethate sodium) (equivalent to 34 mg colistin base activity) in vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Linezolid",
+    "aware": "Reserve",
+    "category": "Anti-infectives",
+    "subcategory": "Miscellaneous",
+    "dosageFormStrength": "Injection: 2mg/ml in 300ml bag Powder for oral liquid: 100 mg/5ml Tablet (dispersible): 150mg, 600mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Metronidazole",
+    "aware": "Access",
+    "category": "Anti-infectives",
+    "subcategory": "Miscellaneous",
+    "dosageFormStrength": "Intravenous infusion: 5mg/ml in 100ml Tablet/Capsule: 250mg, 500mg Oral liquid (benzoate): 125mg /5ml Suppository: 500mg, 1g",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Nitrofurantoin",
+    "aware": "Access",
+    "category": "Anti-infectives",
+    "subcategory": "Miscellaneous",
+    "dosageFormStrength": "Tablet: 50mg, 100mg Oral liquid: 25mg/5ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Polymyxin B",
+    "aware": "Reserve",
+    "category": "Anti-infectives",
+    "subcategory": "Miscellaneous",
+    "dosageFormStrength": "Powder for injection: 500,000 IU (equivalent to 50 mg polymyxin B base) in vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Sulphamethoxazole + Trimethoprim",
+    "aware": "Access",
+    "category": "Anti-infectives",
+    "subcategory": "Miscellaneous",
+    "dosageFormStrength": "Tablet (dispersible): 100mg + 20mg Tablet: 400mg + 80mg, 800mg + 160mg Oral suspension: 240mg/5ml Injection: (80mg + 16mg)/ml in 5ml, 10ml, 30ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Vancomycin S. No Generic name",
+    "aware": "Watch",
+    "category": "Anti-infectives",
+    "subcategory": "Miscellaneous",
+    "dosageFormStrength": "Capsule: 125mg, 250mg, 500mg Powder for injection (as hydrochloride): 500mg, 1000mg in vial Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ethambutol",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Anti-tuberculosis Medicines",
+    "dosageFormStrength": "Tablet (as hydrochloride): 100 mg to 400 mg Tablet (dispersible): 100 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ethambutol + Isoniazid + Pyrazinamide + Rifampicin",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Anti-tuberculosis Medicines",
+    "dosageFormStrength": "Tablet: 275 mg + 75 mg + 400 mg + 150mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ethambutol + Isoniazid + Rifampicin",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Anti-tuberculosis Medicines",
+    "dosageFormStrength": "Tablet: 275 mg + 75 mg + 150 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Isoniazid",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Anti-tuberculosis Medicines",
+    "dosageFormStrength": "Tablet: 100 mg, 300 mg Tablet (dispersible): 100 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Isoniazid + Pyrazinamide + Rifampicin",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Anti-tuberculosis Medicines",
+    "dosageFormStrength": "Tablet: 75 mg + 400 mg + 150 mg Tablet (dispersible): 50 mg + 150 mg + 75 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Isoniazid + Rifampicin",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Anti-tuberculosis Medicines",
+    "dosageFormStrength": "Tablet: 75 mg + 150 mg; 150 mg + 300 mg Tablet (dispersible): 50 mg + 75 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Isoniazid + Rifapentine",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Anti-tuberculosis Medicines",
+    "dosageFormStrength": "Tablet: 300 mg + 300 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Pyrazinamide",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Anti-tuberculosis Medicines",
+    "dosageFormStrength": "Tablet: 400mg, 500mg Tablet (dispersible): 150mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Rifabutin",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Anti-tuberculosis Medicines",
+    "dosageFormStrength": "Solid oral dosage form: 150mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Rifampicin",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Anti-tuberculosis Medicines",
+    "dosageFormStrength": "Oral liquid: 20mg/ml Solid oral dosage form: 150mg, 300mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Rifapentine NB: The following Medicines for the should be used in specialized cente Amikacin sulfate Amoxicillin + clavulanic acid Bedaquiline Clofazimine Cycloserine Delamanid",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Anti-tuberculosis Medicines",
+    "dosageFormStrength": "Tablet: 150 mg (dispersible), 300 mg treatment of multidrug-resistant tuberculosis (MDR-TB) rs adhering to WHO standards for TB control Injection: 250 mg/ml in 2 ml vial Powder for oral liquid: 250 mg (as trihydrate) + 62.5 mg (as potassium salt)/5mL. Tablet: 500 mg (as trihydrate) + 125 mg (as potassium salt) cilastatin. Tablet: 20mg, 100mg Capsule: 50mg,100mg, Capsule: 125mg, 250mg Tablet: 50 mg tablet Tablet (dispersible): 25 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Document No. EFDA/GDL/067 S. No Generic name Do Ethionamide Ta Ta Levofloxacin Ta Ta Linezolid Ta Ta Meropenem Po vi Moxifloxacin Ta Ta So P-aminosalicylate sodium Sa ac Pretomanid Ta Streptomycin Po",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Anti-tuberculosis Medicines",
+    "dosageFormStrength": "Version No. 007 sage Form and Strength blet: 125mg, 250mg blet (dispersible): 125mg blet: 250mg, 500mg, 750mg blet (dispersible): 100mg blet: 600mg blet (dispersible): 150 mg wder for injection (as trihydrate): 500mg, 1g in al blet: 400mg blet (dispersible): 100mg lution for infusion: 400mg/250ml chet: 5.52 g (equivalent to 4 g p-aminosalicylic id) blet: 200 mg wder for injection: 1gm, 5gm base",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Clofazimine Ca",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Antileprotic medicines",
+    "dosageFormStrength": "psule: 50mg, 100mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Dapsone Ta",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Antileprotic medicines",
+    "dosageFormStrength": "blet: 25mg, 50mg, 100mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Rifampicin Ca Or",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Antileprotic medicines",
+    "dosageFormStrength": "psule: 150mg, 300mg al liquid: 20 mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Amphotericin B Po vi",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Antifungals",
+    "dosageFormStrength": "wder for injection (liposomal complex): 50mg/ al",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Caspofungin Po",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Antifungals",
+    "dosageFormStrength": "wder for injection: 50 mg, 70 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Clotrimazole Ta",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Antifungals",
+    "dosageFormStrength": "blet (vaginal): 100mg, 200mg, 500mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Fluconazole Ca Or In",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Antifungals",
+    "dosageFormStrength": "psule/tablet: 50mg, 100mg, 200mg al liquid: 50mg/5ml, 200mg/5ml jection: 2 mg/ml in vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Flucytosine Ca IV",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Antifungals",
+    "dosageFormStrength": "psule: 250mg, 500mg Infusion: 10mg/ml, 2.5g/250ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Griseofulvin Ta Or S. No Generic name",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Antifungals",
+    "dosageFormStrength": "blet: 125mg, 250mg al suspension: 125mg/5ml Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Itraconazole",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Antifungals",
+    "dosageFormStrength": "Capsule: 100mg, 200mg Oral solution: 10mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Miconazole",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Antifungals",
+    "dosageFormStrength": "Tablet (vaginal): 100mg, 200mg, 1200mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Nystatin",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Antifungals",
+    "dosageFormStrength": "Oral suspension: 100,000units/ml, Pessary: 100000 IU, Lozenge: 100000 IU",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Terbinafine hydrochloride",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Antifungals",
+    "dosageFormStrength": "Tablet: 125mg, 250mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Voriconazole",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Antifungals",
+    "dosageFormStrength": "Tablet 50mg: 200mg Powder for injection: 200mg in vial Powder for oral liquid: 40mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Document No. EFDA/GDL/067 S. No Generic name D Raltegravir T T G Ritonavir T Zidovudine C T S O",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Antiretrovirals",
+    "dosageFormStrength": "Version No. 007 osage Form and Strength ablet (chewable): 25mg, 100mg ablet, 400mg ranules for oral suspension: 100mg /sachet ablet (heat stable): 25 mg, 100 mg apsule: 100mg, 250mg ablet: 300mg olution for IV Infusion: 10mg/ml in 20 ml vial ral liquid: 50mg/5ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Entecavir T O",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "1. Medicines for Hepatitis B",
+    "dosageFormStrength": "ablet: 0.5mg, 1mg ral solution: 0.05mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Tenofovir T f",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "1. Medicines for Hepatitis B",
+    "dosageFormStrength": "ablet: 25mg (alafenamide), 300 mg (disoproxil umarate),",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Glecaprevir + Pibrentasvir T",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "2. Medicines for Hepatitis C",
+    "dosageFormStrength": "ablet: 100 mg + 40 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Sofosbuvir + Daclatasvir T",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "2. Medicines for Hepatitis C",
+    "dosageFormStrength": "ablet: 400 mg + 60mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Sofosbuvir + Ledipasvir T",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "2. Medicines for Hepatitis C",
+    "dosageFormStrength": "ablet: 400 mg + 90 mg.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Sofosbuvir + Velpatasvir T",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "2. Medicines for Hepatitis C",
+    "dosageFormStrength": "ablet: 400 mg + 100 mg, 200 mg + 50 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Aciclovir C O P 5",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Other Antivirals",
+    "dosageFormStrength": "apsule/Tablet: 200mg, 400mg ral liquid: 200mg/5ml owder for injection (as sodium salt): 250mg, 00mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ganciclovir P C",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Other Antivirals",
+    "dosageFormStrength": "owder for IV injection: 500mg/vial apsule: 250mg, 500mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Artemether I",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Anti-malarial Medicines",
+    "dosageFormStrength": "njection: 20mg/ml, 40mg/ml, 80mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Artemether + Lumefantrine Tabl (AL ) Tabl 4 a S. No Generic name",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Anti-malarial Medicines",
+    "dosageFormStrength": "et (dispersible): 20mg + 120mg et: 40mg + 240mg, 60mg + 360mg, 80mg + 80mg n alternative Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Artesunate",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Anti-malarial Medicines",
+    "dosageFormStrength": "Injection: 30mg/ml, 60mg/ml, 120mg/ml Rectal (capsule): 50 mg; 200 mg; 100 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Atovaquone + Proguanil",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Anti-malarial Medicines",
+    "dosageFormStrength": "Tablet: 62.5mg + 25mg, 250mg + 100mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Chloroquine",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Anti-malarial Medicines",
+    "dosageFormStrength": "Syrup: 50mg base/5ml Tablet: 250mg, 500mg (equivalent to 150mg, 300 mg base)",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Doxycycline",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Anti-malarial Medicines",
+    "dosageFormStrength": "Tablet/capsule: 100mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Mefloquine hydrochloride",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Anti-malarial Medicines",
+    "dosageFormStrength": "Tablet: 250mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Primaquine phosphate",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Anti-malarial Medicines",
+    "dosageFormStrength": "Tablet: 7.5 mg, 15mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Quinine hydrochloride",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Anti-malarial Medicines",
+    "dosageFormStrength": "Injection: 300mg/ml in 2ml ampoule Tablet: 300mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Diloxanide furoate",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Medicines for Amoebiasis",
+    "dosageFormStrength": "Tablet: 500mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Metronidazole",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Medicines for Amoebiasis",
+    "dosageFormStrength": "Oral suspension (as benzoate): 125mg/5ml, 200mg/5 mL Capsule/tablet: 250mg, 500mg Injection: 500mg in 100ml vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Tinidazole",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Medicines for Amoebiasis",
+    "dosageFormStrength": "Tablet: 500mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Metronidazole",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Medicines for Giardiasis",
+    "dosageFormStrength": "Oral suspension (as benzoate): 125mg/5ml, 200mg/5ml Tablet/capsule: 250mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Tinidazole",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Medicines for Giardiasis",
+    "dosageFormStrength": "Tablet: 500mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Amphotericin B",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Antileshimanisiasis",
+    "dosageFormStrength": "Powder for injection (liposomal complex): 50mg/ vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Miltefosine",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Antileshimanisiasis",
+    "dosageFormStrength": "Oral solid: 10mg, 50mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Paromomycin sulfate",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Antileshimanisiasis",
+    "dosageFormStrength": "Capsule: 250mg Injection: 750mg base",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Sodium stibogluconate",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Antileshimanisiasis",
+    "dosageFormStrength": "Injection: 100mg/ml in 30ml vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Fexinidazole",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Trypanocides",
+    "dosageFormStrength": "Tablet: 600mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Melarsoprol",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Trypanocides",
+    "dosageFormStrength": "Injection: 180mg/5ml in 5ml ampoule (3.6% solution)",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Pentamidine isethionate",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Trypanocides",
+    "dosageFormStrength": "Powder for injection: 300mg in vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Suramin sodium",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Trypanocides",
+    "dosageFormStrength": "Powder for injection: 1gm in vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Document No. EFDA/GDL/067 S. No Generic name",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Trypanocides",
+    "dosageFormStrength": "Version No. 007 Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Clindamycin",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Medicines for Toxoplasmosis and/or Pneumocystosis",
+    "dosageFormStrength": "Capsule: 75mg, 150mg Injection: 150mg/ml in ampoule Oral solution: 15mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Pentamidine",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Medicines for Toxoplasmosis and/or Pneumocystosis",
+    "dosageFormStrength": "Tablet: 200 mg, 300 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Pyrimethamine",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Medicines for Toxoplasmosis and/or Pneumocystosis",
+    "dosageFormStrength": "Tablet: 25mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Sulfadiazine + Folinic Acid",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Medicines for Toxoplasmosis and/or Pneumocystosis",
+    "dosageFormStrength": "Tablet: 500mg + 15mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Sulfamethoxazole + Trimethoprim",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Medicines for Toxoplasmosis and/or Pneumocystosis",
+    "dosageFormStrength": "Tablet(pediatric): 100mg + 20mg (Dispersible); (adult), 400mg + 80mg; 800mg + 160mg Suspension: 240mg/5ml Injection: 80mg + 16mg/ml (5ml, 10ml, 30ml)",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Albendazole",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Antihelmentics",
+    "dosageFormStrength": "Tablet (chewable): 200mg, 400mg Oral suspension: 100mg/5ml, 200mg/5ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Diethyl carbamazine citrate Ta",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Antihelmentics",
+    "dosageFormStrength": "blet: 50mg, 100mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ivermectin",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Antihelmentics",
+    "dosageFormStrength": "Tablet: 3mg, 6mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Praziquantel",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Drugs for Schistosomiasis and Fasciolosis",
+    "dosageFormStrength": "Tablet: 150 mg, 500 mg, 600mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Triclabendazole",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Drugs for Schistosomiasis and Fasciolosis",
+    "dosageFormStrength": "Tablet: 250 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Albendazole",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Intestinal Anthelminthics",
+    "dosageFormStrength": "Tablet: 200mg, 400mg Oral suspension: 100mg/5ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ivermectin",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Intestinal Anthelminthics",
+    "dosageFormStrength": "Tablet: 3mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Mebendazole",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Intestinal Anthelminthics",
+    "dosageFormStrength": "Tablet (chewable): 100mg, 500mg Syrup: 100mg/5ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Praziquantel S. No Generic name",
+    "aware": "",
+    "category": "Anti-infectives",
+    "subcategory": "Intestinal Anthelminthics",
+    "dosageFormStrength": "Tablet: 150 mg, 500 mg, 600mg Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Acetylsalicylic acid (Aspirin)",
+    "aware": "",
+    "category": "Medicines for Pain and Palliative Care",
+    "subcategory": "Non-opioid and Non-steroidal Anti-inflammatory Medicines",
+    "dosageFormStrength": "Tablet: 300mg, 500mg Suppository: 60mg, 120mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Diclofenac",
+    "aware": "",
+    "category": "Medicines for Pain and Palliative Care",
+    "subcategory": "Non-opioid and Non-steroidal Anti-inflammatory Medicines",
+    "dosageFormStrength": "Injection: 25mg/ml in 3ml ampoule Suppository: 12.5mg, 25 mg, 50mg, 100mg Gel: 1%w/w",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ibuprofen",
+    "aware": "",
+    "category": "Medicines for Pain and Palliative Care",
+    "subcategory": "Non-opioid and Non-steroidal Anti-inflammatory Medicines",
+    "dosageFormStrength": "Suspension: 100mg/5ml, 200mg/5ml Tablet/capsule: 200mg, 400mg, 600mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Paracetamol (Acetaminophen)",
+    "aware": "",
+    "category": "Medicines for Pain and Palliative Care",
+    "subcategory": "Non-opioid and Non-steroidal Anti-inflammatory Medicines",
+    "dosageFormStrength": "Drops: 100mg/ml Injection: 1g/100ml Syrup: 125mg/5ml, 250mg/5ml Suppository: 125 mg, 250 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Fentanyl",
+    "aware": "",
+    "category": "Medicines for Pain and Palliative Care",
+    "subcategory": "Opioid Analgesics",
+    "dosageFormStrength": "Injection: 50mg/ ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Methadone Hydrochloride",
+    "aware": "",
+    "category": "Medicines for Pain and Palliative Care",
+    "subcategory": "Opioid Analgesics",
+    "dosageFormStrength": "Transdermal patch: 12 mcg/hr., 25 mcg/hr., 50 mcg/hr., 75 mcg/hr., 100 mcg/hr Tablet: 5mg, 10mg Syrup: 5mg/5ml, 10mg/5ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Morphine",
+    "aware": "",
+    "category": "Medicines for Pain and Palliative Care",
+    "subcategory": "Opioid Analgesics",
+    "dosageFormStrength": "Injection: 10mg/ml Syrup: 10mg/5ml, 20mg/5ml Tablet: 10mg, 30mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Pethidine (Meperidine)",
+    "aware": "",
+    "category": "Medicines for Pain and Palliative Care",
+    "subcategory": "Opioid Analgesics",
+    "dosageFormStrength": "Injection: 50mg/ml in 1ml or 2ml ampoule",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Tramadol hydrochloride",
+    "aware": "",
+    "category": "Medicines for Pain and Palliative Care",
+    "subcategory": "Opioid Analgesics",
+    "dosageFormStrength": "Injection: 50mg/ml Tablet/Capsule: 50mg, 100mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Amitriptyline",
+    "aware": "",
+    "category": "Medicines for Pain and Palliative Care",
+    "subcategory": "Medicines for Other Common Symptoms in Palliative Care",
+    "dosageFormStrength": "Tablet: 10mg, 25mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Carbamazepine",
+    "aware": "",
+    "category": "Medicines for Pain and Palliative Care",
+    "subcategory": "Medicines for Other Common Symptoms in Palliative Care",
+    "dosageFormStrength": "Tablet: 100mg, 200mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Dexamethasone",
+    "aware": "",
+    "category": "Medicines for Pain and Palliative Care",
+    "subcategory": "Medicines for Other Common Symptoms in Palliative Care",
+    "dosageFormStrength": "Injection: 4mg/ml in 1ml or 2ml ampoule Oral liquid: 2mg/5ml Tablet: 2mg, 4mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Document No. EFDA/GDL/067 S. No Generic name Dos",
+    "aware": "",
+    "category": "Medicines for Pain and Palliative Care",
+    "subcategory": "Medicines for Other Common Symptoms in Palliative Care",
+    "dosageFormStrength": "Version No. 007 age Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Diazepam Inj Syr Rec Rec Rec Tab",
+    "aware": "",
+    "category": "Medicines for Pain and Palliative Care",
+    "subcategory": "Medicines for Other Common Symptoms in Palliative Care",
+    "dosageFormStrength": "ection: 5mg/ml up: 2mg/5ml tal gel: 5mg/ml in 0.5ml, 2ml, 4ml tal solution: 2mg/ml in 1.25ml, 2.5ml tal tube: 4mg/ml in 2.5ml let: 5mg, 10mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Fluoxetine hydrochloride Tab",
+    "aware": "",
+    "category": "Medicines for Pain and Palliative Care",
+    "subcategory": "Medicines for Other Common Symptoms in Palliative Care",
+    "dosageFormStrength": "let: 10mg, 20mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Gabapentin Tab",
+    "aware": "",
+    "category": "Medicines for Pain and Palliative Care",
+    "subcategory": "Medicines for Other Common Symptoms in Palliative Care",
+    "dosageFormStrength": "let: 150mg, 300mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Haloperidol Inj Syr Tab",
+    "aware": "",
+    "category": "Medicines for Pain and Palliative Care",
+    "subcategory": "Medicines for Other Common Symptoms in Palliative Care",
+    "dosageFormStrength": "ection: 5mg in 1ml ampoule up: 2mg/ml let: 0.5mg, 1.5mg, 2mg, 5mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Hyoscine butyl bromide Inj Tab",
+    "aware": "",
+    "category": "Medicines for Pain and Palliative Care",
+    "subcategory": "Medicines for Other Common Symptoms in Palliative Care",
+    "dosageFormStrength": "ection: 20mg/ml let: 10mg, 20mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Lactulose Ora",
+    "aware": "",
+    "category": "Medicines for Pain and Palliative Care",
+    "subcategory": "Medicines for Other Common Symptoms in Palliative Care",
+    "dosageFormStrength": "l solution: 10g/15ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Loperamide Tab",
+    "aware": "",
+    "category": "Medicines for Pain and Palliative Care",
+    "subcategory": "Medicines for Other Common Symptoms in Palliative Care",
+    "dosageFormStrength": "let: 2mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Meclizine hydrochloride Tab",
+    "aware": "",
+    "category": "Medicines for Pain and Palliative Care",
+    "subcategory": "Medicines for Other Common Symptoms in Palliative Care",
+    "dosageFormStrength": "let: 12.5mg, 25mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Midazolam Inj Syr Tab",
+    "aware": "",
+    "category": "Medicines for Pain and Palliative Care",
+    "subcategory": "Medicines for Other Common Symptoms in Palliative Care",
+    "dosageFormStrength": "ection: 1mg/ml, 5mg/ml up: 2mg/ml let: 7.5mg, 15mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ondansetron Inj Syr Tab",
+    "aware": "",
+    "category": "Medicines for Pain and Palliative Care",
+    "subcategory": "Medicines for Other Common Symptoms in Palliative Care",
+    "dosageFormStrength": "ection: 4mg/ml in 1ml up: 2mg/5ml let: 2mg, 4mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Prednisone Tab",
+    "aware": "",
+    "category": "Medicines for Pain and Palliative Care",
+    "subcategory": "Medicines for Other Common Symptoms in Palliative Care",
+    "dosageFormStrength": "let: 5mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Carbamazepine Ora Tab Tab",
+    "aware": "",
+    "category": "Medicines for Neurological Disorders",
+    "subcategory": "Antiseizure Medicines",
+    "dosageFormStrength": "l liquid: 100mg/5ml let (chewable): 100mg, 200mg let (scored): 100mg, 200mg, 400mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Clonazepam Tab Syr",
+    "aware": "",
+    "category": "Medicines for Neurological Disorders",
+    "subcategory": "Antiseizure Medicines",
+    "dosageFormStrength": "let: 0.5mg, 1mg, 2mg up: 2mg/5ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ethosuximide Cap Ora S. No Generic name",
+    "aware": "",
+    "category": "Medicines for Neurological Disorders",
+    "subcategory": "Antiseizure Medicines",
+    "dosageFormStrength": "sule: 250mg l liquid: 250mg/5ml Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Diazepam",
+    "aware": "",
+    "category": "Medicines for Neurological Disorders",
+    "subcategory": "Antiseizure Medicines",
+    "dosageFormStrength": "Rectal gel: 5mg/ml in 0.5ml, 2ml, 4 ml Oral liquid: 2mg/5ml Tablet: 5mg, 10mg Rectal solution: 2mg/ml in 1.25ml rectal tube, 2mg/ ml in 2.5ml rectal tube, 4mg/ml in 2.5 mL rectal tube Injection: 5mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Lamotrigine",
+    "aware": "",
+    "category": "Medicines for Neurological Disorders",
+    "subcategory": "Antiseizure Medicines",
+    "dosageFormStrength": "Tablet: 25mg, 50mg, 100mg, 200 mg Tablet (chewable, dispersible): 2mg, 5mg, 25mg, 50mg, 100mg, 200mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Levetiracetam",
+    "aware": "",
+    "category": "Medicines for Neurological Disorders",
+    "subcategory": "Antiseizure Medicines",
+    "dosageFormStrength": "Oral solution: 100mg/ml Tablet: 250mg, 500mg, 750mg, 1000mg Solution for infusion: 5mg/ml, 10mg/ml, 15mg/ml in 100ml bag",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Lorazepam",
+    "aware": "",
+    "category": "Medicines for Neurological Disorders",
+    "subcategory": "Antiseizure Medicines",
+    "dosageFormStrength": "Injection: 2mg/ml in 1ml ampoule; 4mg/ml in 1ml ampoule Tablet: 1mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Magnesium sulfate",
+    "aware": "",
+    "category": "Medicines for Neurological Disorders",
+    "subcategory": "Antiseizure Medicines",
+    "dosageFormStrength": "Injection: 0.5g/ml in 2ml ampoule (equivalent to 1g in 2ml, 50% weight/volume), 0.5g/ml in 10ml ampoule (equivalent to 5g in 10ml, 50% weight/ volume",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Midazolam",
+    "aware": "",
+    "category": "Medicines for Neurological Disorders",
+    "subcategory": "Antiseizure Medicines",
+    "dosageFormStrength": "Solution for oro-mucosal administration: 5mg/ml in 0.5ml, 1ml, 1.5ml, 2ml pre-filled syringe, 10 mg/ ml in 0.25ml, 0.5ml, 0.75ml, 1ml pre-filled syringe Injection: 1mg/ml in 5ml vial; 5mg/ml in 1 mL or 3ml vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Phenobarbital",
+    "aware": "",
+    "category": "Medicines for Neurological Disorders",
+    "subcategory": "Antiseizure Medicines",
+    "dosageFormStrength": "Injection: 30mg/ml or 60mg/ml, 200mg/ml Syrup: 15mg/5ml Tablet: 15mg, 30mg, 100mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Phenytoin sodium",
+    "aware": "",
+    "category": "Medicines for Neurological Disorders",
+    "subcategory": "Antiseizure Medicines",
+    "dosageFormStrength": "Injection: 50mg/ml Oral suspension: 30mg/5ml Capsule: 25mg, 50mg, 100mg Tablet: 50mg, 100mg Tablet (chewable): 50mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Valproic acid (sodium valproate)",
+    "aware": "",
+    "category": "Medicines for Neurological Disorders",
+    "subcategory": "Antiseizure Medicines",
+    "dosageFormStrength": "Syrup: 200mg/5ml Tablet (crushable): 100mg Tablet (enteric-coated): 200mg, 500mg Injection: 100mg/ml in 3ml, 4mg/ml in 10 ml ampoule",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Document No. EFDA/GDL/06 S. No Generic name Do",
+    "aware": "",
+    "category": "Medicines for Neurological Disorders",
+    "subcategory": "Antiseizure Medicines",
+    "dosageFormStrength": "7 Version No. 007 sage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Benztropine Ta",
+    "aware": "",
+    "category": "Medicines for Neurological Disorders",
+    "subcategory": "Medicines for Parkinsonism",
+    "dosageFormStrength": "blet: 1mg, 2mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Levodopa + Carbidopa Ta 25",
+    "aware": "",
+    "category": "Medicines for Neurological Disorders",
+    "subcategory": "Medicines for Parkinsonism",
+    "dosageFormStrength": "blet: 100mg + 10mg, 100mg + 25mg, 250mg + mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Trihexyphenidyl Ta (benzhexol)",
+    "aware": "",
+    "category": "Medicines for Neurological Disorders",
+    "subcategory": "Medicines for Parkinsonism",
+    "dosageFormStrength": "blet: 2mg, 5mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ibuprofen Ta",
+    "aware": "",
+    "category": "Medicines for Neurological Disorders",
+    "subcategory": "For Treatment of Acute Attack",
+    "dosageFormStrength": "blet: 200mg, 400mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Paracetamol Ta",
+    "aware": "",
+    "category": "Medicines for Neurological Disorders",
+    "subcategory": "For Treatment of Acute Attack",
+    "dosageFormStrength": "blet: 500mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Sumatriptan Ta",
+    "aware": "",
+    "category": "Medicines for Neurological Disorders",
+    "subcategory": "For Treatment of Acute Attack",
+    "dosageFormStrength": "blet: 25mg, 50mg,100mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Amitriptyline Ta",
+    "aware": "",
+    "category": "Medicines for Neurological Disorders",
+    "subcategory": "For Prophylaxis",
+    "dosageFormStrength": "blet: 25mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Propranolol Ta",
+    "aware": "",
+    "category": "Medicines for Neurological Disorders",
+    "subcategory": "For Prophylaxis",
+    "dosageFormStrength": "blet: 20mg, 40mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Clomipramine Ta",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Anxiety Disorder",
+    "dosageFormStrength": "blet: 10mg, 25mg, 50mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Diazepam In Sy Ta",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Anxiety Disorder",
+    "dosageFormStrength": "jection: 5mg/ml in 2ml ampoule rup: 2mg/5ml blet: 2mg, 5mg, 10mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Fluoxetine Ta al",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Anxiety Disorder",
+    "dosageFormStrength": "blet/capsule: 20mg ternatives",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Lorazepam In Ta",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Anxiety Disorder",
+    "dosageFormStrength": "jection: 1mg/ml, 4mg/ml blet: 0.5mg, 1 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Clomipramine Ta",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Obsessive Compulsive Disorders",
+    "dosageFormStrength": "blet/Capsule:10mg,25mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Fluoxetine Ta",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Obsessive Compulsive Disorders",
+    "dosageFormStrength": "blet:20mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Amitriptyline Ta",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Depressive Disorders",
+    "dosageFormStrength": "blet: 25mg, 50mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Fluoxetine Ca al S. No Generic name",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Depressive Disorders",
+    "dosageFormStrength": "psule: 20mg ternatives Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Carbamazepine",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Bipolar Disorders",
+    "dosageFormStrength": "Syrup: 100mg/5ml Tablet: 100mg, 200mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Lithium Carbonate",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Bipolar Disorders",
+    "dosageFormStrength": "Tablet: 300mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Olanzapine",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Bipolar Disorders",
+    "dosageFormStrength": "Tablet: 5mg, 10mg, 15mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Sodium Valproate",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Bipolar Disorders",
+    "dosageFormStrength": "Syrup, 200mg/5ml Tablet: 200mg, 500mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Chlorpromazine hydrochloride",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Psychotics Disorders",
+    "dosageFormStrength": "Injection: 25mg/ml Tablet: 25mg, 50mg, 100mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Clozapine",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Psychotics Disorders",
+    "dosageFormStrength": "Tablet: 25mg, 50mg, 100mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Fluphenazine decanoate",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Psychotics Disorders",
+    "dosageFormStrength": "Injection (Depot. Oily): 25mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Haloperidol",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Psychotics Disorders",
+    "dosageFormStrength": "Injection: 5mg/ml Injection (Depot oily): 50mg/ml, 100mg/ml Tablet: 1mg, 1.5mg, 2mg, 5mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Risperidone",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Psychotics Disorders",
+    "dosageFormStrength": "Tablet: 1mg, 2mg, 3mg, 4mg Powder for injection, 50mg (Depot)",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Clonidine",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Alcohol Use Disorders",
+    "dosageFormStrength": "Tablet: 0.1mg, 0.2mg, 0.3mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Naltrexone hydrochloride",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Alcohol Use Disorders",
+    "dosageFormStrength": "Tablet: 50m g Injection: 380mg/vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Bupropion",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Nicotine Use Disorders",
+    "dosageFormStrength": "Tablet: 75 mg, 100mg, 150mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Nicotine Replacement Therapy (NRT)",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Nicotine Use Disorders",
+    "dosageFormStrength": "Chewing Gum: 2mg, 4mg Transdermal Patch: 5mg – 30mg/16hrs, 7mg -21mg/24hrs",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Methadone Hydrochloride Tabl",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Opioid Use Disorders",
+    "dosageFormStrength": "et: 5mg, 10mg, 40mg Concentrate for oral liquid: 5mg/ml, 10mg/ml Oral liquid: 5mg/5ml, 10mg/5ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Document No. EFDA/GDL/067 S. No Generic name",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Opioid Use Disorders",
+    "dosageFormStrength": "Version No. 007 Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Bupropion",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Attention Deficit Disorder",
+    "dosageFormStrength": "Tablet: 75 mg, 100mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Dextroamphetamine",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Attention Deficit Disorder",
+    "dosageFormStrength": "Tablet: 2.5mg, 5mg,10mg, 15mg Oral liquid: 5mg/5ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Methylphenidate",
+    "aware": "",
+    "category": "Medicines for Mental and Behavioral Disorders",
+    "subcategory": "Medicines for Attention Deficit Disorder",
+    "dosageFormStrength": "Tablet: 5mg, 10mg, 20mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Isoflurane",
+    "aware": "",
+    "category": "Anesthetics, Preoperative Medicines and Medical Gases",
+    "subcategory": "Inhalational Anesthetics",
+    "dosageFormStrength": "Inhalation: 100ml, 250ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Nitrous oxide",
+    "aware": "",
+    "category": "Anesthetics, Preoperative Medicines and Medical Gases",
+    "subcategory": "Inhalational Anesthetics",
+    "dosageFormStrength": "Inhalational gas",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Sevoflurane",
+    "aware": "",
+    "category": "Anesthetics, Preoperative Medicines and Medical Gases",
+    "subcategory": "Inhalational Anesthetics",
+    "dosageFormStrength": "Inhalation: 250ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Etomidate",
+    "aware": "",
+    "category": "Anesthetics, Preoperative Medicines and Medical Gases",
+    "subcategory": "Intravenous Anesthetics",
+    "dosageFormStrength": "Injection: 2mg/ml in 10ml vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Fentanyl",
+    "aware": "",
+    "category": "Anesthetics, Preoperative Medicines and Medical Gases",
+    "subcategory": "Intravenous Anesthetics",
+    "dosageFormStrength": "Injection: 50mcg/ml in 2ml vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ketamine",
+    "aware": "",
+    "category": "Anesthetics, Preoperative Medicines and Medical Gases",
+    "subcategory": "Intravenous Anesthetics",
+    "dosageFormStrength": "Injection: 10 mg/ml in 20ml, 50mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Propofol",
+    "aware": "",
+    "category": "Anesthetics, Preoperative Medicines and Medical Gases",
+    "subcategory": "Intravenous Anesthetics",
+    "dosageFormStrength": "Injection:10mg/ml or 20mg/ml in 20ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Thiopental sodium",
+    "aware": "",
+    "category": "Anesthetics, Preoperative Medicines and Medical Gases",
+    "subcategory": "Intravenous Anesthetics",
+    "dosageFormStrength": "Powder for injection: 0.5gm, 1gm in vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Bupivacaine",
+    "aware": "",
+    "category": "Anesthetics, Preoperative Medicines and Medical Gases",
+    "subcategory": "Local Anesthetics",
+    "dosageFormStrength": "Injection: 0.25%, 0.5% (hydrochloride) in vial. Injection for spinal anesthesia: 0.5% (hydrochloride) in 4- mL ampoule to be mixed with 7.5% glucose solution",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Lidocaine hydrochloride",
+    "aware": "",
+    "category": "Anesthetics, Preoperative Medicines and Medical Gases",
+    "subcategory": "Local Anesthetics",
+    "dosageFormStrength": "Injection: 0.5%, 1%, 2%, 5% Jelly: 2% in 30 ml Ointment: 5% in 10gm Spray: 2%, 4%, 10 % in 80g Injection for spinal anesthesia: 5% (hydrochloride) in 2- mL ampoule to be mixed with 7.5% glucose solution",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Lidocaine hydrochloride + Adrenaline S. No Generic name",
+    "aware": "",
+    "category": "Anesthetics, Preoperative Medicines and Medical Gases",
+    "subcategory": "Local Anesthetics",
+    "dosageFormStrength": "Injection: 1% + 1:200, 000 in 20ml vial Injection: 2% + 1:200,000 in 20ml vials Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Atropine sulfate",
+    "aware": "",
+    "category": "Anesthetics, Preoperative Medicines and Medical Gases",
+    "subcategory": "Preoperative Medication and Sedation for Short-term Procedures",
+    "dosageFormStrength": "Injection: 1mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Midazolam",
+    "aware": "",
+    "category": "Anesthetics, Preoperative Medicines and Medical Gases",
+    "subcategory": "Preoperative Medication and Sedation for Short-term Procedures",
+    "dosageFormStrength": "Injection: 1mg/mL Tablet: 7.5mg,15mg Oral liquid: 2mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Morphine",
+    "aware": "",
+    "category": "Anesthetics, Preoperative Medicines and Medical Gases",
+    "subcategory": "Preoperative Medication and Sedation for Short-term Procedures",
+    "dosageFormStrength": "Injection: 10 mg (sulfate or hydrochloride) in 1 mL ampoule.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Oxygen",
+    "aware": "",
+    "category": "Anesthetics, Preoperative Medicines and Medical Gases",
+    "subcategory": "Medical Gases",
+    "dosageFormStrength": "Inhalation",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Cisatracurium",
+    "aware": "",
+    "category": "Muscle Relaxants (Peripherally-acting) and Cholinesterase Inhibitors",
+    "subcategory": "",
+    "dosageFormStrength": "Injection: 2mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Suxamethonium chloride (Succinylcholine)",
+    "aware": "",
+    "category": "Muscle Relaxants (Peripherally-acting) and Cholinesterase Inhibitors",
+    "subcategory": "",
+    "dosageFormStrength": "Powder for injection: 50mg, 100mg, 500mg Injection: 50mg/ml in 2 ml ampoule",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Neostigmine",
+    "aware": "",
+    "category": "Muscle Relaxants (Peripherally-acting) and Cholinesterase Inhibitors",
+    "subcategory": "",
+    "dosageFormStrength": "Injection: 500mcg/ml, 2.5mg/ml in 1ml ampoule Tablet: 15 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Vecuronium bromide",
+    "aware": "",
+    "category": "Muscle Relaxants (Peripherally-acting) and Cholinesterase Inhibitors",
+    "subcategory": "",
+    "dosageFormStrength": "Powder for injection: 10mg in a vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Allopurinol",
+    "aware": "",
+    "category": "Medicines for Diseases of Joint",
+    "subcategory": "Medicines Used for Gout",
+    "dosageFormStrength": "Tablet: 100mg, 300mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ibuprofen",
+    "aware": "",
+    "category": "Medicines for Diseases of Joint",
+    "subcategory": "Medicines Used for Gout",
+    "dosageFormStrength": "Capsule: 300mg Syrup: 100mg/5ml Tablet: 200mg, 400mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Indomethacin",
+    "aware": "",
+    "category": "Medicines for Diseases of Joint",
+    "subcategory": "Medicines Used for Gout",
+    "dosageFormStrength": "Capsule: 25mg, 50mg, 75mg Suppository: 50mg, 100mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Meloxicam",
+    "aware": "",
+    "category": "Medicines for Diseases of Joint",
+    "subcategory": "Medicines Used for Gout",
+    "dosageFormStrength": "Tablet: 7.5mg, 15mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Prednisolone",
+    "aware": "",
+    "category": "Medicines for Diseases of Joint",
+    "subcategory": "Medicines Used for Gout",
+    "dosageFormStrength": "Tablet: 5mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Triamcinolone acetonide",
+    "aware": "",
+    "category": "Medicines for Diseases of Joint",
+    "subcategory": "Medicines Used for Gout",
+    "dosageFormStrength": "Injection: 40mg/ml in Vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Document No. EFDA/GDL/06 S. No Generic name Do",
+    "aware": "",
+    "category": "Medicines for Diseases of Joint",
+    "subcategory": "Medicines Used for Gout",
+    "dosageFormStrength": "7 Version No. 007 sage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Azathioprine Ta",
+    "aware": "",
+    "category": "Medicines for Diseases of Joint",
+    "subcategory": "Disease Modifying Anti-rheumatic Medicine",
+    "dosageFormStrength": "blet: 50 mg.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Chloroquine phosphate Ta",
+    "aware": "",
+    "category": "Medicines for Diseases of Joint",
+    "subcategory": "Disease Modifying Anti-rheumatic Medicine",
+    "dosageFormStrength": "blet: 100mg, 150mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Methotrexate Ta Po",
+    "aware": "",
+    "category": "Medicines for Diseases of Joint",
+    "subcategory": "Disease Modifying Anti-rheumatic Medicine",
+    "dosageFormStrength": "blet: 2.5mg, 5mg, 7.5mg, 10mg, 15mg wder for Injection: 5mg, 50mg in vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Sulfasalazine Ta Su",
+    "aware": "",
+    "category": "Medicines for Diseases of Joint",
+    "subcategory": "Disease Modifying Anti-rheumatic Medicine",
+    "dosageFormStrength": "blet: 500mg ppository: 500mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Acetylsalicylic acid Su Ta",
+    "aware": "",
+    "category": "Medicines for Diseases of Joint",
+    "subcategory": "Medicines for Juvenile Joint Diseases",
+    "dosageFormStrength": "ppository: 50 mg, 100mg, 150 mg blet: 100 mg, 300mg, 500 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Adalimumab In mL",
+    "aware": "",
+    "category": "Medicines for Diseases of Joint",
+    "subcategory": "Medicines for Juvenile Joint Diseases",
+    "dosageFormStrength": "jection: 10 mg/0.2 mL, 20 mg/0.4 mL, 40 mg/0.8, 40 mg/0.4 mL",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Methotrexate Ta",
+    "aware": "",
+    "category": "Medicines for Diseases of Joint",
+    "subcategory": "Medicines for Juvenile Joint Diseases",
+    "dosageFormStrength": "blet: 2.5mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Triamcinolone In hexacetonide",
+    "aware": "",
+    "category": "Medicines for Diseases of Joint",
+    "subcategory": "Medicines for Juvenile Joint Diseases",
+    "dosageFormStrength": "jection: 20 mg/mL in vial. Triamcinolone acetonide can be used as an alternative",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ascorbic acid (Vitamin C) Ta",
+    "aware": "",
+    "category": "Vitamins and Minerals",
+    "subcategory": "Vitamins",
+    "dosageFormStrength": "blet: 50mg, 100mg, 500mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Cholecalciferol (Vitamin Ca D3) In",
+    "aware": "",
+    "category": "Vitamins and Minerals",
+    "subcategory": "Vitamins",
+    "dosageFormStrength": "psule: 10000iu, 50000iu jection: 300000iu/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Folic Acid Ta",
+    "aware": "",
+    "category": "Vitamins and Minerals",
+    "subcategory": "Vitamins",
+    "dosageFormStrength": "blet: 0.4mg,1mg, 5mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Hydroxocobalamin In (Vitamin B12)",
+    "aware": "",
+    "category": "Vitamins and Minerals",
+    "subcategory": "Vitamins",
+    "dosageFormStrength": "jection: 1mg/ml in 1ml ampoule Cyanocobalamin can be used as an alternative",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Nicotinamide (water Ta soluble form of vitamin B3)",
+    "aware": "",
+    "category": "Vitamins and Minerals",
+    "subcategory": "Vitamins",
+    "dosageFormStrength": "blet: 50 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Phytomenadione (Vitamin In K1) Ta",
+    "aware": "",
+    "category": "Vitamins and Minerals",
+    "subcategory": "Vitamins",
+    "dosageFormStrength": "jection: 1mg/0.5ml, 10mg/ml in 1ml ampoule blet: 10mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Pyridoxine Hydrochloride Ta (Vitamin B6)",
+    "aware": "",
+    "category": "Vitamins and Minerals",
+    "subcategory": "Vitamins",
+    "dosageFormStrength": "blet: 25mg, 50mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Thiamine Ta Hydrochloride(Vitamin B1) In",
+    "aware": "",
+    "category": "Vitamins and Minerals",
+    "subcategory": "Vitamins",
+    "dosageFormStrength": "blet: 50mg, 100mg jection, 50mg/ml in 2ml ampoule",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Vitamin A Ca In S. No Generic name",
+    "aware": "",
+    "category": "Vitamins and Minerals",
+    "subcategory": "Vitamins",
+    "dosageFormStrength": "psule: 50,000IU, 100,000IU, 200,000IU jection: 50,000IU/ml Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Vitamin B1 + B6 + B12",
+    "aware": "",
+    "category": "Vitamins and Minerals",
+    "subcategory": "Vitamins",
+    "dosageFormStrength": "Tablet: 100mg + 200mg + 240mcg, 100mg + 200mg + 1000mcg Injection: 100mg + 200mg + 1000mcg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Vitamin B2 (riboflavin)",
+    "aware": "",
+    "category": "Vitamins and Minerals",
+    "subcategory": "Vitamins",
+    "dosageFormStrength": "Tablet: 5 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Calcium",
+    "aware": "",
+    "category": "Vitamins and Minerals",
+    "subcategory": "Minerals",
+    "dosageFormStrength": "Tablet: 500 mg (elemental)",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Calcium Gluconate",
+    "aware": "",
+    "category": "Vitamins and Minerals",
+    "subcategory": "Minerals",
+    "dosageFormStrength": "Injection: 100 mg/mL in 10 mL ampoule",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Iodine",
+    "aware": "",
+    "category": "Vitamins and Minerals",
+    "subcategory": "Minerals",
+    "dosageFormStrength": "Capsule: 190 mg. Iodized oil: 1ml (480 mg iodine), 0.5ml (240 mg iodine) in ampoule (oral or injectable), 0.57 mL (308 mg iodine) in dispenser bottle",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Multiple micronutrient powder",
+    "aware": "",
+    "category": "Vitamins and Minerals",
+    "subcategory": "Minerals",
+    "dosageFormStrength": "Sachets containing: – Iron (elemental) 12.5mg (as coated ferrous fumarate), – Zinc (elemental) 5mg, – Vitamin A 300 micrograms, with or without other micronutrients at recommended daily values",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Zinc sulfate",
+    "aware": "",
+    "category": "Vitamins and Minerals",
+    "subcategory": "Minerals",
+    "dosageFormStrength": "Tablet: 20 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Adrenaline (Epinephrine)",
+    "aware": "",
+    "category": "Anti-allergic and Medicines Used in Anaphylaxis",
+    "subcategory": "",
+    "dosageFormStrength": "Injection: 1 mg/mL (as hydrochloride or hydrogen tartrate) in 1mL ampoule.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Chlorpheniramine malate",
+    "aware": "",
+    "category": "Anti-allergic and Medicines Used in Anaphylaxis",
+    "subcategory": "",
+    "dosageFormStrength": "Tablet: 2mg, 4mg, 6mg Syrup: 2mg/5ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Dexamethasone",
+    "aware": "",
+    "category": "Anti-allergic and Medicines Used in Anaphylaxis",
+    "subcategory": "",
+    "dosageFormStrength": "Injection: 4mg/mL (as disodium phosphate salt) in 1mL ampoule.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Hydrocortisone",
+    "aware": "",
+    "category": "Anti-allergic and Medicines Used in Anaphylaxis",
+    "subcategory": "",
+    "dosageFormStrength": "Powder for injection: 100mg (as sodium succinate) in vial.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Loratadine",
+    "aware": "",
+    "category": "Anti-allergic and Medicines Used in Anaphylaxis",
+    "subcategory": "",
+    "dosageFormStrength": "Syrup: 5mg/5ml Tablet/capsule: 10mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Prednisolone",
+    "aware": "",
+    "category": "Anti-allergic and Medicines Used in Anaphylaxis",
+    "subcategory": "",
+    "dosageFormStrength": "Oral liquid: 5mg/mL Tablet: 5mg, 25mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Document No. EFDA/GDL/067 S. No Generic name D",
+    "aware": "",
+    "category": "Anti-allergic and Medicines Used in Anaphylaxis",
+    "subcategory": "",
+    "dosageFormStrength": "Version No. 007 osage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Betamethasone I",
+    "aware": "",
+    "category": "Medicines Used in Endocrine Disorders",
+    "subcategory": "Corticosteriods Preparation",
+    "dosageFormStrength": "njectable suspension: 0.6mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Dexamethasone T I",
+    "aware": "",
+    "category": "Medicines Used in Endocrine Disorders",
+    "subcategory": "Corticosteriods Preparation",
+    "dosageFormStrength": "ablet:0.5mg, 0.75mg, 1mg, 2mg, 4mg njection: 4mg/ml, 25mg/ml, 50mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Fludrocortisone T",
+    "aware": "",
+    "category": "Medicines Used in Endocrine Disorders",
+    "subcategory": "Corticosteriods Preparation",
+    "dosageFormStrength": "ablet: 100 micrograms (acetate).",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Hydrocortisone I a T",
+    "aware": "",
+    "category": "Medicines Used in Endocrine Disorders",
+    "subcategory": "Corticosteriods Preparation",
+    "dosageFormStrength": "njection (Sodium Succinate): 50mg/mlin 2ml mpoule,125 mg/ml ablet (Acetate): 5mg, 10mg, 20mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Methylprednisolone I m",
+    "aware": "",
+    "category": "Medicines Used in Endocrine Disorders",
+    "subcategory": "Corticosteriods Preparation",
+    "dosageFormStrength": "njection (as sodium succinate): 40mg/ml, 80mg/ l in 1ml and 2ml ampoules",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Prednisolone T I i",
+    "aware": "",
+    "category": "Medicines Used in Endocrine Disorders",
+    "subcategory": "Corticosteriods Preparation",
+    "dosageFormStrength": "ablet: 5mg, 10mg njection (sodium phosphate): 10mg/ml, 25mg/ml n 2ml ampoule",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Triamcinolone acetonide I T",
+    "aware": "",
+    "category": "Medicines Used in Endocrine Disorders",
+    "subcategory": "Corticosteriods Preparation",
+    "dosageFormStrength": "njection: 10mg/ml, 40mg/ml in vial ablet: 4mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Carbimazole T",
+    "aware": "",
+    "category": "Medicines Used in Endocrine Disorders",
+    "subcategory": "Thyroid Hormone and Anti-thyroid medicines",
+    "dosageFormStrength": "ablet: 5mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Levothyroxine T",
+    "aware": "",
+    "category": "Medicines Used in Endocrine Disorders",
+    "subcategory": "Thyroid Hormone and Anti-thyroid medicines",
+    "dosageFormStrength": "ablet: 0.025mg, 0.05mg, 0.1 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Lugol’s solution S",
+    "aware": "",
+    "category": "Medicines Used in Endocrine Disorders",
+    "subcategory": "Thyroid Hormone and Anti-thyroid medicines",
+    "dosageFormStrength": "olution: 130mg total iodine /ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Proporanolol T",
+    "aware": "",
+    "category": "Medicines Used in Endocrine Disorders",
+    "subcategory": "Thyroid Hormone and Anti-thyroid medicines",
+    "dosageFormStrength": "ablet: 20mg, 40mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "PropylThiouracil(PTU) T",
+    "aware": "",
+    "category": "Medicines Used in Endocrine Disorders",
+    "subcategory": "Thyroid Hormone and Anti-thyroid medicines",
+    "dosageFormStrength": "ablet: 25mg, 50mg, 100mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Dapagliflozin T",
+    "aware": "",
+    "category": "Medicines Used in Endocrine Disorders",
+    "subcategory": "Oral Hypoglycemic Agents",
+    "dosageFormStrength": "ablet: 10mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Glibenclamide T",
+    "aware": "",
+    "category": "Medicines Used in Endocrine Disorders",
+    "subcategory": "Oral Hypoglycemic Agents",
+    "dosageFormStrength": "ablet: 5mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Gliclazide T",
+    "aware": "",
+    "category": "Medicines Used in Endocrine Disorders",
+    "subcategory": "Oral Hypoglycemic Agents",
+    "dosageFormStrength": "ablets:30 mg, 60 mg,80 mg.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Glimperide T",
+    "aware": "",
+    "category": "Medicines Used in Endocrine Disorders",
+    "subcategory": "Oral Hypoglycemic Agents",
+    "dosageFormStrength": "ablet: 1mg, 2mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Metformin T S. No Generic name",
+    "aware": "",
+    "category": "Medicines Used in Endocrine Disorders",
+    "subcategory": "Oral Hypoglycemic Agents",
+    "dosageFormStrength": "ablet: 500mg, 750 mg, 850mg, 1000mg Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Intermediate-acting insulin",
+    "aware": "",
+    "category": "Medicines Used in Endocrine Disorders",
+    "subcategory": "Insulins",
+    "dosageFormStrength": "Injection: 40 IU/mL in 10 mL vial, 100 IU/mL in 10 mL vial, 100 IU/mL in 3 mL cartridge or pre-filled pen (as compound insulin zinc suspension or isophane insulin).",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Long-Acting Insulin Analogues",
+    "aware": "",
+    "category": "Medicines Used in Endocrine Disorders",
+    "subcategory": "Insulins",
+    "dosageFormStrength": "Injection: 100 IU/mL in 3 mL cartridge or pre-filled pen",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Short acting insulin",
+    "aware": "",
+    "category": "Medicines Used in Endocrine Disorders",
+    "subcategory": "Insulins",
+    "dosageFormStrength": "Injection: 40 IU/mL in 10 mL vial, 100 IU/mL in 10 mL vial, 100 IU/mL in 3 mL cartridge or pre-filled pen",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Diazoxide.",
+    "aware": "",
+    "category": "Medicines Used in Endocrine Disorders",
+    "subcategory": "Medicines for the Management of Hypoglycaemia",
+    "dosageFormStrength": "Oral liquid: 50mg/ml Tablet/Capsule: 25mg,50mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Glucagon",
+    "aware": "",
+    "category": "Medicines Used in Endocrine Disorders",
+    "subcategory": "Medicines for the Management of Hypoglycaemia",
+    "dosageFormStrength": "Injection:1mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Bromocriptine",
+    "aware": "",
+    "category": "Medicines Used in Endocrine Disorders",
+    "subcategory": "Medicines for the Disorders of the Pituitary Hormone System",
+    "dosageFormStrength": "Tablet: 2.5mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ethinylestradiol + Norethisterone",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Oral Hormonal Contraceptives",
+    "dosageFormStrength": "Tablet: 35 micrograms + 1mg.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Leovonorgestrel (D-Nongestrel)",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Oral Hormonal Contraceptives",
+    "dosageFormStrength": "Tablet: 0.75mg, 1.5mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Levonorgestrel (D-Norgestrel) + Ethinylestradiol",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Oral Hormonal Contraceptives",
+    "dosageFormStrength": "Tablet: 0.15mg + 0.03mg, 0.25mg + 0.05mg, 0.5mg + 0.05mg, 0.3mg + 0.03mg, 0.05mg + 0.03mg (6 tablet), 0.075mg + 0.04mg (5 tablet), 0.125mg + 0.03mg (10 tablet)",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Norethindrone",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Oral Hormonal Contraceptives",
+    "dosageFormStrength": "Tablet: 0.35mg;",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Estradiol cypionate + medroxyprogesterone acetate",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Injectable Hormonal Contraceptives",
+    "dosageFormStrength": "Injection: 5 mg + 25 mg.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Medroxyprogesterone acetate",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Injectable Hormonal Contraceptives",
+    "dosageFormStrength": "Injection (IM): 150mg/ml in 1ml vial Injection (SC): 104mg/ml in 1ml vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Norethisterone enantate",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Injectable Hormonal Contraceptives",
+    "dosageFormStrength": "Oily solution: 200 mg/mL in 1 mL ampoule.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Document No. EFDA/GDL/06 S. No Generic name",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Injectable Hormonal Contraceptives",
+    "dosageFormStrength": "7 Version No. 007 Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Condoms",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Contraceptive Devices and Barriers",
+    "dosageFormStrength": "Male or Female",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Copper TCu380A",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Contraceptive Devices and Barriers",
+    "dosageFormStrength": "",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Levonorgestrel-releasing intrauterine system",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Contraceptive Devices and Barriers",
+    "dosageFormStrength": "Intrauterine with reservoir containing 52mg of levonorgestrel",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Etonogestrel-releasing implant",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Implantable Contraceptives",
+    "dosageFormStrength": "Single-rod etonogestrel-releasing implant, containing 68 mg of etonogestrel",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Levonorgestrel-releasing implant",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Implantable Contraceptives",
+    "dosageFormStrength": "Two-rod levonorgestrel-releasing implant, each rod containing 75 mg of levonorgestrel (150 mg total)",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Clomifene citrate",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Ovulation Inducers",
+    "dosageFormStrength": "Tablet: 50mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Letrozole",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Ovulation Inducers",
+    "dosageFormStrength": "Tablet: 2.5mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Carbetocin",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Uterotonics",
+    "dosageFormStrength": "Injection (heat stable): 100 micrograms/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ergometrine (Ergonovine)",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Uterotonics",
+    "dosageFormStrength": "Injection (hydrogen maleate): 0.2mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Misoprostol",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Uterotonics",
+    "dosageFormStrength": "Vaginal tablet: 0.025mg Tablet: 200mcg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Misoprostol + Mifeprostone Tab",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Uterotonics",
+    "dosageFormStrength": "let: 200mcg + 200mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Oxytocin",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Uterotonics",
+    "dosageFormStrength": "Injection: 10unit/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Nifedipine",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Antioxytocics (tocolytics)",
+    "dosageFormStrength": "Tablet, 10 mg.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Dexamethasone",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Other Medicines Administered to the Mother",
+    "dosageFormStrength": "Injection: 4mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Dinoprostone (Prostaglandine E2)",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Other Medicines Administered to the Mother",
+    "dosageFormStrength": "Tablet: 3mg * Carboprost can be used as an alternative",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Estradiol",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Other Medicines Administered to the Mother",
+    "dosageFormStrength": "Vaginal cream 0.01%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Magnesium sulfate",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Other Medicines Administered to the Mother",
+    "dosageFormStrength": "Injection: 50% in 20ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Pethidine hydrochloride",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Other Medicines Administered to the Mother",
+    "dosageFormStrength": "Injection: 50mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Tranexamic acid S. No Generic name",
+    "aware": "",
+    "category": "Medicines for Reproductive Health and Perinatal Care",
+    "subcategory": "Other Medicines Administered to the Mother",
+    "dosageFormStrength": "Injection: 100mg/ml in 10ml ampule Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Enoxaparin",
+    "aware": "",
+    "category": "Medicines Affecting the Blood",
+    "subcategory": "Medicines Affecting Coagulation",
+    "dosageFormStrength": "Injection: 20 mg/0.2 mL, 40 mg/0.4 mL, 60 mg/0.6 mL, 80 mg/0.8 mL,100 mg/1 mL, 120 mg/0.8 mL, 150 mg/1 mL",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Desmopressin",
+    "aware": "",
+    "category": "Medicines Affecting the Blood",
+    "subcategory": "Medicines Affecting Coagulation",
+    "dosageFormStrength": "Injection: 4 micrograms/mL (as acetate) in 1 mL ampoule Nasal spray: 10 micrograms (as acetate) per dose Tablet: 60 mcg, 120 mcg, 240 mcg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Heparin (unfractionated heparin)",
+    "aware": "",
+    "category": "Medicines Affecting the Blood",
+    "subcategory": "Medicines Affecting Coagulation",
+    "dosageFormStrength": "Solution for injection: 1000 IU/ml, 5000 IU/ml, 10000 IU/ml, 12500IU/ml, 25000IU/5mL",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Document No. EFDA/GDL/06 S. No Generic name",
+    "aware": "",
+    "category": "Medicines Affecting the Blood",
+    "subcategory": "Medicines Affecting Coagulation",
+    "dosageFormStrength": "7 Version No. 007 Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Phytomenadione (Vitamin K1)",
+    "aware": "",
+    "category": "Medicines Affecting the Blood",
+    "subcategory": "Medicines Affecting Coagulation",
+    "dosageFormStrength": "Injection: 1 mg/mL, 10 mg/mL in ampoule. Tablet: 10 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Protamine sulfate",
+    "aware": "",
+    "category": "Medicines Affecting the Blood",
+    "subcategory": "Medicines Affecting Coagulation",
+    "dosageFormStrength": "Injection: 10 mg/mL in 5 mL ampoule",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Rivaroxaban",
+    "aware": "",
+    "category": "Medicines Affecting the Blood",
+    "subcategory": "Medicines Affecting Coagulation",
+    "dosageFormStrength": "Tablet: 10 mg, 15 mg, 20mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Tranexamic acid",
+    "aware": "",
+    "category": "Medicines Affecting the Blood",
+    "subcategory": "Medicines Affecting Coagulation",
+    "dosageFormStrength": "Tablet: 500 mg, 650 mg Capsule: 250 mg Injection: 100 mg/mL in 10 mL ampoule",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Warfarin",
+    "aware": "",
+    "category": "Medicines Affecting the Blood",
+    "subcategory": "Medicines Affecting Coagulation",
+    "dosageFormStrength": "Tablet: 0.5mg, 1 mg, 2 mg, 2.5 mg, 3 mg, 5 mg, 7.5 mg (as sodium salt)",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Coagulation factor VIII",
+    "aware": "",
+    "category": "Blood Products of Human Origin and Plasma Substitutes",
+    "subcategory": "Blood Coagulation Factors",
+    "dosageFormStrength": "Powder for injection: 250 IU, 500 IU, 1000 IU in vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Coagulation factor IX",
+    "aware": "",
+    "category": "Blood Products of Human Origin and Plasma Substitutes",
+    "subcategory": "Blood Coagulation Factors",
+    "dosageFormStrength": "Powder for injection: 500 IU; 1000 IU in vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Albumin",
+    "aware": "",
+    "category": "Blood Products of Human Origin and Plasma Substitutes",
+    "subcategory": "Plasma Substitutes",
+    "dosageFormStrength": "Solution: 20%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Dextran (Mw 40,000)",
+    "aware": "",
+    "category": "Blood Products of Human Origin and Plasma Substitutes",
+    "subcategory": "Plasma Substitutes",
+    "dosageFormStrength": "Solution: 10%w/v in 5% dextrose",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Dextran (Mw 70,000) S. No Generic name",
+    "aware": "",
+    "category": "Blood Products of Human Origin and Plasma Substitutes",
+    "subcategory": "Plasma Substitutes",
+    "dosageFormStrength": "Solution: 6%w/v in 5% dextrose Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Cryoprecipitate, pathogen- On reduced In",
+    "aware": "",
+    "category": "Blood Products of Human Origin and Plasma Substitutes",
+    "subcategory": "Blood and Blood Components",
+    "dosageFormStrength": "e unit: 10-15ml, 317-433 ml jection: frozen liquid in bag containing: – 50 IU Factor VIII – 100 IU vWF – 140 mg clottable fibrinogen per unit alternative",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Fresh-frozen plasma",
+    "aware": "",
+    "category": "Blood Products of Human Origin and Plasma Substitutes",
+    "subcategory": "Blood and Blood Components",
+    "dosageFormStrength": "",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Platelets",
+    "aware": "",
+    "category": "Blood Products of Human Origin and Plasma Substitutes",
+    "subcategory": "Blood and Blood Components",
+    "dosageFormStrength": "",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Red blood cells",
+    "aware": "",
+    "category": "Blood Products of Human Origin and Plasma Substitutes",
+    "subcategory": "Blood and Blood Components",
+    "dosageFormStrength": "",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Whole blood",
+    "aware": "",
+    "category": "Blood Products of Human Origin and Plasma Substitutes",
+    "subcategory": "Blood and Blood Components",
+    "dosageFormStrength": "",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Calcium Carbonate",
+    "aware": "",
+    "category": "Medicines Used for Correcting Fluid, Electrolyte and Acid Base Balance",
+    "subcategory": "Oral",
+    "dosageFormStrength": "Tablet: 600mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Calcium Gluconate",
+    "aware": "",
+    "category": "Medicines Used for Correcting Fluid, Electrolyte and Acid Base Balance",
+    "subcategory": "Oral",
+    "dosageFormStrength": "Tablet: 500mg Syrup: 4g/15ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Oral Rehydration Salt powder, each sachet for 1 liter contains: Gram/Liter mmol/L Sodium chloride = 2.6 Glucose anhydrase = 13.5 Potassium chloride = 1.5 Trisodium citrate dehydrate = 2.9 Total osmolarity = 245",
+    "aware": "",
+    "category": "Medicines Used for Correcting Fluid, Electrolyte and Acid Base Balance",
+    "subcategory": "Oral",
+    "dosageFormStrength": "Sodium = 75 Chloride = 65 Glucose anhydrase = 75 Potassium = 20 Citrate = 10",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "ReSoMal (rehydration solution for malnutrition) each sachet for 2 liter Glucose Sodium Potassium Chloride Total Osmolality 294 mEq/ liter",
+    "aware": "",
+    "category": "Medicines Used for Correcting Fluid, Electrolyte and Acid Base Balance",
+    "subcategory": "Oral",
+    "dosageFormStrength": "125 mmol/L 45 mmol/L 40 mmol/L 70 mmol/L",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Document No. EFDA/GDL/067 S. No Generic name D",
+    "aware": "",
+    "category": "Medicines Used for Correcting Fluid, Electrolyte and Acid Base Balance",
+    "subcategory": "Oral",
+    "dosageFormStrength": "Version No. 007 osage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Potassium Chloride T",
+    "aware": "",
+    "category": "Medicines Used for Correcting Fluid, Electrolyte and Acid Base Balance",
+    "subcategory": "Oral",
+    "dosageFormStrength": "ablet: 600mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Sevelamer T",
+    "aware": "",
+    "category": "Medicines Used for Correcting Fluid, Electrolyte and Acid Base Balance",
+    "subcategory": "Oral",
+    "dosageFormStrength": "ablet: 800mg, 1200mg, 1600 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Sodium Bicarbonate T",
+    "aware": "",
+    "category": "Medicines Used for Correcting Fluid, Electrolyte and Acid Base Balance",
+    "subcategory": "Oral",
+    "dosageFormStrength": "ablet: 500mg, 650mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Calcium Gluconate I",
+    "aware": "",
+    "category": "Medicines Used for Correcting Fluid, Electrolyte and Acid Base Balance",
+    "subcategory": "Parenterals",
+    "dosageFormStrength": "njection: 10% in 10ml ampoule",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Dextrose (Glucose) I 1",
+    "aware": "",
+    "category": "Medicines Used for Correcting Fluid, Electrolyte and Acid Base Balance",
+    "subcategory": "Parenterals",
+    "dosageFormStrength": "njection: 5% in 250ml, 1000ml, 10% in 500ml, 000ml, 40% in 20ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Dextrose in Normal Saline I 1",
+    "aware": "",
+    "category": "Medicines Used for Correcting Fluid, Electrolyte and Acid Base Balance",
+    "subcategory": "Parenterals",
+    "dosageFormStrength": "njection: 5% in 500ml, 1000ml, 10% in 500ml, 000ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Lactated Ringer’s I (Hartmann’s Solution) +",
+    "aware": "",
+    "category": "Medicines Used for Correcting Fluid, Electrolyte and Acid Base Balance",
+    "subcategory": "Parenterals",
+    "dosageFormStrength": "njectable solution: K + 4mEq + Na + 130mEq + Ca, 3mEq + Cl- 110mEq + Lactate 28mEq in 1000ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Potassium chloride I",
+    "aware": "",
+    "category": "Medicines Used for Correcting Fluid, Electrolyte and Acid Base Balance",
+    "subcategory": "Parenterals",
+    "dosageFormStrength": "njection: 150mg/ml in 10ml ampoule",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Sodium Bicarbonate I",
+    "aware": "",
+    "category": "Medicines Used for Correcting Fluid, Electrolyte and Acid Base Balance",
+    "subcategory": "Parenterals",
+    "dosageFormStrength": "njection (concentrated): 8.4% (50meq/50ml)",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Sodium chloride I 5 7",
+    "aware": "",
+    "category": "Medicines Used for Correcting Fluid, Electrolyte and Acid Base Balance",
+    "subcategory": "Parenterals",
+    "dosageFormStrength": "njection: 0.9% in1000ml, 0.9% in 500ml, 3% in 00ml, 0.45% sodium chloride (equivalent to Na + 5 mmol/L and Cl- 75 mmol/L)",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Adalimumab I m b",
+    "aware": "",
+    "category": "Immunomodulators",
+    "subcategory": "",
+    "dosageFormStrength": "njection: 10 mg/0.2 mL, 20 mg/0.4 mL, 40 mg/0.8 L,40 mg/0.4 mL e used as alternatives",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Azathioprine T O P s",
+    "aware": "",
+    "category": "Immunomodulators",
+    "subcategory": "",
+    "dosageFormStrength": "ablet: 25 mg, 50mg ral liquid: 10 mg/mL owder for injection: 50 mg, 100 mg (as sodium alt) in vial.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ciclosporin C C a O",
+    "aware": "",
+    "category": "Immunomodulators",
+    "subcategory": "",
+    "dosageFormStrength": "apsule: 10mg, 25 mg, 50mg, 100mg oncentrate for injection: 50 mg/mL in 1 mL mpoule ral liquid: 100 mg/mL",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Filgrastim (G-CSF) I",
+    "aware": "",
+    "category": "Immunomodulators",
+    "subcategory": "",
+    "dosageFormStrength": "njection: 300mcg, 600mcg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Lenalidomide C",
+    "aware": "",
+    "category": "Immunomodulators",
+    "subcategory": "",
+    "dosageFormStrength": "apsule: 5 mg, 10 mg, 15 mg, 25 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Mycophenolate Mofetil T O",
+    "aware": "",
+    "category": "Immunomodulators",
+    "subcategory": "",
+    "dosageFormStrength": "ablet: 500 mg, 1000mg ral liquid: 200mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Nivolumab S S. No Generic name",
+    "aware": "",
+    "category": "Immunomodulators",
+    "subcategory": "",
+    "dosageFormStrength": "olution for injection: 10 mg/ml Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Tacrolimus",
+    "aware": "",
+    "category": "Immunomodulators",
+    "subcategory": "",
+    "dosageFormStrength": "Tablet: 25mg, 50mg Capsule (immediate-release): 0.5 mg, 0.75 mg, 1 mg, 2 mg, 5 mg Granules for oral suspension: 0.2 mg, 1 mg Injection: 5 mg/mL in 1 mL vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Thalidomide",
+    "aware": "",
+    "category": "Immunomodulators",
+    "subcategory": "",
+    "dosageFormStrength": "Capsule: 50mg, 100 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Document No. EFDA/GDL/06 S. No Generic name Dosa Doxorubicin Powd in v Inje vial ml v Epirubicin Inje Powd Etoposide Powd Inje Caps Fludarabine Powd Tabl Fluorouracil Inje Gemcitabine Powd Inje Hydroxyurea Tabl (hydroxycarbamide) 1g Caps Ifosfamide Powd 3000 L- Asparaginase Powd Irinotecan Inje ml v Melphalan Tabl Powd Mercaptopurine Tabl Oral Methotrexate Powd Conc Inje Tabl Intr S. No Generic name Oxaliplatin Paclitaxel Procarbazine Vinblastine Vincristine Vinorelbine",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Cytotoxic Medicines",
+    "dosageFormStrength": "7 Version No. 007 ge Form and Strength er for injection: 10 mg, 50 mg (hydrochloride) ial ction: 2 mg/ml (hydrochloride) in 5 ml, 25 mL, 2 mg/ml (as pegylated liposomal) in 10 mL, 25 ial ction: 50mg in 25 ml vial er for Injection (lyophilized): 10mg er for injection: 100mg ction: 20 mg/mL in 5 ml ampoule ule: 50 mg, 100 mg er for injection (phosphate): 50 mg in vial et: 10 mg ction: 50 mg/ml in 10 ml ampoule er for injection: 200mg, 1g in vial ction: 10 mg/ml et: 100 mg, 200 mg, 300 mg, 400 mg, 500 mg, ule: 500mg er for injection: 500 mg, 1000mg, 2000mg, mg in vial er for injection: 5000 IU, 10000 IU in vial ction: 40 mg/2 ml in 2 ml vial; 100 mg/5 ml in 5 ial, 500 mg/25 ml in 25 mL vial et: 2 mg er for injection: 50 mg in vial et: 50 mg liquid: 20 mg/ml er for injection: 50 mg in vial entrated injection: 1000 mg/10 ml ction: 50mg/2 ml et: 2.5 mg, 5mg (as sodium salt) athecal methotrexate: 5mg/2ml Dosage Form and Strength Injection: 50 mg/10 ml in 10 mL vial, 100 mg/20 mL in 20 ml vial; 200 mg/40 ml in 40 mL vial. Powder for injection: 50 mg, 100 mg in vial. Injection: 6 mg/ ml, 100mg/16.7ml, 30mg/5ml Capsule: 50 mg (as hydrochloride). Powder for injection: 10 mg (sulfate) in vial. Injection: 1 mg/mL (sulfate) Powder for injection: 1mg, 2mg, 5 mg (sulfate) in vial Injection (as sulfate): 1mg/ml Injection: 10 mg/ml in vial Capsule: 20mg, 30mg, 80mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "All-trans retinoid acid (ATRA)",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Targeted Therapies",
+    "dosageFormStrength": "Capsule: 10 mg.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Azacitidine",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Targeted Therapies",
+    "dosageFormStrength": "Powder of injection: 100mg/vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Bortezomib",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Targeted Therapies",
+    "dosageFormStrength": "Powder for injection: 3.5 mg in vial.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Dasatinib",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Targeted Therapies",
+    "dosageFormStrength": "Tablet: 20 mg, 50 mg, 70 mg, 80 mg, 100 mg, 140 mg.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Erlotinib",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Targeted Therapies",
+    "dosageFormStrength": "Tablet: 25mg, 100 mg, 150 mg.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ibrutinib",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Targeted Therapies",
+    "dosageFormStrength": "Capsule: 140mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Imatinib",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Targeted Therapies",
+    "dosageFormStrength": "Tablet: 100 mg, 400mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Nilotinib",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Targeted Therapies",
+    "dosageFormStrength": "Capsule: 150mg, 200 mg.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Rituximab",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Targeted Therapies",
+    "dosageFormStrength": "Injection (intravenous): 100 mg/10 mL in 10 mL vial, 500 mg/50 mL in 50 mL via",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Trastuzumab",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Targeted Therapies",
+    "dosageFormStrength": "Powder for injection: 60 mg, 150 mg, 440 mg in vial Injection: 600mg/5ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Abiraterone",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Hormone and Antihormones",
+    "dosageFormStrength": "Tablet: 250 mg, 500 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Anastrozole",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Hormone and Antihormones",
+    "dosageFormStrength": "Tablet: 1 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Bicalutamide",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Hormone and Antihormones",
+    "dosageFormStrength": "Tablet: 50mg, 150mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Cabergoline",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Hormone and Antihormones",
+    "dosageFormStrength": "Tablet: 0.5mg, 1mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Document No. EFDA/GDL/067 S. No Generic name Do",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Hormone and Antihormones",
+    "dosageFormStrength": "Version No. 007 sage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Dexamethasone In 1 Or Ta",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Hormone and Antihormones",
+    "dosageFormStrength": "jection: 4 mg/mL (as disodium phosphate salt) in ml ampoule al liquid: 2 mg/5 ml blet: 2 mg, 4 mg.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Goserelin In",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Hormone and Antihormones",
+    "dosageFormStrength": "jection(implant): 3.6mg, 10.8mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Hydrocortisone Po in",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Hormone and Antihormones",
+    "dosageFormStrength": "wder for injection: 100 mg (as sodium succinate) vial.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Methylprednisolone In si ml 40 Po",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Hormone and Antihormones",
+    "dosageFormStrength": "jection: 40 mg/ml (as sodium succinate) in 1 mL ngle-dose vial and 5 mL multi-dose vials, 80 mg/ (as sodium succinate) in 1 ml single-dose vial, mg/ml (as acetate), 40mg/ml (as acetate) wder for injection: 500mg, 1000mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Prednisolone Ta Or",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Hormone and Antihormones",
+    "dosageFormStrength": "blet: 5 mg; 25 mg. al liquid: 5 mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Tamoxifen Ta",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Hormone and Antihormones",
+    "dosageFormStrength": "blet(as citrate): 10mg, 20mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Alendronate Ta",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Supportive Medicines",
+    "dosageFormStrength": "blet: 70mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Allopurinol Ta",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Supportive Medicines",
+    "dosageFormStrength": "blet: 100 mg, 300 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Calcium folinate In (leucovorin calcium) 2 Ta",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Supportive Medicines",
+    "dosageFormStrength": "jection: 3 mg/ml in 10 ml ampoule, 7.5 mg/mL in ml ampoule, 10 mg/ml in 5 ml ampoule blet: 5 mg, 15 mg, 25 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Mesna In Ta",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Supportive Medicines",
+    "dosageFormStrength": "jection: 100 mg/mL in 4 ml and 10 ml ampoules blet: 400 mg; 600 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Rasburicase Po",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Supportive Medicines",
+    "dosageFormStrength": "wder for injection: 1.5mg,7.5 mg in vial",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Zoledronic acid Co So 10 BH. 000.Medicines used for BPH",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Supportive Medicines",
+    "dosageFormStrength": "ncentrate solution for infusion: 4 mg/5 ml in vial lution for infusion: 4 mg/100 ml and 5mg/100 in 0 ml bottle",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Alfuzosin Ta",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Supportive Medicines",
+    "dosageFormStrength": "blet: 10mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Dutasteride Ta",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Supportive Medicines",
+    "dosageFormStrength": "blet: 0.5 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Dutasteride + Tamsulosin Ta",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Supportive Medicines",
+    "dosageFormStrength": "blet: 0.5mg + 0.4mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Tamsulosin Ta S. No Generic name",
+    "aware": "",
+    "category": "Antineoplastics and Supportive Medicines",
+    "subcategory": "Supportive Medicines",
+    "dosageFormStrength": "blet: 0.4mg Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Acetazolamide",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Miotics and Anti-glaucoma Medicines",
+    "dosageFormStrength": "Tablet: 250mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Acetylcholine chloride",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Miotics and Anti-glaucoma Medicines",
+    "dosageFormStrength": "Powder for solution:10mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Brimonidine",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Miotics and Anti-glaucoma Medicines",
+    "dosageFormStrength": "Solution: 0.5%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Dorzolamide",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Miotics and Anti-glaucoma Medicines",
+    "dosageFormStrength": "Solution: eye drop 2%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Dorzolamide and timolol",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Miotics and Anti-glaucoma Medicines",
+    "dosageFormStrength": "Solution: eye drop 2% + 0.5%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Glycerin",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Miotics and Anti-glaucoma Medicines",
+    "dosageFormStrength": "Oral solution: 50%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Latanoprost",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Miotics and Anti-glaucoma Medicines",
+    "dosageFormStrength": "Solution: 0.005%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Mannitol",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Miotics and Anti-glaucoma Medicines",
+    "dosageFormStrength": "Solution for infusion: 20% in 500ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Mitomycin C",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Miotics and Anti-glaucoma Medicines",
+    "dosageFormStrength": "Injection: 20mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Pilocarpine hydrochloride Ey (Nitrate)",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Miotics and Anti-glaucoma Medicines",
+    "dosageFormStrength": "e drops: 1%, 2%, 4% Carbachol can be used as an alternative.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Timolol Maleate",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Miotics and Anti-glaucoma Medicines",
+    "dosageFormStrength": "Eye drops: 0.25%, 0.5% Gel: 0.5%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Atropine Sulfate",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Mydriatics",
+    "dosageFormStrength": "Eye drops: 1%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Cyclopentolate hydrochloride",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Mydriatics",
+    "dosageFormStrength": "Eye drops: 1%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Phenylephrine",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Mydriatics",
+    "dosageFormStrength": "Eye drop: 2.5%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Azithromycin",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Antibacterials",
+    "dosageFormStrength": "Tablet/capsule: 500mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ciprofloxacin",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Antibacterials",
+    "dosageFormStrength": "Solution (eye drop): 0.3%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ofloxacin",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Antibacterials",
+    "dosageFormStrength": "Solution (eye drops): 0.3%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Tetracycline",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Antibacterials",
+    "dosageFormStrength": "Eye ointment: 1%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Tobramycin",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Antibacterials",
+    "dosageFormStrength": "Eye drops: 0.3%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Aciclovir",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Antivirals",
+    "dosageFormStrength": "Eye ointment: 3%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ganciclovir OP. 303 Antifungals",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Antivirals",
+    "dosageFormStrength": "Tablet: 500mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Fluconazole eye drop",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Antivirals",
+    "dosageFormStrength": "Eye drop: 0.3%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Natamycin",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Antivirals",
+    "dosageFormStrength": "Eye drop: 5%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Document No. EFDA/GDL/067 S. No Generic name",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Antivirals",
+    "dosageFormStrength": "Version No. 007 Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Dexamethasone",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Antiinflammatory/Anti allergic Medicines",
+    "dosageFormStrength": "Eye drops suspension: 0.1%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Hydroxypropyl Methylcellulose (Artificial tears)",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Antiinflammatory/Anti allergic Medicines",
+    "dosageFormStrength": "Eye drop: 1%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Methylprednisolone",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Antiinflammatory/Anti allergic Medicines",
+    "dosageFormStrength": "Injection: 40mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Olopatadine",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Antiinflammatory/Anti allergic Medicines",
+    "dosageFormStrength": "Eye drop: 0.1%, 0.2%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Prednisolone",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Antiinflammatory/Anti allergic Medicines",
+    "dosageFormStrength": "Eye drops: 1%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Sodium cromogylate",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Antiinflammatory/Anti allergic Medicines",
+    "dosageFormStrength": "Solution (eye drop): 2%, 4%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Sodium Chloride",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Antiinflammatory/Anti allergic Medicines",
+    "dosageFormStrength": "Eye drop: 5%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Chloramphenicol + Dexamethasone",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Anti-infective and Anti-inflammatory Combinations",
+    "dosageFormStrength": "Eye drops: 0.5% + 0.1%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ciprofloxacin + Dexamethasone",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Anti-infective and Anti-inflammatory Combinations",
+    "dosageFormStrength": "Eye Suspension: 0.3%, 0.1%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Oxytetracycline hydrochloride + Hydrocortisone acetate + Polymixin B sulfate",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Anti-infective and Anti-inflammatory Combinations",
+    "dosageFormStrength": "Eye drops: 10mg + 5mg + 1000 Unit/ml, 5mg + 15mg + 10,000 Unit/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Proparacaine",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Topical Anesthetics",
+    "dosageFormStrength": "Eye drop: 0.5%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Tetracaine Hydrochloride",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Topical Anesthetics",
+    "dosageFormStrength": "Eye drops: 0.5%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Flurbiprofen",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Ophthalmic Analgesics",
+    "dosageFormStrength": "Eye drops: 0.03%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Povidone Iodine",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": "Antiseptic Agent",
+    "dosageFormStrength": "Eye drops: 5%, 10%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Bevacizumab",
+    "aware": "",
+    "category": "Ophthalmological Preparations",
+    "subcategory": ": Anti-vascular Endothelial Growth Factor (VEGF) Preparations",
+    "dosageFormStrength": "Injection: 25 mg/mL.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Acetic acid",
+    "aware": "",
+    "category": "Ear, Nose and Throat Preparations",
+    "subcategory": "",
+    "dosageFormStrength": "Solution: 2%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Betahistine",
+    "aware": "",
+    "category": "Ear, Nose and Throat Preparations",
+    "subcategory": "",
+    "dosageFormStrength": "Tablet: 24mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Chlorhexidine",
+    "aware": "",
+    "category": "Ear, Nose and Throat Preparations",
+    "subcategory": "",
+    "dosageFormStrength": "Solution: 0.12%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ciprofloxacin",
+    "aware": "",
+    "category": "Ear, Nose and Throat Preparations",
+    "subcategory": "",
+    "dosageFormStrength": "Ear drop: 0.3%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Clotrimazole",
+    "aware": "",
+    "category": "Ear, Nose and Throat Preparations",
+    "subcategory": "",
+    "dosageFormStrength": "Solution (ear drops): 1%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Hydrogen Peroxide",
+    "aware": "",
+    "category": "Ear, Nose and Throat Preparations",
+    "subcategory": "",
+    "dosageFormStrength": "Solution: 3%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Lidocaine S. No Generic name",
+    "aware": "",
+    "category": "Ear, Nose and Throat Preparations",
+    "subcategory": "",
+    "dosageFormStrength": "Spray (Hydrochloride): 4% Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Miconazole",
+    "aware": "",
+    "category": "Ear, Nose and Throat Preparations",
+    "subcategory": "",
+    "dosageFormStrength": "Oral gel: 25mg/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Mometasone",
+    "aware": "",
+    "category": "Ear, Nose and Throat Preparations",
+    "subcategory": "",
+    "dosageFormStrength": "Nasal spray: 50mcg/dose (0.05%)",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Nystatin",
+    "aware": "",
+    "category": "Ear, Nose and Throat Preparations",
+    "subcategory": "",
+    "dosageFormStrength": "Suspention: 100000 u/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Oxytetracycline Hydrochloride + Hydrocortisone Acetate + Polymixin B sulfate",
+    "aware": "",
+    "category": "Ear, Nose and Throat Preparations",
+    "subcategory": "",
+    "dosageFormStrength": "Ear drops: 5mg + 15mg + 10,000U/ml",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Pilocarpine",
+    "aware": "",
+    "category": "Ear, Nose and Throat Preparations",
+    "subcategory": "",
+    "dosageFormStrength": "Tablet: 5 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Saline spray",
+    "aware": "",
+    "category": "Ear, Nose and Throat Preparations",
+    "subcategory": "",
+    "dosageFormStrength": "Isotonic: 0.9% Hypertonic: 3%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Silver nitrate",
+    "aware": "",
+    "category": "Ear, Nose and Throat Preparations",
+    "subcategory": "",
+    "dosageFormStrength": "Solution: 0.75%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Xylometazoline",
+    "aware": "",
+    "category": "Ear, Nose and Throat Preparations",
+    "subcategory": "",
+    "dosageFormStrength": "Solution (nasal drops): 0.05%, 0.1%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Triamcinolone acetonide",
+    "aware": "",
+    "category": "Ear, Nose and Throat Preparations",
+    "subcategory": "",
+    "dosageFormStrength": "Oral paste: 0.1%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Glass ionomer cement",
+    "aware": "",
+    "category": "Dental Medicines and Preparations",
+    "subcategory": "",
+    "dosageFormStrength": "Single-use capsules: 0.4 g powder + 0.09 ml liquid. Multi-use bottle: powder + liquid. Powder (fluoro-alumino-silicate glass) contains: 25-50% silicate, 20-40% aluminium oxide, 1-20% fluoride, 15-40% metal oxide, 0-15% phosphate, remainder are polyacrylic acid powder and metals in minimal quantities. Liquid (aqueous) contains: 7-25% polybasic carboxylic acid, 45-60% polyacrylic acid.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Fluoride",
+    "aware": "",
+    "category": "Dental Medicines and Preparations",
+    "subcategory": "",
+    "dosageFormStrength": "Gel: containing 2500 to 12500 ppm fluoride (any type). Mouthrinse: containing 230 to 900 ppm fluoride (any type). Toothpaste, cream or gel: containing 1000 to 1500 ppm fluoride (any type). Varnish: containing 22500 ppm fluoride (any type).",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Silver diamine fluoride",
+    "aware": "",
+    "category": "Dental Medicines and Preparations",
+    "subcategory": "",
+    "dosageFormStrength": "Solution: 38% w/v.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Metronidazole",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Anti-infectives, Topical",
+    "dosageFormStrength": "Cream: 0.75 % w/w, 1%w/w",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Mupirocin",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Anti-infectives, Topical",
+    "dosageFormStrength": "Cream/ointment: 2%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Paromomycin",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Anti-infectives, Topical",
+    "dosageFormStrength": "Cream: 15%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Document No. EFDA/GDL/06 S. No Generic name D",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Anti-infectives, Topical",
+    "dosageFormStrength": "7 Version No. 007 osage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Silver sulfadiazine C",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Anti-infectives, Topical",
+    "dosageFormStrength": "ream: 0.01%, 1%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Tetracycline S DE 102: Antivirals",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Anti-infectives, Topical",
+    "dosageFormStrength": "kin ointment: 3%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Aciclovir C",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Anti-infectives, Topical",
+    "dosageFormStrength": "ream: 5%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ganciclovir T DE103: Antifungals",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Anti-infectives, Topical",
+    "dosageFormStrength": "ablet: 500mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Benzoic acid + Salicylic O acid",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Anti-infectives, Topical",
+    "dosageFormStrength": "intment: 6% + 3%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Clotrimazole C",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Anti-infectives, Topical",
+    "dosageFormStrength": "ream/ointment: 1%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ketoconazole C S",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Anti-infectives, Topical",
+    "dosageFormStrength": "ream: 2% hampoo: 2%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Miconazole C",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Anti-infectives, Topical",
+    "dosageFormStrength": "ream/ointment: 2 %",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Terbinafine hydrochloride C T DE 104: Scabicides and Pediculicide",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Anti-infectives, Topical",
+    "dosageFormStrength": "ream/ointment: 1% ablet: 250mg s",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Benzyl Benzoate L",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Anti-infectives, Topical",
+    "dosageFormStrength": "otion: 25%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Permethrin C L S",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Anti-infectives, Topical",
+    "dosageFormStrength": "ream: 1%, 5% otion: 1%, 5% hampoo: 1%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Sulfur O",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Anti-infectives, Topical",
+    "dosageFormStrength": "intment: 10%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Betamethasome valerate O C",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Anti-inflammatories",
+    "dosageFormStrength": "intment: 0.1% ream: 0.05%, 0.1%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Clobetasol propionate C",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Anti-inflammatories",
+    "dosageFormStrength": "ream/ointment: 0.05%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Hydrocortisone acetate C",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Anti-inflammatories",
+    "dosageFormStrength": "ream/ointment: 1%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Mometasone furoate C",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Anti-inflammatories",
+    "dosageFormStrength": "ream/ointment: 0.1%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Methyl salicylate C",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Anti-inflammatories",
+    "dosageFormStrength": "ream/ointment: 25%w/w",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Propranolol T",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Anti-inflammatories",
+    "dosageFormStrength": "ablet: 5mg, 10mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Tacrolimus O T",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Anti-inflammatories",
+    "dosageFormStrength": "intment: 0.1%w/w ablet: 25mg, 50mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Triamcinolone Acetonide C P S. No Generic name",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Anti-inflammatories",
+    "dosageFormStrength": "ream: 0.1%w/w aste: 0.1%w/w Dosage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Azelaic acid",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Keratolytics/Caustics and Antiacne Medicines",
+    "dosageFormStrength": "Cream: 20%w/w",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Benzoyl peroxide",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Keratolytics/Caustics and Antiacne Medicines",
+    "dosageFormStrength": "Gel: 2.5%, 5%, 10% Solution: 2.5%, 5, 10%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Clindamycin",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Keratolytics/Caustics and Antiacne Medicines",
+    "dosageFormStrength": "Lotion/Gel: 1%w/w",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Coal tar",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Keratolytics/Caustics and Antiacne Medicines",
+    "dosageFormStrength": "Ointment: 5%w/w Solution: 5%, 20%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Hydroquinone",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Keratolytics/Caustics and Antiacne Medicines",
+    "dosageFormStrength": "Topical solution/cream: 2%, 4%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Isotretinoin",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Keratolytics/Caustics and Antiacne Medicines",
+    "dosageFormStrength": "Capsule: 10mg, 20mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Retinoic acid",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Keratolytics/Caustics and Antiacne Medicines",
+    "dosageFormStrength": "Cream: 0.025%w/w Gel: 0.01% Lotion: 0.025% Ointment: 0.05%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Salicylic acid",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Keratolytics/Caustics and Antiacne Medicines",
+    "dosageFormStrength": "Ointment, 2%, 5%, 10%, 20% Solution: 5%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Trichloroacetic acid",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Keratolytics/Caustics and Antiacne Medicines",
+    "dosageFormStrength": "Topical solution: 80% solution",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Urea",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Keratolytics/Caustics and Antiacne Medicines",
+    "dosageFormStrength": "Cream: 10% w/w, ointment: 10%w/w",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Acitretin",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Medicines for Psoriasis and Eczema",
+    "dosageFormStrength": "Tablet/capsule: 10mg, 25 mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Calcipotriol",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Medicines for Psoriasis and Eczema",
+    "dosageFormStrength": "Cream/ointment (scalp application): 0.005%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Dithranol",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Medicines for Psoriasis and Eczema",
+    "dosageFormStrength": "Paste: 1% (scalp application), 0.25%, 0.5%",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ichthammol",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Medicines for Psoriasis and Eczema",
+    "dosageFormStrength": "Ointment: 10%w/w",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Methotrexate",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Medicines for Psoriasis and Eczema",
+    "dosageFormStrength": "Tablet: 2.5mg, 5mg",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Sun screen",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Medicines for Psoriasis and Eczema",
+    "dosageFormStrength": "with SpF 30 + (UVA + UVB block)",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Zinc Oxide",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Medicines for Psoriasis and Eczema",
+    "dosageFormStrength": "Paste: 20%w/w",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Calamine",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Antipruritics",
+    "dosageFormStrength": "Lotion: 15% w/v",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Chlorhexidine",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Antiseptics",
+    "dosageFormStrength": "Solution or gel: 7.1% (digluconate) delivering 4% chlorhexidine (for umbilical cord care)",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Ethyl alcohol",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Antiseptics",
+    "dosageFormStrength": "Solution: 70% w/v",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Gentian Violet",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Antiseptics",
+    "dosageFormStrength": "Solution: 1%v/v",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Document No. EFDA/GDL/06 S. No Generic name D",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Antiseptics",
+    "dosageFormStrength": "7 Version No. 007 osage Form and Strength",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Iodine S",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Antiseptics",
+    "dosageFormStrength": "olution: 2% V/V",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Povidone Iodine S",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Antiseptics",
+    "dosageFormStrength": "olution: 10%V/V",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Alcohol based hand rub S V",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Disinfectants",
+    "dosageFormStrength": "olution: 75% (isopropyl alcohol), 80% (ethanol) /V",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Chlorine base compound L P S",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Disinfectants",
+    "dosageFormStrength": "iquid: (0.1% available chlorine) for solution. owder: (0.1% available chlorine) for solution olid: (0.1% available chlorine) for solution",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Chloroxylenol S",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Disinfectants",
+    "dosageFormStrength": "olution: 4.8%.",
+    "source": "EEML 2024"
+  },
+  {
+    "genericName": "Glutaral S",
+    "aware": "",
+    "category": "Dermatologic Medicines",
+    "subcategory": "Disinfectants",
+    "dosageFormStrength": "olution: 2%",
+    "source": "EEML 2024"
+  }
+]

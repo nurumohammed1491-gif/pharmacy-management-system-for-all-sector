@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EEML 2024 Import</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .box {
+      max-width: 700px;
+      margin: 30px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 14px;
+      box-shadow: 0 3px 15px rgba(0,0,0,.10);
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      border: 0;
+      border-radius: 8px;
+      background: #1976d2;
+      color: white;
+      font-size: 17px;
+      margin-top: 15px;
+    }
+
+    button:disabled {
+      background: #999;
+    }
+
+    #status {
+      margin-top: 20px;
+      padding: 15px;
+      background: #f1f1f1;
+      border-radius: 8px;
+      white-space: pre-wrap;
+    }
+
+    .success {
+      color: green;
+      font-weight: bold;
+    }
+
+    .error {
+      color: red;
+      font-weight: bold;
+    }
+
+    .progress {
+      margin-top: 15px;
+      height: 20px;
+      background: #ddd;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    #bar {
+      height: 100%;
+      width: 0%;
+      background: #2196f3;
+      transition: width .3s;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="box">
+
+  <h1>🇪🇹 EEML 2024 Importer</h1>
+
+  <p>
+    Ethiopian Essential Medicines List — 7th Edition, October 2024
+  </p>
+
+  <p>
+    <strong>Target collection:</strong> eemlMedicines
+  </p>
+
+  <div id="status">
+    Checking Firebase login...
+  </div>
+
+  <div class="progress">
+    <div id="bar"></div>
+  </div>
+
+  <button id="importBtn" disabled>
+    Import EEML 2024
+  </button>
+
+</div>
+
+<script type="module">
+
+import { db, auth } from "./firebase.js";
+
+import {
+  collection,
+  doc,
+  writeBatch,
+  serverTimestamp
+} from "https://www.gstatic.com/firebasejs/12.1.0/firebase-firestore.js";
+
+import {
+  onAuthStateChanged
+} from "https://www.gstatic.com/firebasejs/12.1.0/firebase-auth.js";
+
+
+const statusBox = document.getElementById("status");
+const importBtn = document.getElementById("importBtn");
+const bar = document.getElementById("bar");
+
+let currentUser = null;
+let medicines = [];
+
+
+/* ================================
+   STATUS
+================================ */
+
+function status(message, type = "") {
+
+  statusBox.textContent = message;
+
+  statusBox.className = type;
+
+  console.log(message);
+
+}
+
+
+/* ================================
+   NORMALIZE SEARCH
+================================ */
+
+function makeSearchName(genericName, dosageFormStrength) {
+
+  return `${genericName} ${dosageFormStrength}`
+    .toLowerCase()
+    .replace(/\s+/g, " ")
+    .trim();
+
+}
+
+
+/* ================================
+   AUTH CHECK
+================================ */
+
+onAuthStateChanged(auth, async (user) => {
+
+  if (!user) {
+
+    currentUser = null;
+
+    importBtn.disabled = true;
+
+    status(
+      "❌ You are not logged in.\n\n" +
+      "Please login first, then open this page again.",
+      "error"
+    );
+
+    return;
+
+  }
+
+  currentUser = user;
+
+  status(
+    "✅ Logged in\n" +
+    "User: " + (user.email || user.uid) + "\n\n" +
+    "Loading EEML 2024..."
+  );
+
+  try {
+
+    const response = await fetch(
+      "./eeml-2024-medicines-v6.json",
+      { cache: "no-store" }
+    );
+
+    if (!response.ok) {
+
+      throw new Error(
+        "Could not load EEML JSON. HTTP " + response.status
+      );
+
+    }
+
+    medicines = await response.json();
+
+    if (!Array.isArray(medicines)) {
+
+      throw new Error("EEML JSON is not an array.");
+
+    }
+
+    status(
+      "✅ Logged in\n" +
+      "User: " + (user.email || user.uid) + "\n\n" +
+      "EEML records loaded: " + medicines.length +
+      "\n\nReady to import."
+    );
+
+    importBtn.disabled = false;
+
+  } catch (error) {
+
+    console.error(error);
+
+    status(
+      "❌ Error loading EEML file:\n\n" +
+      error.message,
+      "error"
+    );
+
+  }
+
+});
+
+
+/* ================================
+   IMPORT
+================================ */
+
+importBtn.addEventListener("click", async () => {
+
+  if (!currentUser) {
+
+    status(
+      "❌ Login required.",
+      "error"
+    );
+
+    return;
+
+  }
+
+  if (!medicines.length) {
+
+    status(
+      "❌ No EEML records found.",
+      "error"
+    );
+
+    return;
+
+  }
+
+  importBtn.disabled = true;
+
+  bar.style.width = "0%";
+
+  try {
+
+    const total = medicines.length;
+
+    const BATCH_SIZE = 450;
+
+    let imported = 0;
+
+    let batchNumber = 0;
+
+
+    for (
+      let start = 0;
+      start < total;
+      start += BATCH_SIZE
+    ) {
+
+      batchNumber++;
+
+      const end = Math.min(
+        start + BATCH_SIZE,
+        total
+      );
+
+      const batch = writeBatch(db);
+
+
+      for (let i = start; i < end; i++) {
+
+        const medicine = medicines[i];
+
+        const genericName =
+          String(medicine.genericName || "").trim();
+
+        const dosageFormStrength =
+          String(
+            medicine.dosageFormStrength || ""
+          ).trim();
+
+        const category =
+          String(medicine.category || "").trim();
+
+        const subcategory =
+          String(medicine.subcategory || "").trim();
+
+        const aware =
+          String(medicine.aware || "").trim();
+
+
+        /*
+          Stable document ID.
+
+          Example:
+          eeml_001
+          eeml_002
+          ...
+          eeml_517
+        */
+
+        const docId =
+          "eeml_" +
+          String(i + 1).padStart(3, "0");
+
+
+        const ref = doc(
+          db,
+          "eemlMedicines",
+          docId
+        );
+
+
+        batch.set(
+          ref,
+          {
+            genericName,
+            dosageFormStrength,
+            category,
+            subcategory,
+            aware,
+
+            source: "EEML 2024",
+
+            searchName:
+              makeSearchName(
+                genericName,
+                dosageFormStrength
+              ),
+
+            eemlNumber: i + 1,
+
+            updatedAt: serverTimestamp(),
+
+            updatedBy: currentUser.uid
+          },
+          {
+            merge: true
+          }
+        );
+
+      }
+
+
+      status(
+        "⏳ Importing batch " +
+        batchNumber +
+        "...\n\n" +
+        "Records " +
+        (start + 1) +
+        " - " +
+        end +
+        " of " +
+        total
+      );
+
+
+      await batch.commit();
+
+
+      imported = end;
+
+
+      const percent =
+        Math.round(
+          (imported / total) * 100
+        );
+
+      bar.style.width =
+        percent + "%";
+
+
+      status(
+        "✅ Batch " +
+        batchNumber +
+        " completed.\n\n" +
+        "Imported: " +
+        imported +
+        " / " +
+        total +
+        "\n" +
+        "Progress: " +
+        percent +
+        "%"
+      );
+
+    }
+
+
+    bar.style.width = "100%";
+
+
+    status(
+      "🎉 EEML 2024 IMPORT COMPLETED!\n\n" +
+      "Total records: " +
+      total +
+      "\n" +
+      "Imported: " +
+      imported +
+      "\n" +
+      "Collection: eemlMedicines\n\n" +
+      "Existing medicines, patients and dispensing data were NOT changed.",
+      "success"
+    );
+
+
+  } catch (error) {
+
+    console.error(error);
+
+    status(
+      "❌ IMPORT FAILED\n\n" +
+      error.message +
+      "\n\n" +
+      "Check the browser console for details.",
+      "error"
+    );
+
+    importBtn.disabled = false;
+
+  }
+
+});
+
+</script>
+
+</body>
+</html>
