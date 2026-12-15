@@ -27,7 +27,7 @@ jobs:
           java-version: 21
 
       - name: Install dependencies
-        run: npm ci
+        run: npm ci --include=dev
 
       - name: Run Firestore Rules tests
         run: npx --yes firebase-tools@15.26.0 emulators:exec --only firestore "node rules-security.test.js"
